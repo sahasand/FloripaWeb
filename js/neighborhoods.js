@@ -9,8 +9,8 @@ const neighborhoods = [
         type: { en: "Beach Clubs and Big Houses", pt: "Beach Clubs e Casarões" },
         region: { en: "North", pt: "Norte" },
         description: {
-            en: "Wide streets, big houses with no walls and a calm sea. In summer the beach clubs run the show: places like P12 bring in big-name DJs and the party starts in the afternoon. Off season, it's almost silent.",
-            pt: "Ruas largas, casarões sem muro e mar calminho. No verão quem manda são os beach clubs: casas como o P12 trazem DJ grande e a festa começa de tarde. Fora de temporada, é quase silêncio."
+            en: "The streets are wide, the big houses have no walls and the sea is calm. In summer the beach clubs take over: places like P12 bring in big-name DJs and the party starts in the afternoon. Off season it's almost silent.",
+            pt: "As ruas são largas, os casarões não têm muro e o mar é calminho. No verão quem manda são os beach clubs: casas como o P12 trazem DJ famoso e a festa começa de tarde. Fora de temporada fica quase em silêncio."
         },
         bestFor: {
             en: "People who came to party, groups of friends, couples who want comfort by the sea",
@@ -41,8 +41,8 @@ const neighborhoods = [
         type: { en: "Calm Family Beach", pt: "Praia Calma de Família" },
         region: { en: "North", pt: "Norte" },
         description: {
-            en: "Same stretch of beach as Internacional, minus the show. Calm, shallow sea, simple guesthouses and beach houses. Oscar Niemeyer drew the original plan in 1958, with green lanes just for walking.",
-            pt: "É a mesma faixa de praia do Internacional, sem a ostentação. Mar calmo e raso, pousada simples e casa de praia. O Niemeyer desenhou o plano original em 1958, com alamedas só pra pedestre."
+            en: "It shares a beach with Internacional but skips the show. The sea is calm and shallow, and you stay in a simple guesthouse or a beach house. Oscar Niemeyer drew the original plan in 1958, with green lanes just for walking.",
+            pt: "Divide a praia com o Internacional, mas sem a ostentação. O mar é calmo e raso, e a hospedagem é em pousada simples ou casa de praia. O Niemeyer desenhou o plano original em 1958, com alamedas só pra pedestre."
         },
         bestFor: {
             en: "Families with kids, couples who like it quiet, first visits to Floripa",
@@ -73,8 +73,8 @@ const neighborhoods = [
         type: { en: "Beach Town with Everything", pt: "Praia com Tudo Perto" },
         region: { en: "North", pt: "Norte" },
         description: {
-            en: "Warm, calm sea and everything on foot: supermarket, pharmacy, restaurants. Argentines have been coming since the 1960s, so in summer the street speaks portuñol. January is packed.",
-            pt: "Mar quentinho e calmo, e tudo a pé: mercado, farmácia, restaurante. Os argentinos vêm desde os anos 60, então no verão a rua fala portunhol. Em janeiro lota."
+            en: "You can walk to everything here, from the pharmacy to dinner, and the sea is warm and calm. Argentines have been coming since the 1960s, so in summer the street speaks portuñol. January is packed.",
+            pt: "Dá pra fazer tudo a pé, da farmácia ao jantar, e o mar é quentinho e calmo. Os argentinos vêm desde os anos 60, então no verão a rua fala portunhol. Em janeiro lota."
         },
         bestFor: {
             en: "Families with small kids, travelers without a car, Spanish speakers, smaller budgets",
@@ -89,8 +89,8 @@ const neighborhoods = [
         longTerm: { en: "R$2,500 to 4,500 a month", pt: "R$ 2.500 a 4.500 por mês" },
         nearbyBeaches: ["Canasvieiras", "Jurerê", "Cachoeira do Bom Jesus"],
         proTip: {
-            en: "No car? Stay near the TICAN bus terminal, the hub for buses in the north. If someone gets sick, UPA Norte is the public urgent care for this side of the island.",
-            pt: "Tá sem carro? Fique perto do TICAN, o terminal de ônibus do norte. Se alguém passar mal, a UPA Norte é o pronto atendimento público da região."
+            en: "If you don't have a car, stay near the TICAN bus terminal, the hub for buses in the north. If someone gets sick, UPA Norte is the public urgent care for this side of the island.",
+            pt: "Se estiver sem carro, fique perto do TICAN, o terminal de ônibus do norte. Se alguém passar mal, a UPA Norte é o pronto atendimento público da região."
         },
         tags: ["infrastructure", "family", "budget", "international", "calm waters"],
         personality: "Practical Explorer",
@@ -105,8 +105,8 @@ const neighborhoods = [
         type: { en: "Big Beach Neighborhood", pt: "Bairrão de Praia" },
         region: { en: "North", pt: "Norte" },
         description: {
-            en: "Almost 5 km of beach and over 46,000 residents, so it works all year round. The south end is calmer and leads to the dunes, where you can sandboard. The north end gets stronger waves.",
-            pt: "Quase 5 km de praia e mais de 46 mil moradores, então funciona o ano todo. O canto sul é mais calmo e dá nas dunas, boas pra sandboard. O norte pega onda mais forte."
+            en: "The beach is almost 5 km long and over 46,000 people live here, so it stays busy after summer. The south end is calmer and leads to the dunes, where you can sandboard. The north end gets stronger waves.",
+            pt: "A praia tem quase 5 km e o bairro, mais de 46 mil moradores, então não para quando o verão acaba. O canto sul é mais calmo e dá nas dunas, boas pra sandboard. O norte pega onda mais forte."
         },
         bestFor: {
             en: "Families, long stays, anyone who wants a beach without paying Jurerê prices",
@@ -137,8 +137,8 @@ const neighborhoods = [
         type: { en: "Resort Beach with Surf", pt: "Praia de Resort e Surf" },
         region: { en: "North", pt: "Norte" },
         description: {
-            en: "Open sea, dunes and native forest. The Costão do Santinho resort takes up the south end, with 11 pools and all meals included. Out on the rocks there are carvings more than 5,000 years old.",
-            pt: "Mar aberto, duna e mata nativa. O resort Costão do Santinho ocupa o canto sul, com 11 piscinas e comida incluída. Ali nas pedras tem inscrições rupestres de mais de 5 mil anos."
+            en: "It's open sea, with dunes and native forest behind. The Costão do Santinho resort takes up the south end (11 pools, all meals included), and out on the rocks there are carvings more than 5,000 years old.",
+            pt: "É mar aberto, com duna e mata nativa atrás. O resort Costão do Santinho ocupa o canto sul (11 piscinas, comida incluída), e nas pedras ali do lado tem inscrições rupestres de mais de 5 mil anos."
         },
         bestFor: {
             en: "Families who want a resort, surfers, people who like trails and history",
@@ -169,8 +169,8 @@ const neighborhoods = [
         type: { en: "Upscale Surf Beach", pt: "Praia de Surf Mais Chique" },
         region: { en: "North", pt: "Norte" },
         description: {
-            en: "Strong waves, green hills and apartment buildings close to the sand. You come in over a hill, and the lookout at the top shows you the whole beach. Lots of surfers and young people in summer.",
-            pt: "Onda forte, morro verde e prédio perto da areia. Você chega por cima do morro, e o mirante lá no alto mostra a praia inteira. No verão enche de surfista e gente nova."
+            en: "You come in over a hill, and the lookout at the top shows you the whole beach: strong waves between green hills, with apartment buildings close to the sand. In summer it fills up with surfers and young people.",
+            pt: "Você chega por cima do morro, e o mirante lá no alto já mostra a praia inteira: onda forte entre morros verdes e prédio perto da areia. No verão enche de surfista e gente nova."
         },
         bestFor: {
             en: "Surfers, couples, groups of friends with a car, people who want to try paragliding",
@@ -203,8 +203,8 @@ const neighborhoods = [
         type: { en: "Bars, Laptops and Surf Nearby", pt: "Bar, Notebook e Surf Perto" },
         region: { en: "East", pt: "Leste" },
         description: {
-            en: "Bars, sushi, live music and people with laptops, all around a lagoon full of sails. The Centrinho is where the night happens. Joaquina and Praia Mole are about 3 km away.",
-            pt: "Bar, sushi, música ao vivo e gente de notebook, tudo em volta de uma lagoa cheia de vela. A noite acontece no Centrinho. Joaquina e Praia Mole ficam a uns 3 km."
+            en: "At night people head to the Centrinho for bars, sushi and live music. By day it's people on laptops and a lagoon full of sails. Joaquina and Praia Mole are about 3 km away.",
+            pt: "De noite todo mundo vai pro Centrinho, que tem bar, sushi e música ao vivo. De dia é gente de notebook e a lagoa cheia de vela. Joaquina e Praia Mole ficam a uns 3 km."
         },
         bestFor: {
             en: "Digital nomads, surfers, solo travelers, people who like going out on foot at night",
@@ -237,7 +237,7 @@ const neighborhoods = [
         type: { en: "Fishing Village with Surf Schools", pt: "Vila de Pescador com Escola de Surf" },
         region: { en: "East", pt: "Leste" },
         description: {
-            en: "Here the lagoon meets the sea through a channel full of fishing boats. The waves are gentle, so it's full of surf schools. There are hostels, colivings and Projeto Tamar, with its sea turtles.",
+            en: "Here the lagoon meets the sea through a channel full of fishing boats. The waves are gentle, which is why there are so many surf schools. You'll also find hostels, colivings and Projeto Tamar, with its sea turtles.",
             pt: "Aqui a lagoa encontra o mar por um canal cheio de barco de pesca. A onda é mansa, por isso tem tanta escolinha de surf. Tem hostel, coliving e o Projeto Tamar, com as tartarugas."
         },
         bestFor: {
@@ -273,8 +273,8 @@ const neighborhoods = [
         type: { en: "Laid-back Surf Neighborhood", pt: "Bairro de Surf Tranquilo" },
         region: { en: "South", pt: "Sul" },
         description: {
-            en: "A real neighborhood with 31,000 people, a bike lane and shops all along Avenida Pequeno Príncipe. The beach is long and the waves are good. The airport is about 10 km away.",
-            pt: "Bairro de verdade, com 31 mil moradores, ciclovia e comércio na Avenida Pequeno Príncipe inteira. A praia é comprida e a onda é boa. O aeroporto fica a uns 10 km."
+            en: "31,000 people live here, and Avenida Pequeno Príncipe has a bike lane and shops from end to end. The beach is long and the waves are good. The airport is about 10 km away.",
+            pt: "Moram aqui 31 mil pessoas, e a Avenida Pequeno Príncipe tem ciclovia e comércio de ponta a ponta. A praia é comprida e a onda é boa. O aeroporto fica a uns 10 km."
         },
         bestFor: {
             en: "Surfers, remote workers who want calm, stays of a month or more",
@@ -290,7 +290,7 @@ const neighborhoods = [
         nearbyBeaches: ["Campeche", "Morro das Pedras", "Joaquina"],
         proTip: {
             en: "From July to November, keep an eye on the sea: southern right whales pass by with their calves. Morro das Pedras is a good place to look.",
-            pt: "De julho a novembro, fique de olho no mar: a baleia franca passa por aqui com filhote. O Morro das Pedras é um bom lugar pra procurar."
+            pt: "De julho a novembro, fique de olho no mar: a baleia-franca passa por aqui com filhote. O Morro das Pedras é um bom lugar pra procurar."
         },
         coworking: { en: "Mahalo Coworking, with day passes", pt: "Mahalo Coworking, com diária avulsa" },
         internet: { en: "Ask your host for a speed test before you book", pt: "Peça um teste de velocidade pro anfitrião antes de fechar" },
@@ -339,8 +339,8 @@ const neighborhoods = [
         type: { en: "Working Fishing Village", pt: "Vila de Pescador na Ativa" },
         region: { en: "South", pt: "Sul" },
         description: {
-            en: "Boats on the sand, fish on the table and a strong local accent. Bar do Arante opened in 1958, and its walls are covered in notes from visitors, a habit campers started in the 1970s.",
-            pt: "Barco na areia, peixe na mesa e sotaque manezinho. O Bar do Arante abriu em 1958 e tem as paredes cobertas de bilhetinhos, mania que começou com os campistas nos anos 70."
+            en: "Fishing boats still sit on the sand and the local accent is strong. Bar do Arante opened in 1958, and its walls are covered in notes from visitors, a habit campers started in the 1970s.",
+            pt: "Ainda tem barco de pesca na areia, e o sotaque é manezinho. O Bar do Arante abriu em 1958 e tem as paredes cobertas de bilhetinhos, mania que começou com os campistas nos anos 70."
         },
         bestFor: {
             en: "Seafood lovers, hikers, couples and families who want peace and quiet",
@@ -371,8 +371,8 @@ const neighborhoods = [
         type: { en: "Azorean Village for a Long Lunch", pt: "Vila Açoriana pra Almoçar sem Pressa" },
         region: { en: "South Bay", pt: "Baía Sul" },
         description: {
-            en: "Colorful Azorean houses, a little square with a church and restaurants over the water. Floripa grows about 90% of Brazil's oysters, and most of the city's come from here. Come for lunch, stay for the sunset.",
-            pt: "Casinhas açorianas coloridas, pracinha com igreja e restaurante em cima da água. Floripa cria cerca de 90% das ostras do Brasil, e a maior parte sai daqui. Venha almoçar e fique pro pôr do sol."
+            en: "The houses are Azorean and colorful, the little square has a church, and the restaurants sit right over the water. Floripa grows about 90% of Brazil's oysters, and most of the city's come from here. Lunch can easily last until sunset.",
+            pt: "As casinhas são açorianas e coloridas, a pracinha tem igreja e os restaurantes ficam em cima da água. Floripa cria cerca de 90% das ostras do Brasil, e a maior parte sai daqui. O almoço vai fácil até o pôr do sol."
         },
         bestFor: {
             en: "Oyster lovers, couples, people who like old towns and slow afternoons",
@@ -405,8 +405,8 @@ const neighborhoods = [
         type: { en: "City Center", pt: "Centro da Cidade" },
         region: { en: "Center", pt: "Centro" },
         description: {
-            en: "Old Floripa: the Mercado Público, the square, bars on the east side and buses to the whole island from TICEN. There's no beach for swimming, but it's the easiest base without a car.",
-            pt: "A Floripa antiga: Mercado Público, a praça, os bares do lado leste e ônibus pra ilha toda saindo do TICEN. Não tem praia pra banho, mas é a base mais fácil pra quem tá sem carro."
+            en: "This is old Floripa, with the Mercado Público, the main square and the bars on the east side. Buses leave the TICEN terminal for the whole island. There's no beach for swimming, but it's the easiest base without a car.",
+            pt: "É a Floripa antiga, com o Mercado Público, a praça e os bares do lado leste. Do TICEN sai ônibus pra ilha toda. Não tem praia pra banho, mas é a base mais fácil pra quem tá sem carro."
         },
         bestFor: {
             en: "Work trips, short stays, travelers without a car, people who like city life",
@@ -473,8 +473,8 @@ const neighborhoods = [
         type: { en: "Flat, Walkable Residential Area", pt: "Bairro Residencial Plano" },
         region: { en: "Center", pt: "Centro" },
         description: {
-            en: "Flat, residential and good for walking. Avenida Madre Benvenuta has the restaurants, the bars and the Villa Romana mall; one street back, it's houses and quiet. Close to UFSC and UDESC.",
-            pt: "Plano, residencial e bom de andar a pé. Na Avenida Madre Benvenuta ficam os restaurantes, os bares e o Villa Romana; uma rua pra trás, é casa e sossego. Perto da UFSC e da UDESC."
+            en: "It's flat, residential and easy to get around on foot. The restaurants, the bars and the Villa Romana mall are on Avenida Madre Benvenuta, and one street back it goes quiet. UFSC and UDESC are close by.",
+            pt: "É plano, residencial e bom de andar a pé. Os restaurantes, os bares e o Villa Romana ficam na Avenida Madre Benvenuta, e uma rua pra trás já é sossego. A UFSC e a UDESC ficam perto."
         },
         bestFor: {
             en: "Families moving to the city, remote workers, people who like eating out",
@@ -509,8 +509,8 @@ const neighborhoods = [
         type: { en: "Colonial Village by the Bay", pt: "Vila Colonial na Beira da Baía" },
         region: { en: "North Bay", pt: "Baía Norte" },
         description: {
-            en: "Colonial houses, an old church and tables by the water facing the city's most famous sunset. On weekends there are craft stalls on Rua das Pedras. Order oysters and don't rush.",
-            pt: "Casario colonial, igreja antiga e mesa na beira da água, de frente pro pôr do sol mais famoso da cidade. No fim de semana tem feirinha na Rua das Pedras. Peça ostra e não tenha pressa."
+            en: "The village has colonial houses, an old church and tables by the water that fill up for the sunset. On weekends there are craft stalls on Rua das Pedras. Order oysters and don't rush.",
+            pt: "A vila tem casario colonial, uma igreja antiga e mesas na beira da água que enchem na hora do pôr do sol. No fim de semana tem feirinha na Rua das Pedras. Peça ostra e não tenha pressa."
         },
         bestFor: {
             en: "Couples, people who travel to eat, families who like a calm place, photographers",
@@ -525,8 +525,8 @@ const neighborhoods = [
         longTerm: { en: "Few options, from about R$2,500 a month", pt: "Poucas opções, a partir de uns R$ 2.500 por mês" },
         nearbyBeaches: ["Sambaqui", "Cacupé"],
         proTip: {
-            en: "Get a table by the water an hour before sunset. The Engenho dos Andrade, an old cassava flour mill, takes visitors, but arrange it ahead.",
-            pt: "Garanta mesa na beira da água uma hora antes do pôr do sol. O Engenho dos Andrade, antigo engenho de farinha, recebe visita, mas combine antes."
+            en: "If you want a table by the water, get there about an hour before sunset. On weekends, even earlier.",
+            pt: "Pra pegar mesa na beira da água, chegue uma hora antes do pôr do sol. No fim de semana, mais cedo ainda."
         },
         tags: ["gastronomy", "sunset", "historic", "romantic", "Azorean"],
         personality: "Sunset Gastronome",
@@ -541,8 +541,8 @@ const neighborhoods = [
         type: { en: "Quiet Fishing Village", pt: "Vila de Pescador Sossegada" },
         region: { en: "North Bay", pt: "Baía Norte" },
         description: {
-            en: "Two kilometers past Santo Antônio, and much quieter. A small bay beach, shallow water, fishing boats and seafood bars. The name comes from the shell mounds left by the island's first peoples.",
-            pt: "Dois quilômetros depois de Santo Antônio, e bem mais quieto. Prainha de baía, água rasa, barco de pesca e bar de frutos do mar. O nome vem dos montes de conchas dos primeiros povos da ilha."
+            en: "It's two kilometers past Santo Antônio and much quieter: a small bay beach with shallow water, fishing boats and seafood bars. The name comes from the shell mounds left by the island's first peoples.",
+            pt: "Fica dois quilômetros depois de Santo Antônio e é bem mais quieto: uma prainha de baía, de água rasa, com barco de pesca e bar de frutos do mar. O nome vem dos montes de conchas dos primeiros povos da ilha."
         },
         bestFor: {
             en: "People who want silence, couples, families with small kids, sunset lovers",
@@ -573,8 +573,8 @@ const neighborhoods = [
         type: { en: "Quiet Upscale Residential Area", pt: "Residencial Calmo e Mais Caro" },
         region: { en: "North Bay", pt: "Baía Norte" },
         description: {
-            en: "Upscale condos next to fishermen's houses, all facing the bay. The sand is narrow and the sea has no waves. About 16 km from Centro, on the way to the northern beaches. Nothing much happens, and that's the point.",
-            pt: "Condomínio caro do lado de casa de pescador, tudo de frente pra baía. A areia é estreita e o mar não tem onda. Fica a uns 16 km do Centro, no caminho das praias do norte. Não acontece quase nada, e é essa a graça."
+            en: "Upscale condos stand next to fishermen's houses, and all of it looks out on the bay. The sand is narrow and the sea has no waves. It's about 16 km from Centro, on the way to the northern beaches, and not much happens.",
+            pt: "Tem condomínio caro do lado de casa de pescador, tudo de frente pra baía. A areia é estreita e o mar não tem onda. Fica a uns 16 km do Centro, no caminho das praias do norte, e quase nada acontece por lá."
         },
         bestFor: {
             en: "Families staying at the Sesc hotel, couples, people with a car who want quiet",
@@ -589,8 +589,8 @@ const neighborhoods = [
         longTerm: { en: "R$3,300 to 6,000 a month, houses cost much more", pt: "R$ 3.300 a 6.000 por mês, casa sai bem mais" },
         nearbyBeaches: ["Cacupé", "Santo Antônio de Lisboa"],
         proTip: {
-            en: "The Sesc hotel is great with kids: pool from November to April and organized games. For seafood, Zé do Cacupé has been open since 1987.",
-            pt: "O hotel do Sesc é ótimo com criança: piscina de novembro a abril e recreação. Pra frutos do mar, o Zé do Cacupé tá aberto desde 1987."
+            en: "The Sesc hotel is great with kids: the pool is open from November to April and there are organized games. For seafood, go to Zé do Cacupé.",
+            pt: "O hotel do Sesc é ótimo com criança: a piscina abre de novembro a abril e tem recreação. Pra frutos do mar, vá no Zé do Cacupé."
         },
         tags: ["family", "bay views", "residential", "quiet", "upscale"],
         personality: "Executive Retreater",

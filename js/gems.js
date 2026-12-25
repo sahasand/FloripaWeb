@@ -30,11 +30,11 @@ const gems = [
         category: { en: "Secret Beach", pt: "Praia Secreta" },
         nickname: { en: "Where the road ends", pt: "Onde a estrada acaba" },
         description: {
-            en: "Tiny beach past Solidão, in the far south, with forest all around, a few houses and fishing huts. There is no road, so the people who live there walk in too.",
+            en: "Tiny beach past Solidão, in the far south, with forest all around, a few houses and fishing huts. There's no road, so the people who live there walk in too.",
             pt: "Praia minúscula depois da Solidão, no extremo sul, cercada de mata, com poucas casas e ranchos de pesca. Não tem estrada: quem mora lá também chega a pé."
         },
         theSecret: {
-            en: "The path starts at the end of Solidão beach, just past the little bridge over the stream. It is paved with concrete, so it is easier than it looks.",
+            en: "The path starts at the end of Solidão beach, just past the little bridge over the stream. It's paved with concrete, so it's easier than it looks.",
             pt: "O caminho começa no fim da praia da Solidão, logo depois da pontezinha sobre o riacho. É calçado com concreto, então é mais fácil do que parece."
         },
         effort: { en: "Easy", pt: "Fácil" },
@@ -51,18 +51,18 @@ const gems = [
         category: { en: "Secret Beach", pt: "Praia Secreta" },
         nickname: { en: "Shipwreck beach", pt: "A praia do naufrágio" },
         description: {
-            en: "The southern tip of the island, named after two Portuguese ships that sank here in 1753. There is a beach, a lighthouse from 1861 and old army cannons.",
+            en: "The southern tip of the island, named after two Portuguese ships that sank here in 1753. There's a beach, a lighthouse from 1861 and old army cannons.",
             pt: "A ponta sul da ilha, com nome de naufrágio: dois navios portugueses afundaram aqui em 1753. Tem praia, um farol de 1861 e canhões antigos do Exército."
         },
         theSecret: {
-            en: "Don't stop at the sand. Take the side path called Caminho do Farol up to the lighthouse and the cannons.",
-            pt: "Não pare na areia. Pegue o desvio chamado Caminho do Farol e suba até o farol e os canhões."
+            en: "From the beach, take the side path called Caminho do Farol up to the lighthouse and the cannons.",
+            pt: "Da praia, pegue o desvio chamado Caminho do Farol e suba até o farol e os canhões."
         },
         effort: { en: "Moderate", pt: "Moderado" },
         effortDetail: { en: "2.3 km from Caieira da Barra do Sul, 45 to 60 min, or by boat", pt: "2,3 km desde a Caieira da Barra do Sul, 45 a 60 min, ou de barco" },
         bestTime: { en: "Morning", pt: "Manhã" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Bring food and water: a beach bar was torn down in 2026. Dogs are not allowed.", pt: "Leve comida e água: um bar da praia foi demolido em 2026. Cachorro não pode." },
+        warning: { en: "Bring food and water: a beach bar was torn down in 2026. Dogs aren't allowed.", pt: "Leve comida e água: um bar da praia foi demolido em 2026. Cachorro não pode." },
         tags: ["lighthouse", "history", "trail"]
     },
     {
@@ -97,8 +97,8 @@ const gems = [
             pt: "Praia que só se alcança a pé, com restinga atrás da areia. Fica logo depois da Praia Mole, dentro de uma área de proteção do município."
         },
         theSecret: {
-            en: "People will tell you it is an official nudist beach. It is not. The city says permission ended in 2016, and naturists still dispute that. Pack a swimsuit.",
-            pt: "Vão te dizer que é praia oficial de nudismo. Não é. A prefeitura diz que a permissão acabou em 2016, e os naturistas contestam. Leve roupa de banho."
+            en: "People will tell you it's an official nudist beach, but the city says permission ended in 2016. Naturists still dispute that. Pack a swimsuit.",
+            pt: "Vão te dizer que é praia oficial de nudismo, mas a prefeitura diz que a permissão acabou em 2016. Os naturistas contestam. Leve roupa de banho."
         },
         effort: { en: "Easy", pt: "Fácil" },
         effortDetail: { en: "Short walk from the north end of Praia Mole", pt: "Caminhada curta desde o canto norte da Praia Mole" },
@@ -148,7 +148,7 @@ const gems = [
         effortDetail: { en: "30 to 40 min, starting on Rua Pau de Canela", pt: "30 a 40 min, saindo da Rua Pau de Canela" },
         bestTime: { en: "Sunrise", pt: "Nascer do sol" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Going up for sunrise? Take a flashlight.", pt: "Vai subir pro nascer do sol? Leve lanterna." },
+        warning: { en: "If you go up for sunrise, take a flashlight.", pt: "Se for subir pro nascer do sol, leve lanterna." },
         tags: ["sunrise", "panorama", "aviation-history"]
     },
     {
@@ -183,14 +183,14 @@ const gems = [
             pt: "Vila açoriana do século 18, no lado calmo da ilha. Casario antigo, fazendas de ostra na baía e decks de restaurante virados pro pôr do sol."
         },
         theSecret: {
-            en: "Look at the ground on Rua das Pedras. It is known as the first paved street in Santa Catarina and recalls a visit by Emperor Pedro II. Stalls set up there on weekends.",
+            en: "Look at the ground on Rua das Pedras. It's known as the first paved street in Santa Catarina and recalls a visit by Emperor Pedro II. Stalls set up there on weekends.",
             pt: "Olhe pro chão na Rua das Pedras. É conhecida como a primeira rua calçada de Santa Catarina e lembra a visita de Dom Pedro II. Tem feirinha no fim de semana."
         },
         effort: { en: "Easy", pt: "Fácil" },
         effortDetail: { en: "About 17 km from downtown", pt: "Uns 17 km do Centro" },
         bestTime: { en: "Sunset", pt: "Pôr do sol" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Want a table on a deck at the weekend? Arrive well before sunset.", pt: "Quer mesa no deck no fim de semana? Chegue bem antes do pôr do sol." },
+        warning: { en: "On weekends, arrive well before sunset if you want a table on a deck.", pt: "No fim de semana, chegue bem antes do pôr do sol pra pegar mesa no deck." },
         tags: ["sunset", "azorean", "oysters"]
     },
     {
@@ -204,7 +204,7 @@ const gems = [
             pt: "Mirante com restaurante e cafeteria no morro entre a Praia Mole e a Barra da Lagoa. Dá pra ver a Lagoa, a Costa da Lagoa e as dunas da Joaquina."
         },
         theSecret: {
-            en: "Parking is paid, but city buses go up there too. Once you are there, look for the old Lagoa church across the water.",
+            en: "Parking is paid, but city buses go up there too. Once you're there, look for the old Lagoa church across the water.",
             pt: "O estacionamento é pago, mas também dá pra ir de ônibus. Chegando lá, procure a igreja antiga da Lagoa do outro lado da água."
         },
         effort: { en: "Easy", pt: "Fácil" },
@@ -225,8 +225,8 @@ const gems = [
             pt: "Blocos enormes de granito empilhados no alto do Morro da Galheta, entre a Praia Mole e a Barra da Lagoa. O pessoal sobe pra ver o nascer do sol."
         },
         theSecret: {
-            en: "Adnir Ramos, a fisherman and researcher, has tracked the sun here since 1988. He says the stones mark solstices and equinoxes. It is a theory, not settled science.",
-            pt: "Adnir Ramos, pescador e pesquisador, acompanha o sol aqui desde 1988. Diz que as pedras marcam solstícios e equinócios. É teoria dele, não consenso."
+            en: "Adnir Ramos, a fisherman and researcher, has tracked the sun here since 1988. His theory is that the stones mark solstices and equinoxes.",
+            pt: "Adnir Ramos, pescador e pesquisador, acompanha o sol aqui desde 1988. A teoria dele é que as pedras marcam solstícios e equinócios."
         },
         effort: { en: "Moderate", pt: "Moderado" },
         effortDetail: { en: "About 1h. The way up from Barra da Lagoa is shorter", pt: "Cerca de 1h. Pela Barra da Lagoa é mais curto" },
@@ -290,7 +290,7 @@ const gems = [
             pt: "Vila de pescadores na lagoa, sem estrada. O barco da Lagoa da Conceição leva 30 a 40 min e para em pontos numerados, com restaurantes na beira da água."
         },
         theSecret: {
-            en: "Get off at stop 16. It is the one for the waterfall, 10 to 15 min on foot, and there are restaurants right there for lunch. The falls are better after rain.",
+            en: "Get off at stop 16. It's the one for the waterfall, 10 to 15 min on foot, and there are restaurants right there for lunch. The falls are better after rain.",
             pt: "Desça no ponto 16. É o da cachoeira, 10 a 15 min a pé, e tem restaurante ali do lado pro almoço. A queda fica mais bonita depois de chuva."
         },
         effort: { en: "Easy", pt: "Fácil" },
@@ -318,7 +318,7 @@ const gems = [
         effortDetail: { en: "On the beach at Pântano do Sul, in the south", pt: "Na praia do Pântano do Sul, no sul da ilha" },
         bestTime: { en: "Lunch", pt: "Almoço" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "It is a long way south. Leave time for summer traffic.", pt: "É longe, no sul da ilha. No verão, conte com trânsito." },
+        warning: { en: "It's a long way south. Leave time for summer traffic.", pt: "É longe, no sul da ilha. No verão, conte com trânsito." },
         tags: ["seafood", "notes", "family-run"]
     },
     {
@@ -399,8 +399,8 @@ const gems = [
             pt: "Ilha pequena em frente ao Campeche, tombada pelo Iphan em 2000. Tem 167 gravuras rupestres registradas e limite de 800 visitantes por dia."
         },
         theSecret: {
-            en: "Don't spend the whole visit on the sand. Ask the guides for the Letreiro trail: that one site has 38 engravings, more than any other on the island.",
-            pt: "Não passe a visita toda na areia. Peça aos guias a trilha do Letreiro: só ali são 38 gravuras, mais do que em qualquer outro ponto da ilha."
+            en: "Before you settle on the sand, ask the guides for the Letreiro trail. That one site has 38 engravings, more than any other on the island.",
+            pt: "Antes de se esticar na areia, peça aos guias a trilha do Letreiro. Só ali são 38 gravuras, mais do que em qualquer outro ponto da ilha."
         },
         effort: { en: "Moderate", pt: "Moderado" },
         effortDetail: { en: "Boat from Campeche, Armação or Barra da Lagoa", pt: "Barco do Campeche, da Armação ou da Barra da Lagoa" },
@@ -416,7 +416,7 @@ const gems = [
         category: { en: "Rare Experience", pt: "Experiência Rara" },
         nickname: { en: "The ox that comes back to life", pt: "O boi que ressuscita" },
         description: {
-            en: "Street play with live singing, where an ox dies and comes back to life. There is a giant doll called Maricota and a cloth monster, the Bernunça.",
+            en: "Street play with live singing, where an ox dies and comes back to life. There's a giant doll called Maricota and a cloth monster, the Bernunça.",
             pt: "Brincadeira de rua com cantoria, em que o boi morre e ressuscita. Tem a Maricota, uma boneca gigante, e a Bernunça, um bicho de pano sempre com fome."
         },
         theSecret: {
@@ -425,9 +425,9 @@ const gems = [
         },
         effort: { en: "Easy", pt: "Fácil" },
         effortDetail: { en: "Neighborhood fairs, holidays and street parties", pt: "Feiras, feriados e festas de bairro" },
-        bestTime: { en: "When there is a show on the calendar", pt: "Quando tiver apresentação marcada" },
+        bestTime: { en: "When there's a show on the calendar", pt: "Quando tiver apresentação marcada" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "There is no fixed date or place, and the group performs all over the city. Check first.", pt: "Não tem data nem lugar fixo, e o grupo roda a cidade toda. Confira antes." },
+        warning: { en: "There's no fixed date or place, and the group performs all over the city. Check first.", pt: "Não tem data nem lugar fixo, e o grupo roda a cidade toda. Confira antes." },
         tags: ["folklore", "street-theater", "kids"]
     },
     {
@@ -465,8 +465,8 @@ const gems = [
             pt: "A renda de bilro veio com os açorianos no século 18. O Casarão da Lagoa, um centro cultural, tem exposição de renda e uma lojinha com peças daqui."
         },
         theSecret: {
-            en: "The nickname is an old saying from fishing villages. Buy from the lacemaker herself and ask how long the piece took. It can be weeks, or months.",
-            pt: "O apelido é um ditado antigo das vilas de pescadores. Compre direto da rendeira e pergunte quanto tempo a peça levou. Pode ser semanas, ou meses."
+            en: "\"Where there are nets, there is lace\" is an old saying from the fishing villages. Buy from the lacemaker herself and ask how long the piece took. It can be weeks, or months.",
+            pt: "\"Onde há rede, há renda\" é um ditado antigo das vilas de pescadores. Compre direto da rendeira e pergunte quanto tempo a peça levou. Pode ser semanas, ou meses."
         },
         effort: { en: "Easy", pt: "Fácil" },
         effortDetail: { en: "Centro Cultural Bento Silvério, in central Lagoa", pt: "Centro Cultural Bento Silvério, no centrinho da Lagoa" },
@@ -536,7 +536,7 @@ const gems = [
         effortDetail: { en: "By car, uphill from Ribeirão da Ilha", pt: "De carro, subindo pelo Ribeirão da Ilha" },
         bestTime: { en: "Daytime", pt: "Durante o dia" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "People live and work here. Arrange your visit first, and bring a driver who isn't tasting.", pt: "É lugar de gente morando e trabalhando. Combine a visita antes e vá com motorista que não beba." },
+        warning: { en: "This is people's home and workplace, so arrange your visit first. And bring a driver who isn't tasting.", pt: "É lugar de gente morando e trabalhando. Combine a visita antes e vá com motorista que não beba." },
         tags: ["cachaca", "rural", "family-run"]
     },
     {
@@ -557,7 +557,7 @@ const gems = [
         effortDetail: { en: "By car or bus to Praia do Forte", pt: "De carro ou ônibus até a Praia do Forte" },
         bestTime: { en: "Late afternoon", pt: "Fim de tarde" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Buying online? Check the fort and the date, because tickets are not refunded.", pt: "Vai comprar pela internet? Confira a fortaleza e a data, porque não tem reembolso." },
+        warning: { en: "If you buy online, check the fort and the date, because tickets aren't refunded.", pt: "Se comprar pela internet, confira a fortaleza e a data, porque não tem reembolso." },
         tags: ["fort", "history", "free-sunday"]
     },
     {
@@ -571,7 +571,7 @@ const gems = [
             pt: "A figueira antiga no meio da praça principal do Centro. Foi plantada por volta de 1870, perto de onde hoje fica a escadaria da catedral, e veio pra cá em 1891."
         },
         theSecret: {
-            en: "Local superstition: walk around it once and you will come back to Florianópolis. Twice, you find love. Three times, you get married.",
+            en: "Local superstition: walk around it once and you'll come back to Florianópolis. Twice, you find love. Three times, you get married.",
             pt: "Superstição da terra: uma volta em torno dela e você volta pra Florianópolis. Duas, encontra um amor. Três, casa."
         },
         effort: { en: "Easy", pt: "Fácil" },

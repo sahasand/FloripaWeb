@@ -8,7 +8,7 @@ const beaches = [
         type: { en: "Wild Beach", pt: "Praia Selvagem" },
         region: { en: "South", pt: "Sul" },
         description: {
-            en: "No road gets here. You climb over the hill from Pântano do Sul in about an hour, or take the longer coastal trail from Matadeiro. The payoff is open surf with a freshwater lagoon right behind the sand.",
+            en: "No road gets here. You climb over the hill from Pântano do Sul in about an hour, or take the longer coastal trail from Matadeiro. At the end there's open surf, with a freshwater lagoon right behind the sand.",
             pt: "Aqui não chega estrada. Você sobe o morro pelo Pântano do Sul em mais ou menos uma hora ou vai pela trilha mais longa do Matadeiro. No fim, mar aberto com uma lagoa de água doce logo atrás da areia."
         },
         waves: 5, crowds: 2, infrastructure: 0,
@@ -172,8 +172,8 @@ const beaches = [
         type: { en: "Surf and Dunes", pt: "Surf e Dunas" },
         region: { en: "East", pt: "Leste" },
         description: {
-            en: "Surf history lives here: the 1986 Hang Loose Pro brought the World Tour back to Brazil on these waves. Not surfing? Rent a sandboard at the dunes on the way in and climb up for the view of the lagoon.",
-            pt: "Foi aqui que o Hang Loose Pro de 1986 trouxe o Circuito Mundial de surf de volta ao Brasil. Não surfa? Alugue uma prancha de sandboard nas dunas da entrada e suba pra ver a lagoa lá de cima."
+            en: "The 1986 Hang Loose Pro, held here, brought the World Tour back to Brazil. If you don't surf, rent a sandboard at the dunes on the way in and climb up to see the lagoon.",
+            pt: "Foi aqui que o Hang Loose Pro de 1986 trouxe o Circuito Mundial de surf de volta ao Brasil. Se você não surfa, alugue uma prancha de sandboard nas dunas da entrada e suba pra ver a lagoa lá de cima."
         },
         waves: 5, crowds: 4.5, infrastructure: 4,
         water: { en: "Strong surf and dangerous rip currents", pt: "Ondas fortes e correntes de retorno perigosas" },
@@ -199,8 +199,8 @@ const beaches = [
         type: { en: "Surf and Social Life", pt: "Surf e Movimento" },
         region: { en: "East", pt: "Leste" },
         description: {
-            en: "Soft sand, strong waves and a young crowd that stays until late afternoon. It has a long tradition of welcoming LGBT+ visitors. Gabriel Medina won a pro contest here in 2009, at age 15.",
-            pt: "Areia fofa, onda forte e uma galera jovem que fica até o fim da tarde. É uma praia com longa tradição de receber bem o público LGBT+. Em 2009, Gabriel Medina venceu um campeonato aqui, aos 15 anos."
+            en: "The sand is soft, the waves are strong and a young crowd stays until late afternoon. LGBT+ visitors have long been welcome here. In 2009 Gabriel Medina won a pro contest on these waves, at age 15.",
+            pt: "A areia é fofa, a onda é forte e a galera jovem fica até o fim da tarde. O público LGBT+ há muito tempo é bem recebido aqui. Em 2009, aos 15 anos, Gabriel Medina venceu um campeonato nessas ondas."
         },
         waves: 5, crowds: 5, infrastructure: 3.5,
         water: { en: "Strong surf. It gets deep fast near the edge", pt: "Ondas fortes. Fica fundo rápido perto da beira" },
@@ -309,8 +309,8 @@ const beaches = [
         type: { en: "Surf, Kites and Whales", pt: "Surf, Kite e Baleias" },
         region: { en: "South", pt: "Sul" },
         description: {
-            en: "A long open beach facing Ilha do Campeche. Surfers wait for a south swell and its long right-handers, kites fill the sky on windy days, and in winter right whales sometimes pass close to shore.",
-            pt: "Uma praia comprida e aberta, de frente pra Ilha do Campeche. Surfista espera a ondulação de sul e as direitas longas, em dia de vento o céu enche de kite e no inverno às vezes passa baleia-franca perto da areia."
+            en: "A long open beach facing Ilha do Campeche. Surfers wait for a south swell and its long right-handers. On windy days you'll see a lot of kites, and in winter right whales sometimes pass close to shore.",
+            pt: "Uma praia comprida e aberta, de frente pra Ilha do Campeche. Surfista espera a ondulação de sul e as direitas longas. Em dia de vento o céu enche de kite, e no inverno às vezes passa baleia-franca perto da areia."
         },
         waves: 4, crowds: 4, infrastructure: 4,
         water: { en: "Open, rough and cold", pt: "Mar aberto, agitado e frio" },
@@ -417,8 +417,8 @@ const beaches = [
         type: { en: "Fishing Village", pt: "Vila de Pescadores" },
         region: { en: "South", pt: "Sul" },
         description: {
-            en: "Boats on the sand, nets drying and lunch with your feet almost in the water. People have fished here for some 5,000 years. At Bar do Arante, handwritten notes from visitors cover the walls.",
-            pt: "Barco na areia, rede secando e almoço quase com o pé na água. Aqui se pesca há uns 5 mil anos. No Bar do Arante, as paredes são cobertas de bilhetes escritos à mão por quem passou por lá."
+            en: "There are boats on the sand and nets out to dry, and you eat lunch almost with your feet in the water. People have fished here for some 5,000 years. At Bar do Arante, handwritten notes from visitors cover the walls.",
+            pt: "Tem barco na areia, rede secando e almoço quase com o pé na água. Aqui se pesca há uns 5 mil anos. No Bar do Arante, as paredes são cobertas de bilhetes escritos à mão por quem passou por lá."
         },
         waves: 2.5, crowds: 3, infrastructure: 4,
         water: { en: "Cold. Usually calmer near the boats, rougher toward Açores", pt: "Fria. Em geral mais calma perto dos barcos, mais agitada pros lados dos Açores" },
@@ -498,7 +498,7 @@ const beaches = [
         type: { en: "Freshwater Lagoon", pt: "Lagoa de Água Doce" },
         region: { en: "South", pt: "Sul" },
         description: {
-            en: "No salt and no waves: the largest freshwater lagoon on the Santa Catarina coast, inside a protected park with trees down to the sand. It has the Blue Flag for summer 2026/27.",
+            en: "This is the largest freshwater lagoon on the Santa Catarina coast, inside a protected park with trees down to the sand. There are no waves at all. It has the Blue Flag for summer 2026/27.",
             pt: "Sem sal e sem onda: a maior lagoa de água doce do litoral catarinense, dentro de um parque protegido e com árvore até perto da areia. Tem a Bandeira Azul no verão 2026/27."
         },
         waves: 1, crowds: 3, infrastructure: 3,
@@ -537,8 +537,8 @@ const beaches = [
         bestTime: { en: "Lunch, or late afternoon for the sunset", pt: "Almoço, ou fim de tarde pelo pôr do sol" },
         bestSeason: { en: "Year-round. The Fenaostra festival is in October, downtown", pt: "O ano todo. A Fenaostra é em outubro, no centro" },
         proTip: {
-            en: "New to oysters? Order them gratinated first, then raw with lime. Book ahead on weekends.",
-            pt: "Nunca comeu ostra? Comece pela gratinada e depois prove a crua com limão. Em fim de semana, reserve antes."
+            en: "If you've never had oysters, start with them gratinated, then try one raw with lime. Book ahead on weekends.",
+            pt: "Se você nunca comeu ostra, comece pela gratinada e depois prove a crua com limão. Em fim de semana, reserve antes."
         },
         access: { en: "Drive right up on a slow, scenic road", pt: "Dá pra chegar de carro, por uma estrada lenta e bonita" },
         tags: ["oysters", "gastronomy", "history", "sunset", "Azorean"],
@@ -554,8 +554,8 @@ const beaches = [
         type: { en: "Beach Clubs", pt: "Beach Clubs" },
         region: { en: "North", pt: "Norte" },
         description: {
-            en: "Mansions without walls, beach clubs and a flat, warm sea. It came first among urban beaches in a 2025 Ibero-American ranking. New Year's and Carnival are the loud weeks, May is a different place.",
-            pt: "Mansões sem muro, beach clubs e um mar morno que parece piscina. Ficou em primeiro entre as praias urbanas num ranking ibero-americano de 2025. No Réveillon e no Carnaval ferve, em maio é outro lugar."
+            en: "This is the one with the mansions without walls and the beach clubs, on a flat, warm sea. It came first among urban beaches in a 2025 Ibero-American ranking. New Year's and Carnival are loud. In May you'd hardly recognize it.",
+            pt: "É a praia das mansões sem muro e dos beach clubs, com um mar morno que parece piscina. Ficou em primeiro entre as praias urbanas num ranking ibero-americano de 2025. No Réveillon e no Carnaval ferve. Em maio nem parece a mesma."
         },
         waves: 1, crowds: 5, infrastructure: 5,
         water: { en: "Calm, warm and shallow", pt: "Calma, morna e rasa" },
@@ -593,8 +593,8 @@ const beaches = [
         bestTime: { en: "Morning", pt: "De manhã" },
         bestSeason: { en: "Summer, or March for fewer people", pt: "Verão, ou março pra pegar menos gente" },
         proTip: {
-            en: "Walk to the beach through the alamedas instead of along the main street. They're green, quiet and free of cars.",
-            pt: "Vá pra praia pelas alamedas em vez da rua principal. São verdes, tranquilas e sem carro."
+            en: "Walk to the beach through the alamedas instead of along the main street. They're green and there are no cars.",
+            pt: "Vá pra praia pelas alamedas em vez da rua principal. São verdes e não passa carro."
         },
         access: { en: "Drive right up", pt: "Dá pra chegar de carro" },
         tags: ["family", "calm", "quiet", "Niemeyer"],
@@ -743,8 +743,8 @@ const beaches = [
         type: { en: "Big Beach Town", pt: "Bairro Grande de Praia" },
         region: { en: "North", pt: "Norte" },
         description: {
-            en: "A full beach town with buffets, ice cream queues and dunes at the end. Pick your corner: the right side has almost no waves, the left side has surf. The name is said to come from an English ship that sank here.",
-            pt: "Um bairro inteiro de praia, com buffet, fila de sorvete e dunas no fim. Escolha seu canto: o direito quase não tem onda, o esquerdo tem surf. Dizem que o nome vem de um navio inglês que afundou aqui."
+            en: "A full beach town, with buffets, ice cream queues and dunes at the end. The right side has almost no waves and the left side has surf, so pick your corner. The name is said to come from an English ship that sank here.",
+            pt: "Um bairro inteiro de praia, com buffet, fila de sorvete e dunas no fim. O canto direito quase não tem onda e o esquerdo tem surf, então escolha o seu. Dizem que o nome vem de um navio inglês que afundou aqui."
         },
         waves: 2.5, crowds: 5, infrastructure: 5,
         water: { en: "Warm. Calm on the right, stronger on the left", pt: "Morna. Calma no canto direito, mais forte no esquerdo" },
@@ -799,8 +799,8 @@ const beaches = [
         type: { en: "Wind Sports and Dinner", pt: "Vela, SUP e Jantar" },
         region: { en: "Lagoon", pt: "Lagoa" },
         description: {
-            en: "Kites and windsurfers when it blows, stand-up paddle when it doesn't, and dozens of restaurants for afterwards. Schools and rentals line Avenida das Rendeiras, including lessons for beginners.",
-            pt: "Com vento, kite e windsurf. Sem vento, SUP. E dezenas de restaurantes pra depois. As escolas e os aluguéis ficam na Avenida das Rendeiras, com aula pra iniciante."
+            en: "When it blows, the lagoon fills with kites and windsurfers. When it doesn't, people paddle. Schools and rentals line Avenida das Rendeiras, with lessons for beginners and dozens of restaurants for afterwards.",
+            pt: "Quando venta, a lagoa enche de kite e windsurf. Quando não venta, o pessoal rema de SUP. As escolas e os aluguéis ficam na Avenida das Rendeiras, com aula pra iniciante e dezenas de restaurantes pra depois."
         },
         waves: 1, crowds: 4, infrastructure: 5,
         water: { en: "Flat and brackish. Some spots are often unfit for swimming", pt: "Parada e salobra. Alguns pontos costumam ficar impróprios pra banho" },
@@ -853,8 +853,8 @@ const beaches = [
         type: { en: "Bayside Fishing Village", pt: "Vila de Pescadores na Baía" },
         region: { en: "North Bay", pt: "Baía Norte" },
         description: {
-            en: "Just past Santo Antônio and slower still. Shallow bay water, seafood bars and a small park on the point where you can sit and watch the sunset. The name means shell mound, a trace of the first islanders.",
-            pt: "Logo depois de Santo Antônio, e mais devagar ainda. Água rasa de baía, bares de frutos do mar e um parque na ponta pra ver o pôr do sol. O nome quer dizer monte de conchas, marca dos primeiros moradores."
+            en: "It's just past Santo Antônio and slower still. The bay water is shallow, there are seafood bars, and you can watch the sunset from a small park on the point. The name means shell mound, a trace of the first islanders.",
+            pt: "Fica logo depois de Santo Antônio, e é mais devagar ainda. A água da baía é rasa, tem bares de frutos do mar e um parque na ponta pra ver o pôr do sol. O nome quer dizer monte de conchas, marca dos primeiros moradores."
         },
         waves: 1, crowds: 2, infrastructure: 3,
         water: { en: "Calm and shallow, with some mud and algae", pt: "Calma e rasa, com um pouco de lodo e algas" },

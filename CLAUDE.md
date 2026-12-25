@@ -43,6 +43,7 @@ The idea (redesign of 2026-12-24): **the wind picks the beach.** One 3D island, 
 ## Copy
 
 - Informal Brazilian Portuguese ("pra", "você"), like a friend who lives there. No em dashes, no decorative emoji, no brochure words.
+- Run the `humanizer` skill on new copy in both languages. Watch for verbless list openers ("Wide streets, big houses, calm sea"), "No car? Stay..." questions and "it's X, not Y".
 - No invented facts. Beaches, prices and secrets were fact-checked on 2026-12-24; anything without support was removed. Prices, opening hours, dog rules and Blue Flags change every season.
 - `beach.md`, `stay.md` and `hiddengems.md` are the old research notes. They contain mistakes that the JS data fixes. Don't copy from them.
 

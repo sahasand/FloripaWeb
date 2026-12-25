@@ -80,9 +80,9 @@
     const caixas = [], W = palco.clientWidth, A = palco.clientHeight, pp = S.modo === 'praia' && pipa && !S.tela ? I.pipa() : null; if (pp) { pipa.style.transform = `translate(${pp[0].toFixed(1)}px,${pp[1].toFixed(1)}px)`; caixas.push([pp[0] - 42, pp[1] - 52, 84, 100]); if (!pipa.classList.contains('usada')) caixas.push([pp[0] - 68, pp[1] + 50, 136, 32]); }
     if (I.E.tampa && S.tela !== 'item') caixas.push([0, 0, I.E.tampa.x - (W < 761 ? 34 : 62), I.E.tampa.y - (W < 761 ? 34 : 62) + 4]);
     for (const b of vis) {
-      const e = tags.get(b), [x, y, w] = I.topo(b), X = Math.min(W - b.lw - 6, Math.max(6, x - b.lw / 2)), Y = y - b.lh - 9, eu = b === S.item || b === S.sobre;
-      const ok = w > 0 && x > 0 && x < W && Y > 0 && Y < A && (eu || !caixas.some(c => X < c[0] + c[2] + 4 && X + b.lw + 4 > c[0] && Y < c[1] + c[3] + 3 && Y + b.lh + 3 > c[1]));
-      if (ok) { caixas.push([X, Y, b.lw, b.lh]); e.style.transform = `translate(${X.toFixed(1)}px,${Y.toFixed(1)}px)`; } e.className = ok ? eu ? 'on eu' : 'on' : '';
+      const e = tags.get(b), [x, y, w] = I.topo(b), eu = b === S.item || b === S.sobre, lw = eu ? b.lw * 1.15 : b.lw, X = Math.min(W - lw - 6, Math.max(6, x - lw / 2)), Y = y - b.lh - 9;
+      const ok = w > 0 && x > 0 && x < W && Y > 0 && Y < A && (eu || !caixas.some(c => X < c[0] + c[2] + 4 && X + lw + 4 > c[0] && Y < c[1] + c[3] + 3 && Y + b.lh + 3 > c[1]));
+      if (ok) { caixas.push([X, Y, lw, eu ? b.lh * 1.15 : b.lh]); e.style.transform = `translate(${X.toFixed(1)}px,${Y.toFixed(1)}px)`; } e.className = ok ? eu ? 'on eu' : 'on' : '';
     }
     if (t - ultK > .03 || parado) { ultK = t; const k = S.modo === 'praia' ? -I.lado() * Math.min(16, I.E.kmhA * .5) : 0, r = S.modo === 'praia' && !parado ? Math.min(3, I.E.kmhA * .07) : 0; letras.forEach((e, i) => e.style.setProperty('--k', (k + Math.sin(t * 3.4 - i * .55) * r).toFixed(1) + 'deg')); }
   }
@@ -108,7 +108,11 @@
       h = `<div><p class="frase" role="status">${fr}</p><p class="sub">${sb}${cl}</p><div class="dias" role="group" aria-label="${T.quando}">${S.vivo ? S.vivo.dias.map((x, i) => `<button data-a="dia" data-i="${i}" aria-pressed="${S.fonte !== 'mexe' && S.dia === i}">${diaNome(x, i)}</button>`).join('') : ''}${S.fonte === 'mexe' ? S.vivo ? '' : '' : `<button class="texto" data-a="sul">${T.sul}</button>`}</div></div><div class="acoes"><button class="bt" data-a="quiz">${T.ajuda}</button></div>`;
     } else if (S.modo === 'ficar') h = `<div><p class="frase">${T.ficarFrase}</p><p class="sub">${T.ficarSub}</p></div><div class="acoes"><button class="bt" data-a="quiz">${T.ajuda}</button></div>`;
     else { const n = gems.length, k = S.vistos.size; h = `<div><p class="frase">${f(T.segredoFrase, { n })}</p><p class="sub">${k >= n ? T.achouTodos : T.segredoSub + (k ? ' ' + f(T.achou, { k, n }) : '')}</p></div><div class="acoes"><button class="bt" data-a="bruxa">${T.bruxa}</button></div>`; }
-    if (pe.dataset.h !== h) { const a0 = pe.offsetHeight; pe.innerHTML = h; if (I && !S.tela && Math.abs(pe.offsetHeight - a0) > 4) requestAnimationFrame(() => { if (!S.tela) I.enquadrar(margens()); }); pe.dataset.h = h; if (foco) { const e = [...pe.querySelectorAll('[data-a]')].find(e => e.dataset.a + (e.dataset.i || '') === foco) || pe.querySelector('[data-a]'); e && e.focus({ preventScroll: true }); } }
+    if (pe.dataset.h !== h) {
+      // swap only the parts that changed: a button replaced while a finger is on it would lose the tap
+      const a0 = pe.offsetHeight, novo = document.createElement('div'); novo.innerHTML = h;
+      if (pe.children.length !== novo.children.length) pe.replaceChildren(...novo.children); else [...novo.children].forEach((n, i) => { if (pe.children[i].outerHTML !== n.outerHTML) pe.children[i].replaceWith(n); });
+      if (I && !S.tela && Math.abs(pe.offsetHeight - a0) > 4) requestAnimationFrame(() => { if (!S.tela) I.enquadrar(margens()); }); pe.dataset.h = h; if (foco) { const e = [...pe.querySelectorAll('[data-a]')].find(e => e.dataset.a + (e.dataset.i || '') === foco) || pe.querySelector('[data-a]'); e && e.focus({ preventScroll: true }); } }
   }
 
   /* panel */
