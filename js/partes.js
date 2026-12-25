@@ -15,13 +15,15 @@ var PARTES = (function () {
   function luz(visto) { var c = visto ? '#FF5CA8' : '#F4FF9A'; return '<svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="' + c + '" opacity=".28"/><circle cx="16" cy="16" r="8.500" fill="' + c + '" opacity=".5"/><circle cx="16" cy="16" r="4.500" fill="#fff"/></svg>'; }
   var nome = function (x, l) { return typeof x === 'string' ? x : x[l]; };
   var PARAM = { praia: 'praia', ficar: 'bairro', segredo: 'segredo' };
+  // each beach has its own page, next to the main ones of its language
+  var pagina = function (id, l) { return (l === 'en' ? 'beaches/' : 'praias/') + id + '.html'; };
   function linha(modo, it, l, base) {
-    var ic = modo === 'praia' ? guarda(it.cor, 2) : casa(it.cor);
-    return '<li data-id="' + it.id + '"><a href="' + (base || '') + '?' + PARAM[modo] + '=' + it.id + '">' + ic + '<span class="ln"><strong>' + nome(it.name, l) + '</strong> <span class="reg">' + nome(it.region, l) + '</span></span><span class="ld">' + it.description[l] + '</span></a></li>';
+    var ic = modo === 'praia' ? guarda(it.cor, 2) : casa(it.cor), href = modo === 'praia' ? pagina(it.id, l) : (base || '') + '?' + PARAM[modo] + '=' + it.id;
+    return '<li data-id="' + it.id + '"><a href="' + href + '">' + ic + '<span class="ln"><strong>' + nome(it.name, l) + '</strong> <span class="reg">' + nome(it.region, l) + '</span></span><span class="ld">' + it.description[l] + '</span></a></li>';
   }
   function historia(it, l, T) {
     return '<details data-id="' + it.id + '" id="s-' + it.id + '"><summary>' + luz(false) + '<span>' + nome(it.name, l) + ' <span class="apelido">' + nome(it.nickname, l) + '</span></span></summary><div class="hist"><p>' + it.description[l] + '</p><p class="seg">' + it.theSecret[l] + '</p>' + (it.warning && it.warning[l] ? '<p class="at"><strong>' + T.f.atencao + ':</strong> ' + it.warning[l] + '</p>' : '') + '</div></details>';
   }
-  return { CORES: CORES, fill: fill, guarda: guarda, casa: casa, luz: luz, nome: nome, linha: linha, historia: historia, PARAM: PARAM };
+  return { CORES: CORES, fill: fill, guarda: guarda, casa: casa, luz: luz, nome: nome, linha: linha, historia: historia, pagina: pagina, PARAM: PARAM };
 })();
 if (typeof module !== 'undefined') module.exports = PARTES;

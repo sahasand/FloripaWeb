@@ -88,4 +88,5 @@ h1 .p { display: inline-block; white-space: nowrap; } h1 .l { display: inline-bl
 @media (max-width: 47.5rem) and (max-height: 700px) { h1 { font-size: 2.4rem; } .pe .sub { display: none; } }
 @media (max-height: 640px) and (min-width: 47.51rem) { h1 { font-size: 2.6rem; } .pe .sub { display: none; } .dias { margin-top: .4rem; } }
 @media (max-height: 35rem) and (min-width: 40rem) { .palco { min-height: 20rem; } h1 { font-size: 2.2rem; top: 3.4rem; } h1::before { content: ""; position: absolute; z-index: -1; inset: -8rem -100vw -1.1rem; background: linear-gradient(var(--ceu) 80%, transparent); transition: background-color .8s; } .pe { padding-bottom: 1.6rem; } .pe .frase { font-size: 1.3rem; } .painel { top: 3.6rem; } }
+@media (max-width: 22.5rem) { .topo nav { margin-left: -.6rem; } .topo nav a { padding-inline: .6rem; font-size: 1rem; white-space: nowrap; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

@@ -63,11 +63,11 @@ window.Vento = (() => {
     }
     return [ang, terra / n];
   }
-  function estado(p, de, kmh) {
+  // how much hills block this wind, and how much land it crosses
+  function nota(p, de) {
     let a = 0, t = 0; for (const o of [-12, 0, 12]) { const m = medir(p, de + o); a += m[0] / 3; t += m[1] / 3; }
-    const morro = ss(2.5, 7, a), terra = ss(.45, .8, t), sente = kmh * (1 - .7 * Math.max(morro, terra * .5));
-    const nivel = sente <= 14.5 ? 2 : sente <= 20.5 ? 1 : 0;
-    return { nivel, sente, aberto: 1 - ss(12.5, 23, sente), tipo: kmh < 9 ? 'fraco' : morro > .5 ? 'morro' : terra > .5 ? 'terra' : 'mar' };
+    return [ss(2.5, 7, a), ss(.45, .8, t)];
   }
-  return { carregar, mundo, altura, dist, praia, estado, ss };
+  function estado(p, de, kmh) { const s = TEMPO.estado(...nota(p, de), kmh); s.aberto = 1 - ss(12.5, 23, s.sente); return s; }
+  return { carregar, mundo, altura, dist, praia, nota, estado, ss };
 })();

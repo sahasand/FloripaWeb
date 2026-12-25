@@ -14,15 +14,34 @@ The idea (redesign of 2026-12-24): **the wind picks the beach.** One 3D island, 
 
 ## Commands
 
-- **After any change to texts, data, CSS or JS:** `node tools/gerar.js`. It rewrites the 8 HTML pages and `sitemap.xml`. Never edit the HTML by hand. It also renews the version numbers that make browsers fetch changed files.
+- **After any change to texts, data, CSS or JS:** `node tools/gerar.js`. It rewrites the 72 HTML pages and `sitemap.xml` (a page keeps its old date there if its content didn't change). Never edit the HTML by hand. It also renews the version numbers that make browsers fetch changed files.
+- **After moving a beach or changing the relief:** `node tools/abrigo.js`, then `gerar.js`. **After changing a beach name or the map look:** `node tools/cartoes.js` (link previews in `images/praias/`). Both need Google Chrome.
 - **View:** open `index.html`, or `python3 -m http.server 8000`. Add `?sem3d` to see the version without 3D.
 - **Link previews** (`images/og-*.jpg`, 1200x630) and the still pictures for browsers without 3D (`images/ilha-*.webp`) are screenshots of the site itself. Retake them if the look changes.
+
+## Beach pages
+
+`praias/<id>.html` and `en/beaches/<id>.html`, 32 each, written by `tools/praia.js` (template) with `css/praia.css` and `js/praia.js`. They exist so a search like "Praia Mole" has a page to land on; before, every beach lived inside the home page.
+
+- The umbrella seen from above has stripes where hills block a 25 km/h wind and arrows where it gets in. It comes from `js/abrigo.js`, the same wind model as the island run once for every 5 degrees (checked: both agree). The rule itself is in `js/tempo.js`, shared by both.
+- All pages crop the same `images/mapa.svg`. 1 unit = 10 m.
+- The page works without JavaScript or without the wind service: it shows which winds the hills block.
+- In the list on the home page the links go to these pages, but a click opens the island panel instead, which has its own link to the page.
+- "Se o nordeste apertar, tente..." picks the two nearest beaches that hills protect from that wind, skipping long trails, boats and the places people don't swim.
+- The dog line is left out for lagoons, villages, Ilha do Campeche and Novo Campeche, where the rule wasn't confirmed.
+
+## Search (checked 2026-12-24, before the beach pages)
+
+- Search Console, last 3 months: 2 clicks, 72 impressions, 4 pages indexed. Analytics, last 30 days: 9 users, about 1 second each, probably bots.
+- Google had last read the sitemap on 2026-01-07. Resubmitted 2026-12-24: read the same day, 8 pages.
+- Requesting indexing has a daily limit shared by all the sites in the account. It was used up that day, so no page was requested yet.
 
 ## Files
 
 - `js/textos.js`: all interface copy, `pt` and `en`. Always change both.
 - `js/beaches.js` (32), `js/neighborhoods.js` (18), `js/gems.js` (27): the data, each text as `{ en, pt }`. `js/lugares.js` holds the map position of beaches and neighborhoods; secrets carry their own `coords`. A new entry needs both.
 - `js/vento.js`: shelter. For each beach it walks 4.2 km upwind over the real terrain and scores the steepest hill and the share of land. An estimate, not a local's word: gusts, rain and currents are not in it, and the page says so.
+- `js/tempo.js`: live wind and the shelter rule, shared by the island and the beach pages.
 - `js/ilha.js`: the 3D island in raw WebGL2 (sea, terrain, umbrellas, houses, lights, kite, witch, camera). Colors per mood are at the top. Returns null without WebGL2, and the page then uses the still picture.
 - `js/app.js`: everything around it (live wind, questions, details panel, list, addresses, events).
 - `js/partes.js`: small drawings and list rows shared by the browser and the generator.
@@ -51,4 +70,6 @@ The idea (redesign of 2026-12-24): **the wind picks the beach.** One 3D island, 
 
 - Not yet tried on a real phone (tested in Chrome and WebKit, 320 to 1920px).
 - A local should look over the shelter results and the neighborhood prices.
+- Neighborhoods could get their own pages too, like the beaches.
+- After publishing new pages: resubmit the sitemap in Search Console and request indexing for the main ones (about 10 a day).
 - The design before 2026-12-24 (and its images) is in git at commit `6ccf027`.

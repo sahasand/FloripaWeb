@@ -1,0 +1,14 @@
+/* Link previews of the beach pages: images/praias/<id>.jpg, 1200x630, no words besides the name, so both languages share them.
+   Run after changing a beach or the look:  node tools/cartoes.js   Needs Google Chrome and macOS (sips makes the JPG). */
+const fs = require('fs'), os = require('os'), path = require('path'), vm = require('vm'), { execFile } = require('child_process');
+const R = path.join(__dirname, '..'), chrome = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', P = require('../js/partes.js'), { anel } = require('./praia.js');
+const c = {}; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(R, 'js/beaches.js'), 'utf8'), c); const praias = vm.runInContext('beaches', c); praias.forEach((b, i) => { b.cor = P.CORES[i % 6]; });
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'cartoes-')), fora = path.join(R, 'images/praias'), base = 'file://' + R + '/'; fs.mkdirSync(fora, { recursive: true });
+const roda = (p, a) => new Promise((ok, no) => execFile(p, a, { timeout: 40000 }, e => e ? no(e) : ok()));
+async function um(b) {
+  const nome = P.nome(b.name, 'pt'), maior = Math.max(...nome.split(' ').map(x => x.length)), html = path.join(tmp, b.id + '.html'), png = path.join(tmp, b.id + '.png');
+  fs.writeFileSync(html, `<!DOCTYPE html><meta charset="utf-8"><link rel="stylesheet" href="${base}css/site.css"><link rel="stylesheet" href="${base}css/praia.css"><style>html,body{width:1200px;height:630px;overflow:hidden}.c{position:relative;width:1200px;height:630px;background:#0784AC;overflow:hidden}.c .anel{position:absolute;left:560px;top:5px;width:620px}.e{position:absolute;inset:0 auto 0 0;width:530px;background:#FFD23F;padding:52px 30px 44px 52px;display:flex;flex-direction:column;justify-content:space-between}.e h1{position:static;max-width:none;font-size:${Math.min(116, Math.floor(1.72 * 448 / maior))}px;line-height:.92}.e h1::before{content:none}.e p{font:400 38px/1 var(--letra)}.e .ic{width:96px;height:96px;margin-left:-8px}#agora{display:none}</style><div class="c">${anel(b, 'pt', base, [])}<div class="e"><h1>${nome}</h1><div>${P.guarda(b.cor, 2)}<p>Vamos Floripa</p></div></div></div>`);
+  await roda(chrome, ['--headless=new', '--no-first-run', '--allow-file-access-from-files', '--hide-scrollbars', '--user-data-dir=' + path.join(tmp, 'u-' + b.id), '--virtual-time-budget=4000', '--window-size=1200,630', '--screenshot=' + png, 'file://' + html]);
+  await roda('/usr/bin/sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '82', png, '--out', path.join(fora, b.id + '.jpg')]);
+}
+(async () => { const fila = praias.slice(); await Promise.all([0, 1, 2, 3].map(async () => { while (fila.length) await um(fila.shift()); })); fs.rmSync(tmp, { recursive: true, force: true, maxRetries: 5 }); console.log(praias.length + ' previews written'); })().catch(e => { console.error(e); process.exit(1); });

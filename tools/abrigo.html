@@ -1,0 +1,53 @@
+<!DOCTYPE html><meta charset="utf-8"><title>abrigo</title>
+<script src="../js/mapa.js"></script><script src="../js/lugares.js"></script><script src="../js/vento.js"></script>
+<script>
+/* Opened by tools/abrigo.js. Runs the site's own wind model once for every beach and direction,
+   and traces the relief into the flat map used by the beach pages. 1 map unit = 10 m. */
+(async () => {
+  const LAGOS = ['lagoa-da-conceicao', 'costa-da-lagoa', 'lagoa-do-peri'], G = await Vento.carregar(), { w, h, KX, KZ, U0, V0 } = G, praias = {};
+  const dois = v => String(Math.round(v * 99)).padStart(2, '0');
+  for (const id in LUGARES.praias) {
+    const p = Vento.praia(...LUGARES.praias[id], LAGOS.includes(id)); let s = '';
+    for (let d = 0; d < 360; d += 5) { const n = Vento.nota(p, d); s += dois(n[0]) + dois(n[1]); }
+    praias[id] = { x: Math.round(p.x * 100), y: Math.round(p.z * 100), olha: Math.round(p.olha), v: s };
+  }
+  const ponto = o => { const r = {}; for (const id in o) { const [x, z] = Vento.mundo(...o[id]); r[id] = [Math.round(x * 100), Math.round(z * 100)]; } return r; };
+
+  // closed outlines of "value above level" (marching squares), simplified and rounded
+  function contorno(val, nivel, tol, areaMin) {
+    const W = w + 2, A = h + 2, v = (i, j) => i < 1 || j < 1 || i > w || j > h ? -1e3 : val((j - 1) * w + i - 1) - nivel, seg = new Map();
+    const lerp = (a, b) => Math.min(.999, Math.max(.001, a / (a - b)));
+    const px = (i, j) => { let x = ((i - .5) / w - U0) * KX * 100, y = ((j - .5) / h - V0) * KZ * 100; if (i <= 1) x -= 3000; if (j <= 1) y -= 3000; if (j >= h) y += 3000; return [x, y]; };
+    for (let j = 0; j < A - 1; j++) for (let i = 0; i < W - 1; i++) {
+      const a = v(i, j), b = v(i + 1, j), c = v(i + 1, j + 1), d = v(i, j + 1), k = (a > 0) | (b > 0) << 1 | (c > 0) << 2 | (d > 0) << 3; if (!k || k === 15) continue;
+      const T = ['h' + i + ',' + j, i + lerp(a, b), j], R = ['v' + (i + 1) + ',' + j, i + 1, j + lerp(b, c)], B = ['h' + i + ',' + (j + 1), i + lerp(d, c), j + 1], L = ['v' + i + ',' + j, i, j + lerp(a, d)];
+      const tab = { 1: [[L, T]], 2: [[T, R]], 3: [[L, R]], 4: [[R, B]], 5: [[L, T], [R, B]], 6: [[T, B]], 7: [[L, B]], 8: [[B, L]], 9: [[B, T]], 10: [[T, R], [B, L]], 11: [[B, R]], 12: [[R, L]], 13: [[R, T]], 14: [[T, L]] }[k];
+      for (const [p, q] of tab) seg.set(p[0], [p, q]);
+    }
+    let out = '', pts = 0;
+    while (seg.size) {
+      let [k, s] = seg.entries().next().value; const l = [];
+      while (s) { seg.delete(k); l.push(px(s[0][1], s[0][2])); k = s[1][0]; s = seg.get(k); }
+      let ar = 0; l.forEach((p, i) => { const q = l[(i + 1) % l.length]; ar += p[0] * q[1] - q[0] * p[1]; }); if (Math.abs(ar / 2) < areaMin || l.length < 4) continue;
+      const m = l.length >> 1, r = [...rdp(l.slice(0, m + 1), tol).slice(0, -1), ...rdp([...l.slice(m), l[0]], tol).slice(0, -1)].map(p => p.map(Math.round));
+      if (r.length < 3) continue; pts += r.length; const meio = i => { const a = r[i % r.length], b = r[(i + 1) % r.length]; return [Math.round((a[0] + b[0]) / 2), Math.round((a[1] + b[1]) / 2)]; };
+      let [cx, cy] = meio(r.length - 1), t = ''; out += `M${cx} ${cy}q`; const num = v => { t += (t && v >= 0 ? ' ' : '') + v; };
+      r.forEach((p, i) => { const m = meio(i); num(p[0] - cx); num(p[1] - cy); num(m[0] - cx); num(m[1] - cy); [cx, cy] = m; }); out += t + 'z';
+    }
+    return out;
+  }
+  function rdp(l, tol) {
+    const fica = new Uint8Array(l.length); fica[0] = fica[l.length - 1] = 1; const pilha = [[0, l.length - 1]];
+    while (pilha.length) { const [a, b] = pilha.pop(), [x0, y0] = l[a], dx = l[b][0] - x0, dy = l[b][1] - y0, n = Math.hypot(dx, dy); let m = 0, k = 0; for (let i = a + 1; i < b; i++) { const d = n < 1e-6 ? Math.hypot(l[i][0] - x0, l[i][1] - y0) : Math.abs(dx * (l[i][1] - y0) - dy * (l[i][0] - x0)) / n; if (d > m) { m = d; k = i; } } if (m > tol) { fica[k] = 1; pilha.push([a, k], [k, b]); } }
+    return l.filter((_, i) => fica[i]);
+  }
+  const c = G.costa, camadas = [
+    ['#0FA3B8', contorno(k => c[k], -1, 9, 2000)], ['#2FC5BE', contorno(k => c[k], -.36, 5, 900)], ['#8DEBD2', contorno(k => c[k], -.09, 3, 300)],
+    ['#8CCB3F', contorno(k => c[k], 0, 1.7, 60)], ['#6DBB8A', contorno(k => Math.min(c[k], (.5 - G.ilha[k]) * .4), 0, 3, 900)],
+    ['#FFD8BF', contorno(k => Math.min(G.urbano[k] - .45, c[k]), 0, 5, 700)], ['#FFE59A', contorno(k => G.areia[k], .42, 1.7, 40)],
+    ['#33A852', contorno(k => G.alt[k], .05, 4.500, 500)], ['#1F9150', contorno(k => G.alt[k], .15, 4.500, 500)], ['#0E7A50', contorno(k => G.alt[k], .27, 4.500, 500)],
+    ['#2FC5BE', contorno(k => G.agua[k], 0, 2.500, 200)]
+  ];
+  await fetch('/saida', { method: 'POST', body: JSON.stringify({ praias, bairros: ponto(LUGARES.bairros), camadas }) });
+})().catch(e => { fetch('/saida', { method: 'POST', body: JSON.stringify({ erro: e.stack }) }); });
+</script>

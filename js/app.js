@@ -18,29 +18,18 @@
   /* wind */
   const ventoNome = d => T.ventos[Math.round(d / 45) % 8];
   function medirTodas() { if (grade) for (const b of D.praia) b.st = Vento.estado(b, S.de, S.kmh); }
-  function frase(b) { const s = b.st, v = ventoNome(S.de); if (!s) return ''; if (s.tipo === 'fraco') return T.st.fraco; if (s.tipo === 'morro') return f(T.st.morro, { v }); return f(T.st[s.tipo + s.nivel], { v }); }
+  const frase = b => b.st ? TEMPO.frase(b.st, ventoNome(S.de), T) : '';
   function porVento(de, kmh, fonte, leve) {
     S.de = ((de % 360) + 360) % 360; S.kmh = kmh; S.fonte = fonte; medirTodas(); if (I) I.vento(S.de, S.kmh); aplicar(); desenharPe(); clearTimeout(porVento.t);
     porVento.t = setTimeout(() => { if (S.modo === 'praia') desenharLista(); if (S.tela === 'item' && S.modo === 'praia') { const e = painel.querySelector('.estado'); if (e) e.innerHTML = estadoHtml(S.item); } }, leve ? 260 : 0);
   }
   async function vivo() {
-    const pega = u => { const a = new AbortController(), t = setTimeout(() => a.abort(), 7000); return fetch(u, { signal: a.signal }).then(r => r.ok ? r.json() : Promise.reject()).finally(() => clearTimeout(t)); };
     try {
-      let d = null; try { d = JSON.parse(sessionStorage.getItem('floripa-vento')); } catch (e) {}
-      if (!d || Date.now() - d.t > 6e5) {
-        const [a, m] = await Promise.all([pega('https://api.open-meteo.com/v1/forecast?latitude=-27.6&longitude=-48.46&current=temperature_2m,wind_speed_10m,wind_direction_10m&hourly=wind_speed_10m,wind_direction_10m&timezone=America%2FSao_Paulo&forecast_days=5'),
-          pega('https://marine-api.open-meteo.com/v1/marine?latitude=-27.6&longitude=-48.35&current=wave_height&timezone=America%2FSao_Paulo').catch(() => null)]);
-        const dias = [{ de: a.current.wind_direction_10m, kmh: a.current.wind_speed_10m }], por = {};
-        a.hourly.time.forEach((t, i) => { const [dia, h] = t.split('T'), hr = +h.slice(0, 2); if (hr >= 10 && hr <= 16) (por[dia] = por[dia] || []).push([a.hourly.wind_direction_10m[i], a.hourly.wind_speed_10m[i]]); });
-        const hoje = a.current.time.split('T')[0];
-        Object.keys(por).sort().filter(k => k > hoje).slice(0, 4).forEach(k => { let x = 0, y = 0, s = 0; for (const [g, v] of por[k]) { x += Math.sin(g * Math.PI / 180) * v; y += Math.cos(g * Math.PI / 180) * v; s += v; } dias.push({ data: k, de: (Math.atan2(x, y) * 180 / Math.PI + 360) % 360, kmh: s / por[k].length }); });
-        d = { t: Date.now(), dias, ar: a.current.temperature_2m, onda: m && m.current.wave_height };
-        try { sessionStorage.setItem('floripa-vento', JSON.stringify(d)); } catch (e) {}
-      }
+      const d = await TEMPO.buscar();
       S.vivo = d; if (S.fonte === 'nada') porVento(d.dias[0].de, d.dias[0].kmh, 'vivo'); else desenharPe();
     } catch (e) { if (S.fonte === 'nada') { S.fonte = 'falhou'; desenharPe(); } }
   }
-  const diaNome = (d, i) => i === 0 ? T.hoje : i === 1 ? T.amanha : cap(new Date(d.data + 'T12:00').toLocaleDateString(l === 'pt' ? 'pt-BR' : 'en-US', { weekday: 'long' }).replace('-feira', ''));
+  const diaNome = (d, i) => TEMPO.dia(d, i, l, T);
 
   /* who matches the answers */
   const SEM_BANHO = ['ribeirao-da-ilha', 'santo-antonio-de-lisboa', 'lagoa-da-conceicao']; // calm water, but people go there to eat and look, not to swim
@@ -121,11 +110,11 @@
   const fato = (n, v, c) => v ? `<div${c ? ' class="todo"' : ''}><dt>${n}</dt><dd>${v}</dd></div>` : '';
   const estadoHtml = b => P.guarda(b.cor, b.st ? b.st.nivel : 2) + `<span>${frase(b)}</span>`;
   const mapa = b => `<a class="bt" href="https://www.google.com/maps/search/?api=1&query=${b.grupo === 'segredo' ? b.ll.join(',') : encodeURIComponent(b.name + ', Florianópolis')}" target="_blank" rel="noopener">${T.mapa}<span class="so-leitor"> (${T.nova})</span></a>`;
-  function envio(b) { const u = location.origin === 'null' || location.protocol === 'file:' ? 'https://vamosfloripa.com/' : location.href, m = b.grupo === 'praia' ? f(T.msgPraia, { n: nm(b), s: frase(b) }) : f(b.grupo === 'ficar' ? T.msgFicar : T.msgSegredo, { n: nm(b) }); return `<a class="bt leve" data-a="mandar" href="https://wa.me/?text=${encodeURIComponent(m + ' ' + u)}" target="_blank" rel="noopener">${T.mandar}</a>`; }
+  function envio(b) { const u = b.grupo === 'praia' ? 'https://vamosfloripa.com/' + (l === 'en' ? 'en/' : '') + P.pagina(b.id, l) : location.origin === 'null' || location.protocol === 'file:' ? 'https://vamosfloripa.com/' : location.href, m = b.grupo === 'praia' ? f(T.msgPraia, { n: nm(b), s: frase(b) }) : f(b.grupo === 'ficar' ? T.msgFicar : T.msgSegredo, { n: nm(b) }); return `<a class="bt leve" data-a="mandar" href="https://wa.me/?text=${encodeURIComponent(m + ' ' + u)}" target="_blank" rel="noopener">${T.mandar}</a>`; }
   function itemHtml(b) {
     const tb = S.filtro ? ordenar(S.modo, [...S.filtro], S.resp).filter(x => x !== b).slice(0, 3) : [], pre = S.filtro && S.tops && S.tops[0] === b ? S.modo === 'praia' ? T.resultado : T.resultadoF : b.region ? P.nome(b.region, l) : P.nome(b.category, l), F = T.f, g = k => b[k] && b[k][l];
     let h = barra(S.filtro ? '' : '', '') + `<p class="pre">${pre}</p><h2 tabindex="-1">${nm(b)}</h2>`;
-    if (S.modo === 'praia') h += `<div class="estado">${estadoHtml(b)}</div><p>${g('description')}</p><dl class="niveis">${nivelHtml(F.ondas, b.waves)}${nivelHtml(F.gente, b.crowds)}${nivelHtml(F.estrutura, b.infrastructure)}</dl><p class="recado"><strong>${F.dica}</strong>${g('proTip')}</p><dl class="fatos">${fato(F.chegar, g('access'))}${fato(F.parar, g('parking'))}${fato(F.comer, g('food'))}${fato(F.agua, g('water'))}${fato(F.hora, g('bestTime'))}${fato(F.ruim, g('notIdealFor'))}</dl><div class="botoes">${mapa(b)}${envio(b)}</div><a class="ligacao" href="${IMA}" target="_blank" rel="noopener">${T.qualidade}<span class="so-leitor"> (${T.nova})</span></a>`;
+    if (S.modo === 'praia') h += `<div class="estado">${estadoHtml(b)}</div><p>${g('description')}</p><dl class="niveis">${nivelHtml(F.ondas, b.waves)}${nivelHtml(F.gente, b.crowds)}${nivelHtml(F.estrutura, b.infrastructure)}</dl><p class="recado"><strong>${F.dica}</strong>${g('proTip')}</p><dl class="fatos">${fato(F.chegar, g('access'))}${fato(F.parar, g('parking'))}${fato(F.comer, g('food'))}${fato(F.agua, g('water'))}${fato(F.hora, g('bestTime'))}${fato(F.ruim, g('notIdealFor'))}</dl><div class="botoes">${mapa(b)}${envio(b)}</div><a class="ligacao" href="${P.pagina(b.id, l)}">${T.pr.link}</a><br><a class="ligacao" style="margin-top:0" href="${IMA}" target="_blank" rel="noopener">${T.qualidade}<span class="so-leitor"> (${T.nova})</span></a>`;
     else if (S.modo === 'ficar') h += `<p style="margin-top:.7rem">${g('description')}</p><dl class="fatos dois">${fato(F.baixa, g('shortTermLow'))}${fato(F.alta, g('shortTermHigh'))}${fato(F.mes, g('longTerm'), 1)}${fato(F.bom, g('bestFor'), 1)}${fato(F.ruim, g('notIdealFor'), 1)}${fato(F.perto, (b.nearbyBeaches || []).map(x => P.nome(x, l)).join(', '), 1)}${b.trips.includes('remote') ? fato(F.trabalho, g('coworking'), 1) : ''}</dl><p class="recado"><strong>${F.dica}</strong>${g('proTip')}</p><div class="botoes">${mapa(b)}${envio(b)}</div>`;
     else h += `<p class="apelido">${g('nickname')}</p><p>${g('description')}</p><p class="recado"><strong>${F.segredo}</strong>${g('theSecret')}</p><dl class="fatos">${fato(F.esforco, [g('effort'), g('effortDetail')].filter(Boolean).join('. '))}${fato(F.quando, [g('bestTime'), g('season')].filter(Boolean).join('. '))}${fato(F.atencao, g('warning'))}</dl><div class="botoes"><button class="bt" data-a="bruxa">${T.outra}</button>${mapa(b).replace('class="bt"', 'class="bt leve"')}</div><p class="ligacao" style="font-weight:400">${f(T.achou, { k: S.vistos.size, n: gems.length })}</p>`;
     if (tb.length) h += `<div class="tambem"><h3>${T.combinam}</h3>${tb.map(x => `<button data-a="ir" data-id="${x.id}">${S.modo === 'praia' ? P.guarda(x.cor, x.st ? x.st.nivel : 2) : P.casa(x.cor)}${nm(x)}</button>`).join('')}</div>`;

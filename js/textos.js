@@ -31,6 +31,14 @@ var TXT = {
         { p: 'Quanto por noite?', k: 'budget', o: { budget: 'Econômico, até uns R$ 200', midrange: 'Médio, de R$ 200 a 600', luxury: 'Caprichado, de R$ 600 pra cima' } },
         { p: 'E de noite?', k: 'nights', o: { quiet: 'Silêncio', lively: 'Movimento', central: 'Tudo a pé', beach: 'Ouvir o mar' } }]
     },
+    pr: {
+      titulo: ['{n}: vento agora, ondas e como chegar | Floripa', '{n}: vento agora, mar calmo e como chegar | Floripa', '{n}: vento agora, onde comer e como chegar | Floripa'], desc: '{n}, em Florianópolis, com o vento de agora e dos próximos dias.',
+      regiao: { Sul: 'Sul da ilha, Florianópolis', Leste: 'Leste da ilha, Florianópolis', Norte: 'Norte da ilha, Florianópolis', Lagoa: 'Região da Lagoa, Florianópolis', 'Baía Sul': 'Baía Sul, Florianópolis', 'Baía Norte': 'Baía Norte, Florianópolis' },
+      morro: 'O morro segura vento {l}.', nada: 'Aqui não tem morro que segure o vento. Vá em dia fraco.', cara: 'Vento {l} entra direto.', falhou: 'O vento ao vivo não respondeu agora.',
+      ventoH: 'Com que vento dá praia aqui', grupos: ['Entra direto', 'Dá, mas venta', 'O morro segura'], conta: 'A conta é pra um vento de 25 km/h. Abaixo de uns 14, ele não atrapalha em lado nenhum.', nordeste: 'Se o nordeste apertar, tente {l}.', sul: 'Se entrar o vento sul, tente {l}.',
+      legenda: 'As listras mostram de que lado o morro segura o vento. As setas mostram por onde ele entra.', anel: 'Mapa de {n} e arredores, com os lados de onde o vento entra.', antes: 'Antes de ir', perto: 'Ali por perto', praias: 'Outras praias', ficar: 'Onde dormir', segredos: 'Segredos', ver3d: 'Ver na ilha em 3D', dias: 'Próximos dias',
+      ou: ' ou ', cao: 'Cachorro', caoNao: 'Não pode. Na cidade, só em trechos marcados do Campeche e dos Ingleses.', caoSim: 'Só no trecho marcado, até as 9h e a partir das 17h, com coleira de identificação, carteira de vacinação e um adulto junto.', link: 'Ventos e previsão desta praia'
+    },
     notas: [
       ['Como o site sabe', 'A gente pega o vento de agora no Open-Meteo e o relevo real da ilha. Pra cada praia, o site anda 4 km contra o vento e procura um morro no caminho. Se tem morro, o guarda-sol abre. É só uma conta: ela não sabe nada de rajada, chuva ou corrente.'],
       ['Antes de entrar no mar', 'Olhe a bandeira do guarda-vidas e fique perto do posto. Praia abrigada do vento também tem corrente. Depois de chuva forte, confira se a água está própria pra banho no site do IMA, que testa os pontos da ilha.'],
@@ -68,6 +76,14 @@ var TXT = {
         { p: 'What brings you here?', k: 'trips', o: { beach: 'Just the beach', family: 'A trip with kids', party: 'Parties', surf: 'Surfing', remote: 'Working from here' } },
         { p: 'How much a night?', k: 'budget', o: { budget: 'Budget, up to about R$200', midrange: 'Mid-range, R$200 to 600', luxury: 'A treat, R$600 and up' } },
         { p: 'And at night?', k: 'nights', o: { quiet: 'Silence', lively: 'Things going on', central: 'Everything within a walk', beach: 'The sound of the sea' } }]
+    },
+    pr: {
+      titulo: ['{n}: wind now, waves and how to get there | Floripa', '{n}: wind now, calm water and how to get there | Floripa', '{n}: wind now, where to eat and how to get there | Floripa'], desc: '{n} in Florianópolis, with the wind right now and over the next few days.',
+      regiao: { Sul: 'South of the island, Florianópolis', Leste: 'East of the island, Florianópolis', Norte: 'North of the island, Florianópolis', Lagoa: 'By the lagoon, Florianópolis', 'Baía Sul': 'South Bay, Florianópolis', 'Baía Norte': 'North Bay, Florianópolis' },
+      morro: 'Hills block wind from the {l}.', nada: 'There\'s no hill to block the wind here. Go on a calm day.', cara: 'Wind from the {l} comes straight in.', falhou: 'The live wind isn\'t answering right now.',
+      ventoH: 'Which winds work here', grupos: ['Comes straight in', 'Works, but breezy', 'Blocked by hills'], conta: 'Worked out for a 25 km/h wind. Below about 14 km/h, it won\'t bother you on any side of the island.', nordeste: 'If the northeast wind picks up, try {l}.', sul: 'If the south wind comes in, try {l}.',
+      legenda: 'The stripes show where hills block the wind. The arrows show where it gets in.', anel: 'Map of {n} and its surroundings, showing where the wind gets in.', antes: 'Before you go', perto: 'Close by', praias: 'Other beaches', ficar: 'Where to sleep', segredos: 'Secrets', ver3d: 'See it on the 3D island', dias: 'Next days',
+      ou: ' or ', cao: 'Dogs', caoNao: 'Not allowed. In this city, only marked stretches of Campeche and Ingleses take them.', caoSim: 'Only on the marked stretch, until 9 am and from 5 pm, with an ID collar, a vaccination card and an adult.', link: 'Winds and forecast for this beach'
     },
     notas: [
       ['How the site knows', 'It takes the current wind from Open-Meteo and the real terrain of the island. For each beach it walks 4 km upwind and looks for a hill in the way. If there is one, the umbrella opens. It\'s only a calculation, and it knows nothing about gusts, rain or currents.'],
