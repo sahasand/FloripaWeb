@@ -1,607 +1,584 @@
-// Hidden Gems Data for Florianópolis
+// Secrets of Florianópolis: each entry is one light on the night map.
+// coords are [lat, lng] in decimal degrees. Facts checked in December 2026.
 const gems = [
-    // ===== SECRET BEACHES (5) =====
+    // ===== SECRET BEACHES =====
     {
-        name: "Praia da Gravatá",
+        id: "praia-do-gravata",
+        name: "Praia do Gravatá",
+        coords: [-27.61342, -48.43361],
         category: { en: "Secret Beach", pt: "Praia Secreta" },
-        emoji: "🏖️",
-        nickname: { en: "The Hidden Cove", pt: "A Enseada Escondida" },
+        nickname: { en: "The pocket beach", pt: "A praia de bolso" },
         description: {
-            en: "A tiny secluded beach wedged between Mole and Galheta, invisible from the road. Only accessible by a steep trail or swimming around the rocks.",
-            pt: "Uma praia pequena e isolada entre Mole e Galheta, invisível da estrada. Só dá pra chegar por uma trilha íngreme ou nadando contornando as pedras."
+            en: "A strip of sand about 75 m long between Praia Mole and Joaquina, with two fishing huts and grassy headlands. You get there by trail or boat, never by car.",
+            pt: "Uma faixa de areia de uns 75 m entre a Praia Mole e a Joaquina, com dois ranchos de pesca e costões gramados. Só se chega por trilha ou de barco, nunca de carro."
         },
         theSecret: {
-            en: "Look for the unmarked trail 200m before Praia Mole parking. The descent is steep but short—fewer than 50 people know this beach exists.",
-            pt: "Procure a trilha sem sinalização 200m antes do estacionamento da Praia Mole. A descida é íngreme mas curta—menos de 50 pessoas sabem que essa praia existe."
+            en: "Partway along the trail, take the fork up to the big rock on top of the hill. You see the Lagoa, Mole and Galheta in one turn. Then go down for your swim.",
+            pt: "No meio da trilha, pegue a bifurcação que sobe até a pedra grande no alto do morro. Dá pra ver a Lagoa, a Mole e a Galheta de uma vez. Depois desce pro banho."
         },
-        effort: { en: "Moderate", pt: "Moderado" },
-        effortDetail: { en: "15-minute steep trail or swim from Mole", pt: "Trilha íngreme de 15 minutos ou nadar da Mole" },
+        effort: { en: "Easy", pt: "Fácil" },
+        effortDetail: { en: "1.4 km, about 30 min, with a steep start", pt: "1,4 km, uns 30 min, com subida forte no começo" },
         bestTime: { en: "Morning", pt: "Manhã" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Rocky entry, bring water shoes", pt: "Entrada com pedras, traga sapatilha de neoprene" },
-        tags: ["secluded", "snorkeling", "locals-only"]
+        warning: { en: "No parking at the trailhead. Leave the car at the end of Avenida das Rendeiras.", pt: "Não tem onde parar no início da trilha. Deixe o carro no fim da Avenida das Rendeiras." },
+        tags: ["trail", "fishing-huts", "small-beach"]
     },
     {
+        id: "praia-do-saquinho",
         name: "Praia do Saquinho",
+        coords: [-27.80392, -48.53692],
         category: { en: "Secret Beach", pt: "Praia Secreta" },
-        emoji: "🐚",
-        nickname: { en: "The Forgotten Shore", pt: "A Praia Esquecida" },
+        nickname: { en: "Where the road ends", pt: "Onde a estrada acaba" },
         description: {
-            en: "A pristine stretch of sand between Solidão and Pântano do Sul, with virtually no infrastructure. The kind of beach postcards dream about.",
-            pt: "Uma faixa de areia intocada entre Solidão e Pântano do Sul, praticamente sem infraestrutura. O tipo de praia que os cartões-postais sonham."
+            en: "Tiny beach past Solidão, in the far south, with forest all around, a few houses and fishing huts. There is no road, so the people who live there walk in too.",
+            pt: "Praia minúscula depois da Solidão, no extremo sul, cercada de mata, com poucas casas e ranchos de pesca. Não tem estrada: quem mora lá também chega a pé."
         },
         theSecret: {
-            en: "Access via the trail from Solidão beach (30 min) or by boat from Pântano do Sul. Bring everything—there's nothing here but paradise.",
-            pt: "Acesso pela trilha da praia da Solidão (30 min) ou de barco do Pântano do Sul. Traga tudo—não tem nada aqui além do paraíso."
-        },
-        effort: { en: "Hard", pt: "Difícil" },
-        effortDetail: { en: "30-minute trail or boat access", pt: "Trilha de 30 minutos ou acesso de barco" },
-        bestTime: { en: "All day", pt: "O dia todo" },
-        season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "No facilities, no shade, no signal", pt: "Sem estrutura, sem sombra, sem sinal" },
-        tags: ["wilderness", "photography", "escape"]
-    },
-    {
-        name: "Praia de Naufragados",
-        category: { en: "Secret Beach", pt: "Praia Secreta" },
-        emoji: "🚢",
-        nickname: { en: "Shipwreck Beach", pt: "Praia dos Naufragados" },
-        description: {
-            en: "At the island's southern tip, this beach requires effort to reach but rewards with a historic lighthouse (1861) and wild, untouched beauty.",
-            pt: "No extremo sul da ilha, essa praia exige esforço pra chegar mas recompensa com um farol histórico (1861) e uma beleza selvagem e intocada."
-        },
-        theSecret: {
-            en: "The 3km trail from Caieira da Barra do Sul passes through Atlantic Forest. Time your visit to explore the lighthouse ruins at low tide.",
-            pt: "A trilha de 3km da Caieira da Barra do Sul passa pela Mata Atlântica. Planeje sua visita pra explorar as ruínas do farol na maré baixa."
-        },
-        effort: { en: "Hard", pt: "Difícil" },
-        effortDetail: { en: "3km forest trail (1.5 hours)", pt: "Trilha na mata de 3km (1,5 hora)" },
-        bestTime: { en: "Morning for hiking", pt: "Manhã pra trilha" },
-        season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Start early, bring water, check tide times", pt: "Comece cedo, traga água, confira a tábua de marés" },
-        tags: ["historic", "adventure", "lighthouse"]
-    },
-    {
-        name: "Lagoinha do Leste",
-        category: { en: "Secret Beach", pt: "Praia Secreta" },
-        emoji: "🏝️",
-        nickname: { en: "The Island's Crown Jewel", pt: "A Joia da Coroa da Ilha" },
-        description: {
-            en: "The most beautiful beach in Floripa, accessible only by trail. A pristine lagoon meets the Atlantic with zero development in sight.",
-            pt: "A praia mais bonita de Floripa, acessível apenas por trilha. Uma lagoa intocada encontra o Atlântico sem nenhuma construção à vista."
-        },
-        theSecret: {
-            en: "Go via Pântano do Sul (shorter, steeper) not Matadeiro. Arrive before 8am on weekends—the Instagram crowd shows up by 10am.",
-            pt: "Vá pelo Pântano do Sul (mais curto, mais íngreme), não pelo Matadeiro. Chegue antes das 8h nos fins de semana—o pessoal do Instagram aparece às 10h."
-        },
-        effort: { en: "Hard", pt: "Difícil" },
-        effortDetail: { en: "2.2km steep trail from Pântano do Sul", pt: "Trilha íngreme de 2,2km do Pântano do Sul" },
-        bestTime: { en: "Sunrise", pt: "Nascer do sol" },
-        season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "No infrastructure, bring 2L+ water", pt: "Sem infraestrutura, traga mais de 2L de água" },
-        tags: ["pristine", "instagram", "hiking"]
-    },
-    {
-        name: "Praia da Galheta",
-        category: { en: "Secret Beach", pt: "Praia Secreta" },
-        emoji: "🌅",
-        nickname: { en: "The Free Beach", pt: "A Praia Livre" },
-        description: {
-            en: "Floripa's only official nudist beach, but clothing is optional—many visitors stay dressed. Wild, beautiful, and refreshingly unpretentious.",
-            pt: "A única praia oficialmente naturista de Floripa, mas a roupa é opcional—muitos visitantes ficam vestidos. Selvagem, bonita e refrescantemente despojada."
-        },
-        theSecret: {
-            en: "Access from the north end of Praia Mole (10-minute walk). The southern section is quieter. Best beach for watching the sunrise over Mole.",
-            pt: "Acesso pelo extremo norte da Praia Mole (caminhada de 10 minutos). A parte sul é mais tranquila. Melhor praia pra ver o nascer do sol sobre a Mole."
+            en: "The path starts at the end of Solidão beach, just past the little bridge over the stream. It is paved with concrete, so it is easier than it looks.",
+            pt: "O caminho começa no fim da praia da Solidão, logo depois da pontezinha sobre o riacho. É calçado com concreto, então é mais fácil do que parece."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "10-minute walk from Mole", pt: "Caminhada de 10 minutos da Mole" },
-        bestTime: { en: "Sunrise or late afternoon", pt: "Nascer do sol ou fim de tarde" },
+        effortDetail: { en: "About 1 km, 15 to 30 min on foot", pt: "Cerca de 1 km, 15 a 30 min a pé" },
+        bestTime: { en: "Morning", pt: "Manhã" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Naturist beach—respect the culture", pt: "Praia naturista—respeite a cultura" },
-        tags: ["naturist", "sunrise", "alternative"]
+        warning: { en: "Don't count on finding food there. Bring water and a snack.", pt: "Não conte com comida por lá. Leve água e um lanche." },
+        tags: ["trail", "fishing-village", "far-south"]
+    },
+    {
+        id: "naufragados",
+        name: "Praia de Naufragados",
+        coords: [-27.83402, -48.56335],
+        category: { en: "Secret Beach", pt: "Praia Secreta" },
+        nickname: { en: "Shipwreck beach", pt: "A praia do naufrágio" },
+        description: {
+            en: "The southern tip of the island, named after two Portuguese ships that sank here in 1753. There is a beach, a lighthouse from 1861 and old army cannons.",
+            pt: "A ponta sul da ilha, com nome de naufrágio: dois navios portugueses afundaram aqui em 1753. Tem praia, um farol de 1861 e canhões antigos do Exército."
+        },
+        theSecret: {
+            en: "Don't stop at the sand. Take the side path called Caminho do Farol up to the lighthouse and the cannons.",
+            pt: "Não pare na areia. Pegue o desvio chamado Caminho do Farol e suba até o farol e os canhões."
+        },
+        effort: { en: "Moderate", pt: "Moderado" },
+        effortDetail: { en: "2.3 km from Caieira da Barra do Sul, 45 to 60 min, or by boat", pt: "2,3 km desde a Caieira da Barra do Sul, 45 a 60 min, ou de barco" },
+        bestTime: { en: "Morning", pt: "Manhã" },
+        season: { en: "Year-round", pt: "O ano todo" },
+        warning: { en: "Bring food and water: a beach bar was torn down in 2026. Dogs are not allowed.", pt: "Leve comida e água: um bar da praia foi demolido em 2026. Cachorro não pode." },
+        tags: ["lighthouse", "history", "trail"]
+    },
+    {
+        id: "lagoinha-do-leste",
+        name: "Lagoinha do Leste",
+        coords: [-27.77390, -48.48549],
+        category: { en: "Secret Beach", pt: "Praia Secreta" },
+        nickname: { en: "Sea on one side, lagoon on the other", pt: "Mar de um lado, lagoa do outro" },
+        description: {
+            en: "A long beach with a lagoon behind the sand and no road in. The whole area has been a city park since 1992, so you walk, or go by boat when the sea allows.",
+            pt: "Praia comprida, com uma lagoa atrás da areia e nenhuma estrada. A área é parque municipal desde 1992: ou você vai a pé, ou de barco quando o mar deixa."
+        },
+        theSecret: {
+            en: "There are two trails, so do both. Go in from Pântano do Sul, short and steep, and come out through Matadeiro, about 4 km, if your legs agree.",
+            pt: "São duas trilhas, então faça as duas. Entre pelo Pântano do Sul, curta e íngreme, e volte pelo Matadeiro, uns 4 km, se as pernas deixarem."
+        },
+        effort: { en: "Hard", pt: "Difícil" },
+        effortDetail: { en: "2.2 km from Pântano do Sul, 50 to 90 min", pt: "2,2 km desde o Pântano do Sul, 50 a 90 min" },
+        bestTime: { en: "Early morning", pt: "De manhã cedo" },
+        season: { en: "Year-round", pt: "O ano todo" },
+        warning: { en: "Firefighters attend more accidents here than on any other trail in the area. Take plenty of water. No dogs.", pt: "É a trilha da região com mais acidentes atendidos pelos bombeiros. Leve bastante água. Cachorro não pode." },
+        tags: ["hiking", "lagoon", "city-park"]
+    },
+    {
+        id: "praia-da-galheta",
+        name: "Praia da Galheta",
+        coords: [-27.59348, -48.42451],
+        category: { en: "Secret Beach", pt: "Praia Secreta" },
+        nickname: { en: "Mole's wild neighbor", pt: "A vizinha selvagem da Mole" },
+        description: {
+            en: "A beach you reach only on foot, with low coastal scrub behind the sand. It sits right after Praia Mole, inside a city nature reserve.",
+            pt: "Praia que só se alcança a pé, com restinga atrás da areia. Fica logo depois da Praia Mole, dentro de uma área de proteção do município."
+        },
+        theSecret: {
+            en: "People will tell you it is an official nudist beach. It is not. The city says permission ended in 2016, and naturists still dispute that. Pack a swimsuit.",
+            pt: "Vão te dizer que é praia oficial de nudismo. Não é. A prefeitura diz que a permissão acabou em 2016, e os naturistas contestam. Leve roupa de banho."
+        },
+        effort: { en: "Easy", pt: "Fácil" },
+        effortDetail: { en: "Short walk from the north end of Praia Mole", pt: "Caminhada curta desde o canto norte da Praia Mole" },
+        bestTime: { en: "Morning", pt: "Manhã" },
+        season: { en: "Year-round", pt: "O ano todo" },
+        warning: { en: "Go with company and avoid the trails at dusk or after dark. There have been serious crimes there.", pt: "Vá acompanhado e evite as trilhas no fim do dia e à noite. Já houve crimes graves por ali." },
+        tags: ["wild", "nature-reserve", "walk-in"]
     },
 
-    // ===== EPIC VIEWPOINTS (6) =====
+    // ===== EPIC VIEWPOINTS =====
     {
+        id: "morro-da-coroa",
         name: "Morro da Coroa",
+        coords: [-27.78122, -48.48840],
         category: { en: "Epic Viewpoint", pt: "Mirante Épico" },
-        emoji: "📸",
-        nickname: { en: "The Floating Rock", pt: "A Pedra Flutuante" },
+        nickname: { en: "The top of Lagoinha", pt: "O topo da Lagoinha" },
         description: {
-            en: "The island's most photographed viewpoint—the complete panorama of Lagoinha do Leste with its lagoon and the famous 'floating rock' photo spot.",
-            pt: "O mirante mais fotografado da ilha—o panorama completo da Lagoinha do Leste com sua lagoa e o famoso ponto da foto da 'pedra flutuante'."
+            en: "The rocky summit above Lagoinha do Leste. From up there you see the whole beach, the lagoon behind it and the open sea.",
+            pt: "O topo de pedra em cima da Lagoinha do Leste. Lá do alto você vê a praia inteira, a lagoa atrás dela e o mar aberto."
         },
         theSecret: {
-            en: "For an empty summit, arrive at 6am. The 'floating rock' photo requires patience—wait for the queue to clear or visit on a cloudy weekday.",
-            pt: "Pra ter o topo vazio, chegue às 6h. A foto da 'pedra flutuante' exige paciência—espere a fila acabar ou visite num dia nublado de semana."
+            en: "The rock from all the daredevil photos was closed for a few days in 2024 because it could topple. Take the picture of the view and stay off the edge.",
+            pt: "A pedra das fotos radicais foi interditada por alguns dias em 2024 por risco de tombar. Faça a foto da vista e fique longe da beirada."
         },
         effort: { en: "Hard", pt: "Difícil" },
-        effortDetail: { en: "600m climb from beach, hands required", pt: "Subida de 600m da praia, precisa usar as mãos" },
-        bestTime: { en: "Sunrise", pt: "Nascer do sol" },
+        effortDetail: { en: "About 1 km up from the beach, around 30 min", pt: "Cerca de 1 km de subida desde a praia, uns 30 min" },
+        bestTime: { en: "Early morning", pt: "De manhã cedo" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "NOT after rain—slippery rocks. No cell signal.", pt: "NÃO vá depois de chuva—pedras escorregadias. Sem sinal de celular." },
-        tags: ["instagram-famous", "sunrise", "challenging"]
+        warning: { en: "Steep, with loose stones. Wear proper shoes and skip it after rain.", pt: "Íngreme e com pedra solta. Vá de tênis e não suba depois de chuva." },
+        tags: ["hiking", "panorama", "challenging"]
     },
     {
-        name: "Pedra do Urubu",
+        id: "morro-do-lampiao",
+        name: "Morro do Lampião",
+        coords: [-27.67124, -48.49245],
         category: { en: "Epic Viewpoint", pt: "Mirante Épico" },
-        emoji: "🦅",
-        nickname: { en: "Vulture's Rock", pt: "Pedra do Urubu" },
+        nickname: { en: "The airmail hill", pt: "O morro do correio aéreo" },
         description: {
-            en: "360° views in just 20 minutes of hiking. See Lagoa da Conceição, Joaquina dunes, Campeche, and the airport from one spectacular summit.",
-            pt: "Vista 360° em apenas 20 minutos de trilha. Veja a Lagoa da Conceição, as dunas da Joaquina, Campeche e o aeroporto de um único pico espetacular."
+            en: "A short, steep climb in Campeche. At the top is Pedra do Urubu, a rock with a view all the way around, over the island and part of the mainland.",
+            pt: "Subida curta e forte no Campeche. Lá em cima fica a Pedra do Urubu, com vista pra todos os lados: a ilha e um pedaço do continente."
         },
         theSecret: {
-            en: "The trailhead is unmarked—enter via Rua das Corucacas in Campeche. Best sunrise spot for photographers who can't do the Lagoinha hike.",
-            pt: "O início da trilha não tem sinalização—entre pela Rua das Corucacas no Campeche. Melhor lugar pro nascer do sol pra fotógrafos que não conseguem fazer a trilha da Lagoinha."
+            en: "The story goes that in the 1920s a lamp burned up here at night to guide the French airmail pilots who landed in Campeche. Lampião means lantern.",
+            pt: "Contam que, nos anos 1920, um lampião ficava aceso aqui em cima à noite pra guiar os pilotos do correio aéreo francês que pousavam no Campeche."
         },
         effort: { en: "Moderate", pt: "Moderado" },
-        effortDetail: { en: "1.3km trail, 20-30 minutes", pt: "Trilha de 1,3km, 20-30 minutos" },
+        effortDetail: { en: "30 to 40 min, starting on Rua Pau de Canela", pt: "30 a 40 min, saindo da Rua Pau de Canela" },
         bestTime: { en: "Sunrise", pt: "Nascer do sol" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Steep in sections, wear proper shoes", pt: "Íngreme em alguns trechos, use tênis adequado" },
-        tags: ["panorama", "accessible", "photography"]
+        warning: { en: "Going up for sunrise? Take a flashlight.", pt: "Vai subir pro nascer do sol? Leve lanterna." },
+        tags: ["sunrise", "panorama", "aviation-history"]
     },
     {
+        id: "morro-das-aranhas",
         name: "Morro das Aranhas",
+        coords: [-27.47187, -48.38023],
         category: { en: "Epic Viewpoint", pt: "Mirante Épico" },
-        emoji: "🕷️",
-        nickname: { en: "Spider Hill", pt: "Morro das Aranhas" },
+        nickname: { en: "Spiders and engravings", pt: "Aranhas e gravuras" },
         description: {
-            en: "Panoramic views of three beaches plus 5,000-year-old indigenous petroglyphs at the trailhead. History meets horizon.",
-            pt: "Vistas panorâmicas de três praias mais petroglifos indígenas de 5.000 anos no início da trilha. História encontra o horizonte."
+            en: "The hill between Santinho and Moçambique beaches, in the north. The climb is a little over 1.4 km and ends at a lookout over the sea.",
+            pt: "O morro entre as praias do Santinho e do Moçambique, no norte da ilha. A subida tem pouco mais de 1,4 km e termina num mirante pro mar."
         },
         theSecret: {
-            en: "The petroglyphs are easy to miss—look for the interpretive sign at the trail start near Costão do Santinho. Take the left fork for Moçambique views.",
-            pt: "Os petroglifos são fáceis de passar batido—procure a placa interpretativa no início da trilha perto do Costão do Santinho. Pegue o caminho da esquerda pra vista do Moçambique."
+            en: "Before you climb, look at the rocks at the south end of Santinho. People carved figures into them thousands of years ago. The path is paved and free.",
+            pt: "Antes de subir, olhe as pedras do canto sul do Santinho. Tem figuras gravadas ali há milhares de anos. O caminho é calçado e o acesso é livre."
         },
         effort: { en: "Moderate", pt: "Moderado" },
-        effortDetail: { en: "40-50 minute trail, mostly shaded", pt: "Trilha de 40-50 minutos, maior parte sombreada" },
-        bestTime: { en: "Sunrise", pt: "Nascer do sol" },
+        effortDetail: { en: "1h to 1h30 from Praia do Santinho", pt: "1h a 1h30 desde a Praia do Santinho" },
+        bestTime: { en: "Early morning", pt: "De manhã cedo" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Left trail is muddier but has best views", pt: "A trilha da esquerda é mais enlameada mas tem as melhores vistas" },
-        tags: ["petroglyphs", "history", "sunrise"]
+        warning: { en: "Don't touch or trace the engravings. Some have already been vandalized.", pt: "Não toque nem risque as gravuras. Algumas já foram vandalizadas." },
+        tags: ["rock-engravings", "history", "trail"]
     },
     {
-        name: "Mirante Morro das Pedras",
+        id: "santo-antonio-de-lisboa",
+        name: { en: "Sunset in Santo Antônio de Lisboa", pt: "Pôr do sol em Santo Antônio de Lisboa" },
+        coords: [-27.50747, -48.51956],
         category: { en: "Epic Viewpoint", pt: "Mirante Épico" },
-        emoji: "🐋",
-        nickname: { en: "Whale Watching Point", pt: "Ponto de Observação de Baleias" },
+        nickname: { en: "The village that faces the sunset", pt: "A vila virada pro pôr do sol" },
         description: {
-            en: "The only viewpoint with reliable whale sightings (July-November). Located at Casa de Retiros Vila Fátima, a spiritual retreat with public access.",
-            pt: "O único mirante com avistamento confiável de baleias (julho-novembro). Localizado na Casa de Retiros Vila Fátima, um retiro espiritual com acesso público."
+            en: "Azorean village from the 1700s on the calm bay side of the island. Old houses, oyster farms in the water and restaurant decks facing the sunset.",
+            pt: "Vila açoriana do século 18, no lado calmo da ilha. Casario antigo, fazendas de ostra na baía e decks de restaurante virados pro pôr do sol."
         },
         theSecret: {
-            en: "Come between July-October for southern right whales nursing their calves. They often approach within 30 meters of the coastline below.",
-            pt: "Venha entre julho-outubro pra ver as baleias-francas amamentando seus filhotes. Elas frequentemente se aproximam a menos de 30 metros da costa."
+            en: "Look at the ground on Rua das Pedras. It is known as the first paved street in Santa Catarina and recalls a visit by Emperor Pedro II. Stalls set up there on weekends.",
+            pt: "Olhe pro chão na Rua das Pedras. É conhecida como a primeira rua calçada de Santa Catarina e lembra a visita de Dom Pedro II. Tem feirinha no fim de semana."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Drive-up access", pt: "Acesso de carro" },
-        bestTime: { en: "Morning, calm days", pt: "Manhã, dias calmos" },
-        season: { en: "Jul-Nov for whales", pt: "Jul-Nov pras baleias" },
-        seasonBadge: { en: "WHALE SEASON", pt: "TEMPORADA DE BALEIAS" },
-        warning: { en: "Respect the retreat atmosphere—cameras monitored", pt: "Respeite o ambiente do retiro—câmeras monitoradas" },
-        tags: ["whale-watching", "unique", "spiritual"]
-    },
-    {
-        name: "Santo Antônio Sunset",
-        category: { en: "Epic Viewpoint", pt: "Mirante Épico" },
-        emoji: "🌇",
-        nickname: { en: "The Golden Hour Village", pt: "A Vila da Hora Dourada" },
-        description: {
-            en: "The most famous sunset spot on the island. Historic Azorean buildings frame fishing boats as the sun drops over the continent.",
-            pt: "O ponto de pôr do sol mais famoso da ilha. Construções históricas açorianas emolduram barcos de pesca enquanto o sol se põe sobre o continente."
-        },
-        theSecret: {
-            en: "Combine with dinner at Marisqueira Sintra—sit under the century-old fig tree. The bacalhau here is better than most places in Portugal.",
-            pt: "Combine com jantar na Marisqueira Sintra—sente sob a figueira centenária. O bacalhau aqui é melhor que na maioria dos lugares em Portugal."
-        },
-        effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Drive, 15km from center", pt: "De carro, 15km do centro" },
+        effortDetail: { en: "About 17 km from downtown", pt: "Uns 17 km do Centro" },
         bestTime: { en: "Sunset", pt: "Pôr do sol" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Weekends get crowded—arrive by 5pm", pt: "Fins de semana ficam lotados—chegue até às 17h" },
-        tags: ["sunset", "romantic", "dining"]
+        warning: { en: "Want a table on a deck at the weekend? Arrive well before sunset.", pt: "Quer mesa no deck no fim de semana? Chegue bem antes do pôr do sol." },
+        tags: ["sunset", "azorean", "oysters"]
     },
     {
+        id: "mirante-ponto-de-vista",
         name: "Mirante Ponto de Vista",
+        coords: [-27.59749, -48.43690],
         category: { en: "Epic Viewpoint", pt: "Mirante Épico" },
-        emoji: "🍺",
-        nickname: { en: "View With a Beer", pt: "Vista com Cerveja" },
+        nickname: { en: "The view that comes with coffee", pt: "A vista que vem com café" },
         description: {
-            en: "Drive-up viewpoint with craft beer kiosk, artisan shops, and restaurant. The opposite angle from Morro da Lagoa—see Costa da Lagoa and the historic church.",
-            pt: "Mirante com acesso de carro, quiosque de cerveja artesanal, lojas de artesanato e restaurante. O ângulo oposto do Morro da Lagoa—veja a Costa da Lagoa e a igreja histórica."
+            en: "Lookout with a restaurant and café on the hill between Praia Mole and Barra da Lagoa. You see the lagoon, Costa da Lagoa and the Joaquina dunes.",
+            pt: "Mirante com restaurante e cafeteria no morro entre a Praia Mole e a Barra da Lagoa. Dá pra ver a Lagoa, a Costa da Lagoa e as dunas da Joaquina."
         },
         theSecret: {
-            en: "Order the local craft beer and the pão de queijo. Best viewpoint for lazy sunset watchers who want their car nearby.",
-            pt: "Peça a cerveja artesanal local e o pão de queijo. Melhor mirante pra quem quer curtir o pôr do sol de boa com o carro pertinho."
+            en: "Parking is paid, but city buses go up there too. Once you are there, look for the old Lagoa church across the water.",
+            pt: "O estacionamento é pago, mas também dá pra ir de ônibus. Chegando lá, procure a igreja antiga da Lagoa do outro lado da água."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Drive-up on SC-406", pt: "Acesso de carro pela SC-406" },
+        effortDetail: { en: "By car or bus, on SC-406", pt: "De carro ou ônibus, na SC-406" },
         bestTime: { en: "Late afternoon", pt: "Fim de tarde" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "None—this one's easy", pt: "Nenhum—esse é tranquilo" },
-        tags: ["accessible", "craft-beer", "casual"]
-    },
-
-    // ===== HIDDEN EATS (7) =====
-    {
-        name: "Zé do Cacupé",
-        category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
-        emoji: "🐟",
-        nickname: { en: "The Whole Fish Secret", pt: "O Segredo do Peixe Inteiro" },
-        description: {
-            en: "Since 1987, serving whole fried fish (rare in Floripa) with a procession of seafood dishes. Grandma Zair's crab recipe is legendary.",
-            pt: "Desde 1987, servindo peixe frito inteiro (raro em Floripa) com uma sequência de frutos do mar. A receita de siri da Vó Zair é lendária."
-        },
-        theSecret: {
-            en: "Order the 'Especial Estrela do Mar' for the full procession. Ask for 'Siri da Vó Zair'—it's the casquinha de siri from the original family recipe.",
-            pt: "Peça o 'Especial Estrela do Mar' pra sequência completa. Peça o 'Siri da Vó Zair'—é a casquinha de siri da receita original da família."
-        },
-        effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "15-minute drive, Cacupé", pt: "15 minutos de carro, Cacupé" },
-        bestTime: { en: "Sunset", pt: "Pôr do sol" },
-        season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Weekends generate lines—arrive early", pt: "Fins de semana têm fila—chegue cedo" },
-        tags: ["family-run", "traditional", "sunset-view"]
+        warning: { en: "Check the closing time. It may shut before the late summer sunset.", pt: "Confira o horário. No verão, pode fechar antes de o sol se pôr." },
+        tags: ["drive-up", "cafe", "lagoon-view"]
     },
     {
-        name: "Bistrô Isadora Duncan",
-        category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
-        emoji: "🕯️",
-        nickname: { en: "The Proposal Spot", pt: "O Lugar do Pedido" },
+        id: "dolmen-da-oracao",
+        name: "Dólmen da Oração",
+        coords: [-27.59070, -48.42914],
+        category: { en: "Epic Viewpoint", pt: "Mirante Épico" },
+        nickname: { en: "The stones and the sun", pt: "As pedras e o sol" },
         description: {
-            en: "Only 5-10 tables in a mystical candlelit space. The most romantic restaurant on the island, with shrimp dishes named 'Blessed' and 'Enchanted'.",
-            pt: "Apenas 5-10 mesas num espaço místico à luz de velas. O restaurante mais romântico da ilha, com pratos de camarão chamados 'Abençoado' e 'Encantado'."
+            en: "Large granite blocks stacked on top of Morro da Galheta, between Praia Mole and Barra da Lagoa. People hike up for the sunrise and the photos.",
+            pt: "Blocos enormes de granito empilhados no alto do Morro da Galheta, entre a Praia Mole e a Barra da Lagoa. O pessoal sobe pra ver o nascer do sol."
         },
         theSecret: {
-            en: "Say 'Guia Floripa' for complimentary chocolate mousse flambéed with Cointreau. Book the corner table for maximum privacy.",
-            pt: "Diga 'Guia Floripa' pra ganhar mousse de chocolate flambado com Cointreau de cortesia. Reserve a mesa do canto pra máxima privacidade."
-        },
-        effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Barra da Lagoa", pt: "Barra da Lagoa" },
-        bestTime: { en: "Dinner", pt: "Jantar" },
-        season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Reservations essential—only 5 tables", pt: "Reserva essencial—apenas 5 mesas" },
-        tags: ["romantic", "fine-dining", "secret-password"]
-    },
-    {
-        name: "Sambaqui Sunday Sessions",
-        category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
-        emoji: "🦪",
-        nickname: { en: "The Quiet Oyster Village", pt: "A Vila Tranquila das Ostras" },
-        description: {
-            en: "Skip touristy Santo Antônio for this quieter fishing village with equally stunning sunsets and fresher oysters straight from the bay.",
-            pt: "Pule o turístico Santo Antônio por essa vila de pescadores mais tranquila com pôr do sol igualmente incrível e ostras mais frescas direto da baía."
-        },
-        theSecret: {
-            en: "Sunday afternoons locals gather for oysters and cold beer. The vibe is more authentic—fishermen, families, zero pretension.",
-            pt: "Domingos à tarde os locais se reúnem pra ostras e cerveja gelada. O clima é mais autêntico—pescadores, famílias, zero frescura."
-        },
-        effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "18km from center", pt: "18km do centro" },
-        bestTime: { en: "Sunday afternoon", pt: "Domingo à tarde" },
-        season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Limited restaurant options—come for the vibe", pt: "Poucas opções de restaurante—venha pelo clima" },
-        tags: ["authentic", "oysters", "sunday-ritual"]
-    },
-    {
-        name: "Box 32",
-        category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
-        emoji: "🥟",
-        nickname: { en: "The Democratic Counter", pt: "O Balcão Democrático" },
-        description: {
-            en: "The most democratic counter in Brazil—presidents, celebrities, and fishermen stand together ordering pastel de camarão and coxinha de rã (frog leg croquette).",
-            pt: "O balcão mais democrático do Brasil—presidentes, celebridades e pescadores ficam juntos pedindo pastel de camarão e coxinha de rã."
-        },
-        theSecret: {
-            en: "Order the pastel de berbigão (clam pastry) with caldo de cana (sugarcane juice). Come Saturday afternoon for live samba with feijoada.",
-            pt: "Peça o pastel de berbigão com caldo de cana. Venha sábado à tarde pro samba ao vivo com feijoada."
-        },
-        effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Mercado Público, Centro", pt: "Mercado Público, Centro" },
-        bestTime: { en: "Saturday afternoon", pt: "Sábado à tarde" },
-        season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Cash preferred, expect crowds", pt: "Preferência por dinheiro, espere movimento" },
-        tags: ["iconic", "street-food", "samba"]
-    },
-    {
-        name: "Costa da Lagoa by Boat",
-        category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
-        emoji: "⛵",
-        nickname: { en: "Adventure Dining", pt: "Jantar Aventura" },
-        description: {
-            en: "Six family-run restaurants accessible only by boat. The 40-minute journey through the lagoon is half the experience.",
-            pt: "Seis restaurantes familiares acessíveis apenas de barco. A viagem de 40 minutos pela lagoa é metade da experiência."
-        },
-        theSecret: {
-            en: "Order 'Carapeva'—a fish found only in this region. After lunch, take the 15-minute trail to the hidden waterfall at Ponto 16.",
-            pt: "Peça a 'Carapeva'—um peixe encontrado apenas nessa região. Depois do almoço, faça a trilha de 15 minutos até a cachoeira escondida no Ponto 16."
+            en: "Adnir Ramos, a fisherman and researcher, has tracked the sun here since 1988. He says the stones mark solstices and equinoxes. It is a theory, not settled science.",
+            pt: "Adnir Ramos, pescador e pesquisador, acompanha o sol aqui desde 1988. Diz que as pedras marcam solstícios e equinócios. É teoria dele, não consenso."
         },
         effort: { en: "Moderate", pt: "Moderado" },
-        effortDetail: { en: "Boat from Lagoa, 40-50 min", pt: "Barco da Lagoa, 40-50 min" },
+        effortDetail: { en: "About 1h. The way up from Barra da Lagoa is shorter", pt: "Cerca de 1h. Pela Barra da Lagoa é mais curto" },
+        bestTime: { en: "Sunrise", pt: "Nascer do sol" },
+        season: { en: "Year-round", pt: "O ano todo" },
+        warning: { en: "Don't go alone. A local guide helps, and also knows the stories.", pt: "Não vá sozinho. Um guia local ajuda, e ainda conta as histórias." },
+        tags: ["standing-stones", "sunrise", "trail"]
+    },
+
+    // ===== HIDDEN EATS =====
+    {
+        id: "ponta-do-sambaqui",
+        name: "Ponta do Sambaqui",
+        coords: [-27.49081, -48.53882],
+        category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
+        nickname: { en: "One village past Santo Antônio", pt: "Uma vila depois de Santo Antônio" },
+        description: {
+            en: "Fishing village just past Santo Antônio de Lisboa, with oyster farms in the bay and seafood restaurants by the water. Good for a long, late lunch.",
+            pt: "Vila de pescadores logo depois de Santo Antônio de Lisboa, com cultivo de ostra na baía e restaurantes de frutos do mar na orla. Boa pra um almoço sem pressa."
+        },
+        theSecret: {
+            en: "After lunch, walk to the little park at the tip. It was an islet until sand joined it to the shore, and you can see the Hercílio Luz bridge from there.",
+            pt: "Depois do almoço, ande até o parque da ponta. Ali era uma ilhota, até a areia juntar com a terra. De lá dá pra ver a Ponte Hercílio Luz."
+        },
+        effort: { en: "Easy", pt: "Fácil" },
+        effortDetail: { en: "17 to 20 km from downtown", pt: "17 a 20 km do Centro" },
+        bestTime: { en: "Late lunch, then sunset", pt: "Almoço tarde, depois pôr do sol" },
+        season: { en: "Year-round", pt: "O ano todo" },
+        warning: { en: "Some kitchens close in the late afternoon. Eat first, watch the sunset after.", pt: "Algumas cozinhas fecham no fim da tarde. Coma primeiro, veja o pôr do sol depois." },
+        tags: ["oysters", "fishing-village", "sunset"]
+    },
+    {
+        id: "box-32",
+        name: "Box 32",
+        coords: [-27.59741, -48.55307],
+        category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
+        nickname: { en: "The bar with the wrong number", pt: "O bar do número errado" },
+        description: {
+            en: "Bar in the Mercado Público since 1984, opened by Beto Barreiros after he sold his gas station. Known for oysters and a pastel with 100 g of shrimp.",
+            pt: "Bar do Mercado Público desde 1984, aberto por Beto Barreiros depois que ele vendeu o posto de gasolina. Famoso pela ostra e pelo pastel com 100 g de camarão."
+        },
+        theSecret: {
+            en: "Don't go hunting for number 32. The name stayed, but the bar now sits at box 4 of the market.",
+            pt: "Não adianta procurar o número 32. O nome ficou, mas hoje o bar está no box 4 do mercado."
+        },
+        effort: { en: "Easy", pt: "Fácil" },
+        effortDetail: { en: "Mercado Público, downtown", pt: "Mercado Público, no Centro" },
+        bestTime: { en: "Lunch or late afternoon", pt: "Almoço ou fim de tarde" },
+        season: { en: "Year-round", pt: "O ano todo" },
+        warning: { en: "Listed as closed on Sundays. Check the hours before you go.", pt: "Consta como fechado aos domingos. Confira o horário antes de ir." },
+        tags: ["market", "pastel", "oysters"]
+    },
+    {
+        id: "costa-da-lagoa",
+        name: "Costa da Lagoa",
+        coords: [-27.54357, -48.46384],
+        category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
+        nickname: { en: "Lunch by boat", pt: "Almoço de barco" },
+        description: {
+            en: "Fishing village on the lagoon that no road reaches. Boats from Lagoa da Conceição take 30 to 40 min and stop at numbered piers, with restaurants by the water.",
+            pt: "Vila de pescadores na lagoa, sem estrada. O barco da Lagoa da Conceição leva 30 a 40 min e para em pontos numerados, com restaurantes na beira da água."
+        },
+        theSecret: {
+            en: "Get off at stop 16. It is the one for the waterfall, 10 to 15 min on foot, and there are restaurants right there for lunch. The falls are better after rain.",
+            pt: "Desça no ponto 16. É o da cachoeira, 10 a 15 min a pé, e tem restaurante ali do lado pro almoço. A queda fica mais bonita depois de chuva."
+        },
+        effort: { en: "Easy", pt: "Fácil" },
+        effortDetail: { en: "By boat, or about 7 km on foot from Canto dos Araçás", pt: "De barco, ou uns 7 km a pé desde o Canto dos Araçás" },
         bestTime: { en: "Lunch", pt: "Almoço" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Cash only—no cell signal. Check boat return times.", pt: "Só dinheiro—sem sinal de celular. Confira os horários de retorno do barco." },
-        tags: ["boat-access", "adventure", "waterfall"]
+        warning: { en: "Ask about the last boat back before you order.", pt: "Pergunte o horário do último barco antes de pedir a comida." },
+        tags: ["boat", "waterfall", "seafood"]
     },
     {
-        name: "Cantinho Marinho",
+        id: "bar-do-arante",
+        name: "Bar do Arante",
+        coords: [-27.78182, -48.50811],
         category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
-        emoji: "🍤",
-        nickname: { en: "Best Sequência in Floripa", pt: "Melhor Sequência de Floripa" },
+        nickname: { en: "The walls that talk", pt: "As paredes que falam" },
         description: {
-            en: "Locals vote this Barra da Lagoa spot as the island's best sequência de camarão. The fish sauce sets it apart from all competitors.",
-            pt: "Os locais elegem esse lugar na Barra da Lagoa como a melhor sequência de camarão da ilha. O molho de peixe diferencia de todos os concorrentes."
+            en: "Seafood by the beach in Pântano do Sul. It began as a small family shop in 1958, and today handwritten notes cover the walls and ceiling.",
+            pt: "Peixe e frutos do mar na beira da praia do Pântano do Sul. Começou como vendinha da família em 1958, e hoje os bilhetes cobrem as paredes e o teto."
         },
         theSecret: {
-            en: "The sequência serves 2-4 people—don't over-order. Their pirão (fish broth with manioc flour) is the benchmark.",
-            pt: "A sequência serve 2-4 pessoas—não exagere no pedido. O pirão deles é referência."
+            en: "The notes started with campers. With no phones around, they left word here so friends arriving later could find their tent. Leave yours before you go.",
+            pt: "Os bilhetes começaram com quem acampava. Sem telefone, a turma deixava recado aqui pra quem chegasse depois achar a barraca. Deixe o seu antes de ir."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Barra da Lagoa", pt: "Barra da Lagoa" },
-        bestTime: { en: "Lunch or dinner", pt: "Almoço ou jantar" },
+        effortDetail: { en: "On the beach at Pântano do Sul, in the south", pt: "Na praia do Pântano do Sul, no sul da ilha" },
+        bestTime: { en: "Lunch", pt: "Almoço" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Expect to wait on weekends", pt: "Espere fila nos fins de semana" },
-        tags: ["sequência", "local-favorite", "seafood"]
+        warning: { en: "It is a long way south. Leave time for summer traffic.", pt: "É longe, no sul da ilha. No verão, conte com trânsito." },
+        tags: ["seafood", "notes", "family-run"]
     },
     {
-        name: "Sergio Lanches",
+        id: "ostradamus",
+        name: "Ostradamus",
+        coords: [-27.72007, -48.56420],
         category: { en: "Hidden Eat", pt: "Restaurante Secreto" },
-        emoji: "🌙",
-        nickname: { en: "The 3AM Lifesaver", pt: "O Salvador das 3 da Manhã" },
+        nickname: { en: "From engine grease to oysters", pt: "Da graxa à ostra" },
         description: {
-            en: "Giant sandwiches served until the early hours. When everything else is closed, Sergio is still slinging legendary late-night food.",
-            pt: "Sanduíches gigantes servidos até de madrugada. Quando tudo mais está fechado, o Sergio ainda está mandando comida lendária de madrugada."
+            en: "Oyster house in Ribeirão da Ilha with a pier over the bay, hand-painted tiles, a menu shaped like a treasure map and waiters dressed as sailors.",
+            pt: "Casa de ostras no Ribeirão da Ilha, com trapiche na baía, azulejo pintado à mão, cardápio em forma de mapa do tesouro e garçom vestido de marinheiro."
         },
         theSecret: {
-            en: "One sandwich feeds two people. This is the only place open at 'madrugada'—the Brazilian word for those lost hours between 2am and dawn.",
-            pt: "Um sanduíche alimenta duas pessoas. É o único lugar aberto na madrugada—aquelas horas perdidas entre 2h e o amanhecer."
+            en: "This was the owner's car repair shop. He switched to sugarcane juice in 1996 and to oysters in 1998. His advice: have them raw, with lemon.",
+            pt: "Aqui era a oficina mecânica do dono. Em 1996 virou ponto de caldo de cana, e em 1998 vieram as ostras. A dica dele: crua, com limão."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Lagoa da Conceição", pt: "Lagoa da Conceição" },
-        bestTime: { en: "After midnight", pt: "Depois da meia-noite" },
+        effortDetail: { en: "In the old village of Ribeirão da Ilha", pt: "Na freguesia do Ribeirão da Ilha" },
+        bestTime: { en: "Lunch", pt: "Almoço" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Portions are massive—share!", pt: "As porções são enormes—divida!" },
-        tags: ["late-night", "budget", "legendary"]
+        warning: { en: "In early 2026, hot seawater killed around 90% of the city's farmed oysters, by growers' estimates. Call ahead and ask what they have.", pt: "No começo de 2026, o mar quente matou cerca de 90% das ostras de cultivo da cidade, segundo os produtores. Ligue antes e pergunte o que tem." },
+        tags: ["oysters", "azorean", "pier"]
     },
 
-    // ===== RARE EXPERIENCES (5) =====
+    // ===== RARE EXPERIENCES =====
     {
-        name: "Whale Watching from Shore",
+        id: "baleias-no-morro-das-pedras",
+        name: { en: "Right whales at Morro das Pedras", pt: "Baleias-francas no Morro das Pedras" },
+        coords: [-27.72338, -48.50617],
         category: { en: "Rare Experience", pt: "Experiência Rara" },
-        emoji: "🐋",
-        nickname: { en: "Whales at Arm's Length", pt: "Baleias Pertinho de Você" },
+        nickname: { en: "Whales from the roadside", pt: "Baleia vista da estrada" },
         description: {
-            en: "Southern right whales migrate from Antarctica to birth and nurse calves. They regularly approach within 30 meters of beaches.",
-            pt: "Baleias-francas migram da Antártida pra dar à luz e amamentar seus filhotes. Elas se aproximam regularmente a menos de 30 metros das praias."
+            en: "In winter, southern right whales come to Santa Catarina with their calves. The sea is deep close to shore at this roadside lookout, so they pass near.",
+            pt: "No inverno, as baleias-francas vêm pra Santa Catarina com os filhotes. Neste mirante de beira de estrada o mar é fundo perto da costa, e elas passam perto."
         },
         theSecret: {
-            en: "Best spot: SC-405 roadside viewpoint above Praia da Armação. Early morning, flat calm days. Binoculars help but aren't essential—they're that close.",
-            pt: "Melhor lugar: mirante na beira da SC-405 acima da Praia da Armação. Início da manhã, dias calmos. Binóculos ajudam mas não são essenciais—elas chegam perto assim."
+            en: "Stay at the roadside lookout, where locals park and wait. The one inside the Vila Fátima retreat house has been closed to visitors, so don't count on it.",
+            pt: "Fique no mirante da estrada, onde o pessoal para o carro e espera. O de dentro da casa de retiros Vila Fátima andou fechado pra visita, não conte com ele."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Drive to Armação", pt: "De carro até Armação" },
-        bestTime: { en: "Early morning, calm days", pt: "Início da manhã, dias calmos" },
-        season: { en: "Jul-Nov", pt: "Jul-Nov" },
-        seasonBadge: { en: "SEASONAL", pt: "SAZONAL" },
-        warning: { en: "Peak: September-October. No guarantee.", pt: "Pico: setembro-outubro. Sem garantia." },
-        tags: ["wildlife", "seasonal", "unforgettable"]
+        effortDetail: { en: "By car, on SC-406", pt: "De carro, na SC-406" },
+        bestTime: { en: "Morning, on a calm sea", pt: "Manhã, com mar calmo" },
+        season: { en: "Jun to Nov, best from Jul to Sep", pt: "Jun a nov, melhor de jul a set" },
+        seasonBadge: { en: "WHALE SEASON", pt: "TEMPORADA DE BALEIAS" },
+        warning: { en: "Nobody can promise a whale. Bring binoculars and patience.", pt: "Ninguém garante baleia. Leve binóculo e paciência." },
+        tags: ["whales", "winter", "wildlife"]
     },
     {
-        name: "Bioluminescence Paddle",
+        id: "mar-que-brilha",
+        name: { en: "Glowing waves at Praia da Solidão", pt: "O mar que brilha na Praia da Solidão" },
+        coords: [-27.79431, -48.53344],
         category: { en: "Rare Experience", pt: "Experiência Rara" },
-        emoji: "✨",
-        nickname: { en: "Swimming in Starlight", pt: "Nadando em Luz das Estrelas" },
+        nickname: { en: "Blue light in the surf", pt: "Luz azul na onda" },
         description: {
-            en: "Paddle through blue neon light as bioluminescent plankton glow with every stroke. One of nature's most magical phenomena.",
-            pt: "Reme através de luz neon azul enquanto plâncton bioluminescente brilha a cada remada. Um dos fenômenos mais mágicos da natureza."
+            en: "Some nights the waves flash blue. The light comes from Noctiluca, a tiny sea organism that glows when the water moves. It was seen here in December 2025.",
+            pt: "Tem noite em que a onda acende azul. A luz vem da Noctiluca, um organismo minúsculo que brilha quando a água mexe. Foi vista aqui em dezembro de 2025."
         },
         theSecret: {
-            en: "Join Kanoa Sambaqui kayak club for pre-dawn paddles (5-6am). New moon, winter months (June-August), calm seas. Cannot be guaranteed—but when it happens, unforgettable.",
-            pt: "Participe do clube de caiaque Kanoa Sambaqui pras remadas antes do amanhecer (5-6h). Lua nova, meses de inverno (junho-agosto), mar calmo. Não dá pra garantir—mas quando acontece, é inesquecível."
+            en: "Nobody can predict it. Your best chance is a moonless night on a beach with few street lights, like this one. Give your eyes time to adjust.",
+            pt: "Ninguém consegue prever. A melhor chance é numa noite sem lua, em praia com pouca luz na rua, como esta. Dê um tempo pro olho acostumar."
+        },
+        effort: { en: "Easy", pt: "Fácil" },
+        effortDetail: { en: "Drive to Solidão, then wait for dark", pt: "De carro até a Solidão, depois é esperar escurecer" },
+        bestTime: { en: "Moonless nights", pt: "Noites sem lua" },
+        season: { en: "No fixed season", pt: "Sem época certa" },
+        seasonBadge: { en: "RARE", pt: "RARO" },
+        warning: { en: "During algae blooms, check for official alerts before eating oysters or mussels.", pt: "Em época de floração de algas, veja se há alerta oficial antes de comer ostra ou marisco." },
+        tags: ["bioluminescence", "night", "luck"]
+    },
+    {
+        id: "ilha-do-campeche",
+        name: "Ilha do Campeche",
+        coords: [-27.69786, -48.46471],
+        category: { en: "Rare Experience", pt: "Experiência Rara" },
+        nickname: { en: "The island of engravings", pt: "A ilha das gravuras" },
+        description: {
+            en: "Small island off Campeche beach, protected as national heritage since 2000. It has 167 recorded rock engravings and a limit of 800 visitors a day.",
+            pt: "Ilha pequena em frente ao Campeche, tombada pelo Iphan em 2000. Tem 167 gravuras rupestres registradas e limite de 800 visitantes por dia."
+        },
+        theSecret: {
+            en: "Don't spend the whole visit on the sand. Ask the guides for the Letreiro trail: that one site has 38 engravings, more than any other on the island.",
+            pt: "Não passe a visita toda na areia. Peça aos guias a trilha do Letreiro: só ali são 38 gravuras, mais do que em qualquer outro ponto da ilha."
         },
         effort: { en: "Moderate", pt: "Moderado" },
-        effortDetail: { en: "Pre-dawn kayak session", pt: "Sessão de caiaque antes do amanhecer" },
-        bestTime: { en: "5-6am, new moon", pt: "5-6h, lua nova" },
-        season: { en: "Jun-Aug", pt: "Jun-Ago" },
-        seasonBadge: { en: "RARE", pt: "RARO" },
-        warning: { en: "Unpredictable—consider it a bonus if it happens", pt: "Imprevisível—considere um bônus se acontecer" },
-        tags: ["bioluminescence", "kayak", "bucket-list"]
+        effortDetail: { en: "Boat from Campeche, Armação or Barra da Lagoa", pt: "Barco do Campeche, da Armação ou da Barra da Lagoa" },
+        bestTime: { en: "Morning", pt: "Manhã" },
+        season: { en: "Best from Nov to Mar", pt: "Melhor de nov a mar" },
+        warning: { en: "You need a paid permit, issued online or through the boat association. No refund if bad weather cancels it.", pt: "Precisa de autorização paga, pela internet ou com a associação de barqueiros. Se o tempo fechar, não tem reembolso." },
+        tags: ["rock-engravings", "boat", "guided-trail"]
     },
     {
-        name: "Oyster Farm Tour",
+        id: "boi-de-mamao",
+        name: { en: "Boi de Mamão in Sambaqui", pt: "Boi de Mamão de Sambaqui" },
+        coords: [-27.48924, -48.53084],
         category: { en: "Rare Experience", pt: "Experiência Rara" },
-        emoji: "🦪",
-        nickname: { en: "From Farm to Fork", pt: "Da Fazenda pro Prato" },
+        nickname: { en: "The ox that comes back to life", pt: "O boi que ressuscita" },
         description: {
-            en: "Boat out to offshore oyster farms with the maricultors who raise them. Taste oysters 30 meters from where they grew.",
-            pt: "Vá de barco até as fazendas de ostras com os maricultores que as criam. Prove ostras a 30 metros de onde cresceram."
+            en: "Street play with live singing, where an ox dies and comes back to life. There is a giant doll called Maricota and a cloth monster, the Bernunça.",
+            pt: "Brincadeira de rua com cantoria, em que o boi morre e ressuscita. Tem a Maricota, uma boneca gigante, e a Bernunça, um bicho de pano sempre com fome."
         },
         theSecret: {
-            en: "Freguesia Oyster Bar (Santo Antônio) runs 45-minute boat tours Mon-Thu 15h-18h, groups 2-4. Book in advance—they fill up fast.",
-            pt: "Freguesia Oyster Bar (Santo Antônio) faz passeios de barco de 45 minutos de seg-qui das 15h-18h, grupos de 2-4. Reserve com antecedência—lota rápido."
+            en: "The Bernunça swallows children from the audience, and in the Sambaqui group it also gives birth in the ring. They perform about once a month, mostly for free.",
+            pt: "A Bernunça engole as crianças da roda e, no grupo de Sambaqui, ainda dá cria ali no meio. Eles se apresentam mais ou menos todo mês, quase sempre de graça."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Boat tour from Santo Antônio", pt: "Passeio de barco de Santo Antônio" },
-        bestTime: { en: "Afternoon", pt: "Tarde" },
+        effortDetail: { en: "Neighborhood fairs, holidays and street parties", pt: "Feiras, feriados e festas de bairro" },
+        bestTime: { en: "When there is a show on the calendar", pt: "Quando tiver apresentação marcada" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Book ahead—limited spots", pt: "Reserve antes—vagas limitadas" },
-        tags: ["culinary", "boat-tour", "hands-on"]
+        warning: { en: "There is no fixed date or place, and the group performs all over the city. Check first.", pt: "Não tem data nem lugar fixo, e o grupo roda a cidade toda. Confira antes." },
+        tags: ["folklore", "street-theater", "kids"]
     },
     {
-        name: "Beach Capoeira Roda",
+        id: "fenaostra",
+        name: "Fenaostra",
+        coords: [-27.60203, -48.55211],
         category: { en: "Rare Experience", pt: "Experiência Rara" },
-        emoji: "🥁",
-        nickname: { en: "The Circle on the Sand", pt: "A Roda na Areia" },
+        nickname: { en: "The oyster party", pt: "A festa da ostra" },
         description: {
-            en: "Join or watch an authentic capoeira roda (circle) on the beach. Drums, movement, and Afro-Brazilian tradition under the open sky.",
-            pt: "Participe ou assista a uma roda de capoeira autêntica na praia. Tambores, movimento e tradição afro-brasileira sob o céu aberto."
+            en: "The city's festival of oysters and Azorean culture, at CentroSul downtown. Food, concerts, crafts and an oyster-eating contest called Papa Ostra.",
+            pt: "A festa da ostra e da cultura açoriana, no CentroSul, no Centro. Tem comida, show, artesanato e um concurso de comer ostra chamado Papa Ostra."
         },
         theSecret: {
-            en: "Praia do Santinho hosts monthly sessions every third Sunday (Escola Maré Brasil). Mercado Público has first Saturday of each month at 10am.",
-            pt: "Praia do Santinho recebe sessões mensais todo terceiro domingo (Escola Maré Brasil). Mercado Público tem no primeiro sábado de cada mês às 10h."
+            en: "The date moves around: July in 2025, October in 2026. Check it before you plan a trip, and get your ticket online in advance.",
+            pt: "A data muda: foi em julho em 2025 e em outubro em 2026. Confira antes de marcar viagem e retire o ingresso pela internet com antecedência."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Show up and watch or join", pt: "Apareça e assista ou participe" },
-        bestTime: { en: "Check monthly schedule", pt: "Confira o calendário mensal" },
-        season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Participation welcome—no experience needed", pt: "Participação bem-vinda—não precisa de experiência" },
-        tags: ["cultural", "capoeira", "free"]
-    },
-    {
-        name: "FENAOSTRA Festival",
-        category: { en: "Rare Experience", pt: "Experiência Rara" },
-        emoji: "🎉",
-        nickname: { en: "The Oyster Olympics", pt: "As Olimpíadas da Ostra" },
-        description: {
-            en: "Brazil's national oyster festival. 12+ restaurants, 40,000+ dozen oysters, live music, 60+ artisan exhibitors. Peak Floripa culture.",
-            pt: "O festival nacional da ostra do Brasil. 12+ restaurantes, 40.000+ dúzias de ostras, música ao vivo, 60+ expositores artesanais. O auge da cultura de Floripa."
-        },
-        theSecret: {
-            en: "Free admission weekday daytimes. Evenings and weekends: R$20 or 1kg food donation. 2025 dates: July 16-27 at CentroSul.",
-            pt: "Entrada grátis em dias de semana durante o dia. Noites e fins de semana: R$20 ou 1kg de alimento. Datas 2025: 16-27 de julho no CentroSul."
-        },
-        effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "CentroSul convention center", pt: "Centro de convenções CentroSul" },
-        bestTime: { en: "Weekday daytime for free entry", pt: "Dia de semana de dia pra entrada grátis" },
-        season: { en: "July", pt: "Julho" },
-        seasonBadge: { en: "JULY ONLY", pt: "SÓ EM JULHO" },
-        warning: { en: "2025: July 16-27. Book accommodation early.", pt: "2025: 16-27 de julho. Reserve hospedagem cedo." },
+        effortDetail: { en: "CentroSul convention center, downtown", pt: "Centro de eventos CentroSul, no Centro" },
+        bestTime: { en: "Weekday afternoons", pt: "Tardes de dia de semana" },
+        season: { en: "Once a year, date varies", pt: "Uma vez por ano, a data varia" },
+        seasonBadge: { en: "ONCE A YEAR", pt: "UMA VEZ POR ANO" },
+        warning: { en: "In 2026, parking was free only from Tuesday to Friday, until 6 pm.", pt: "Em 2026, o estacionamento só foi grátis de terça a sexta, até as 18h." },
         tags: ["festival", "oysters", "music"]
     },
 
-    // ===== INSIDER SECRETS (4) =====
+    // ===== INSIDER SECRETS =====
     {
-        name: "The Guia Floripa Password",
-        category: { en: "Insider Secret", pt: "Segredo de Insider" },
-        emoji: "🔑",
-        nickname: { en: "The Magic Words", pt: "As Palavras Mágicas" },
+        id: "rendeiras-da-lagoa",
+        name: { en: "The lacemakers of Lagoa", pt: "Rendeiras da Lagoa" },
+        coords: [-27.60431, -48.46449],
+        category: { en: "Insider Secret", pt: "Coisa de Manezinho" },
+        nickname: { en: "Where there are nets, there is lace", pt: "Onde há rede, há renda" },
         description: {
-            en: "At Bistrô Isadora Duncan, mention 'Guia Floripa' and receive complimentary chocolate mousse flambéed with Cointreau at your table.",
-            pt: "No Bistrô Isadora Duncan, mencione 'Guia Floripa' e receba mousse de chocolate flambado com Cointreau de cortesia na sua mesa."
+            en: "Bobbin lace came with the Azoreans in the 1700s. The Casarão da Lagoa, a cultural center, has a lace exhibit and a small shop with local work.",
+            pt: "A renda de bilro veio com os açorianos no século 18. O Casarão da Lagoa, um centro cultural, tem exposição de renda e uma lojinha com peças daqui."
         },
         theSecret: {
-            en: "Say it to your server after ordering. Works consistently—it's a local guidebook partnership they honor for those 'in the know.'",
-            pt: "Diga pro garçom depois de pedir. Funciona sempre—é uma parceria com guia local que eles honram pra quem 'está por dentro'."
+            en: "The nickname is an old saying from fishing villages. Buy from the lacemaker herself and ask how long the piece took. It can be weeks, or months.",
+            pt: "O apelido é um ditado antigo das vilas de pescadores. Compre direto da rendeira e pergunte quanto tempo a peça levou. Pode ser semanas, ou meses."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Just say the words", pt: "Só diga as palavras" },
-        bestTime: { en: "During dinner", pt: "Durante o jantar" },
+        effortDetail: { en: "Centro Cultural Bento Silvério, in central Lagoa", pt: "Centro Cultural Bento Silvério, no centrinho da Lagoa" },
+        bestTime: { en: "Weekday afternoons", pt: "Tardes de dia de semana" },
+        season: { en: "Year-round. October is lacemakers' month", pt: "O ano todo. Outubro é o mês das rendeiras" },
+        warning: { en: "Opening hours change. Check before you go.", pt: "O horário muda. Confira antes de ir." },
+        tags: ["craft", "azorean", "lace"]
+    },
+    {
+        id: "bruxas-de-itaguacu",
+        name: { en: "The witches of Itaguaçu", pt: "Bruxas de Itaguaçu" },
+        coords: [-27.61687, -48.59067],
+        category: { en: "Insider Secret", pt: "Coisa de Manezinho" },
+        nickname: { en: "The party that ended badly", pt: "A festa que acabou mal" },
+        description: {
+            en: "The rocks in the water at Itaguaçu beach, on the mainland side. Franklin Cascaes, who wrote down the island's witch stories, was born here in 1908.",
+            pt: "As pedras dentro da água na praia de Itaguaçu, no continente. Franklin Cascaes, que registrou as histórias de bruxa da ilha, nasceu aqui em 1908."
+        },
+        theSecret: {
+            en: "Legend says the witches threw a party and left out the devil, so he turned them to stone. Peninha, who worked with Cascaes, wrote the tale on the plaque.",
+            pt: "Diz a lenda que as bruxas fizeram uma festa e não chamaram o diabo. Ele virou todas em pedra. O texto da placa é do Peninha, que trabalhou com Cascaes."
+        },
+        effort: { en: "Easy", pt: "Fácil" },
+        effortDetail: { en: "On the seafront, on the mainland", pt: "Na orla, no continente" },
+        bestTime: { en: "Late afternoon", pt: "Fim de tarde" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Only works at Isadora Duncan", pt: "Só funciona no Isadora Duncan" },
-        tags: ["password", "free-dessert", "insider"]
+        warning: { en: "Check the water quality report before swimming here.", pt: "Veja o relatório de balneabilidade antes de entrar na água." },
+        tags: ["legend", "witches", "folklore"]
     },
     {
-        name: "Intisica Pour",
-        category: { en: "Insider Secret", pt: "Segredo de Insider" },
-        emoji: "🥃",
-        nickname: { en: "The Artisanal Cachaça", pt: "A Cachaça Artesanal" },
+        id: "safra-da-tainha",
+        name: { en: "Mullet season", pt: "Safra da tainha" },
+        coords: [-27.68922, -48.48256],
+        category: { en: "Insider Secret", pt: "Coisa de Manezinho" },
+        nickname: { en: "Everyone on the rope", pt: "Todo mundo na corda" },
         description: {
-            en: "Ostradamus restaurant serves Intisica—a small-batch artisanal cachaça from a local producer that never appears on menus.",
-            pt: "O restaurante Ostradamus serve Intisica—uma cachaça artesanal de pequenos lotes de um produtor local que nunca aparece nos cardápios."
+            en: "From May 1, lookouts on beaches like Campeche scan the sea for mullet. When a school shows up, rowers circle it and people on the sand haul in the net.",
+            pt: "A partir de 1º de maio, vigias em praias como o Campeche procuram a tainha no mar. Quando o cardume aparece, a canoa cerca e o povo puxa a rede na areia."
         },
         theSecret: {
-            en: "Ask specifically for 'Intisica' by name. Pair it with oysters—the combination is legendary among those who know.",
-            pt: "Peça especificamente 'Intisica' pelo nome. Combine com ostras—a combinação é lendária entre quem conhece."
+            en: "Locals who help haul the net get a share of the catch, called the quinhão. Ask at the fishing hut first, then grab the rope.",
+            pt: "Quem é da comunidade e ajuda a puxar a rede ganha um quinhão, a sua parte do peixe. Pergunte no rancho antes, depois pegue na corda."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Request at Ostradamus", pt: "Peça no Ostradamus" },
-        bestTime: { en: "With oysters", pt: "Com ostras" },
+        effortDetail: { en: "On the sand, near the fishing huts", pt: "Na areia, perto dos ranchos de pesca" },
+        bestTime: { en: "Cold mornings in May and June", pt: "Manhãs frias de maio e junho" },
+        season: { en: "May to Jul", pt: "Mai a jul" },
+        seasonBadge: { en: "SEASONAL", pt: "SAZONAL" },
+        warning: { en: "In 2026 net fishing from the beach stopped on June 8, near the quota limit. Go early in the season.", pt: "Em 2026, o arrasto de praia parou em 8 de junho, perto do limite da cota. Vá no começo da safra." },
+        tags: ["fishing", "tradition", "winter"]
+    },
+    {
+        id: "cachaca-do-sertao",
+        name: { en: "Cachaça from Sertão do Ribeirão", pt: "Cachaça do Sertão do Ribeirão" },
+        coords: [-27.74975, -48.54754],
+        category: { en: "Insider Secret", pt: "Coisa de Manezinho" },
+        nickname: { en: "The countryside inside the island", pt: "A roça dentro da ilha" },
+        description: {
+            en: "A farming community of about 40 families in the hills between Ribeirão da Ilha and Pântano do Sul, with flour mills and family stills. No bus goes there.",
+            pt: "Comunidade rural de umas 40 famílias no morro entre o Ribeirão da Ilha e o Pântano do Sul, com engenho de farinha e alambique de família. Ônibus não chega."
+        },
+        theSecret: {
+            en: "At the Indaiá still, seven generations in the same family, ask for the consertada: cachaça spiced with clove, cinnamon and fennel.",
+            pt: "No alambique Indaiá, há sete gerações na mesma família, peça a consertada: cachaça temperada com cravo, canela e erva-doce."
+        },
+        effort: { en: "Moderate", pt: "Moderado" },
+        effortDetail: { en: "By car, uphill from Ribeirão da Ilha", pt: "De carro, subindo pelo Ribeirão da Ilha" },
+        bestTime: { en: "Daytime", pt: "Durante o dia" },
         season: { en: "Year-round", pt: "O ano todo" },
-        warning: { en: "Only at Ostradamus, ask by name", pt: "Só no Ostradamus, peça pelo nome" },
-        tags: ["cachaça", "pairing", "off-menu"]
+        warning: { en: "People live and work here. Arrange your visit first, and bring a driver who isn't tasting.", pt: "É lugar de gente morando e trabalhando. Combine a visita antes e vá com motorista que não beba." },
+        tags: ["cachaca", "rural", "family-run"]
     },
     {
-        name: "Tainha Season",
-        category: { en: "Insider Secret", pt: "Segredo de Insider" },
-        emoji: "🐟",
-        nickname: { en: "The Mullet Migration", pt: "A Migração da Tainha" },
+        id: "fortaleza-da-ponta-grossa",
+        name: "Fortaleza de São José da Ponta Grossa",
+        coords: [-27.43154, -48.51790],
+        category: { en: "Insider Secret", pt: "Coisa de Manezinho" },
+        nickname: { en: "One corner of the triangle", pt: "Uma ponta do triângulo" },
         description: {
-            en: "May through July, mullet schools migrate past the island. Traditional Azorean 'tainha escalada' (split, salted, grilled) appears on menus.",
-            pt: "De maio a julho, cardumes de tainha migram pela ilha. A tradicional 'tainha escalada' açoriana (aberta, salgada, grelhada) aparece nos cardápios."
+            en: "Portuguese fort from around 1740, above Praia do Forte and close to Jurerê. With two more forts on islands, it formed a triangle to guard the north bay.",
+            pt: "Fortaleza portuguesa de cerca de 1740, em cima da Praia do Forte, perto de Jurerê. Com outras duas em ilhas, fechava um triângulo pra defender a Baía Norte."
         },
         theSecret: {
-            en: "Bar do Arante in Pântano do Sul: tainha escalada na brasa (R$185/two). The restaurant walls are covered with 40+ years of customer notes—add yours.",
-            pt: "Bar do Arante no Pântano do Sul: tainha escalada na brasa (R$185/dois). As paredes do restaurante são cobertas com 40+ anos de bilhetes de clientes—adicione o seu."
+            en: "On the last Sunday of the month, from March to November, entry is free here and at the two island forts, Anhatomirim and Ratones.",
+            pt: "No último domingo do mês, de março a novembro, a entrada é grátis aqui e nas duas fortalezas das ilhas, Anhatomirim e Ratones."
         },
         effort: { en: "Easy", pt: "Fácil" },
-        effortDetail: { en: "Seasonal menus island-wide", pt: "Cardápios sazonais em toda a ilha" },
-        bestTime: { en: "May-July", pt: "Maio-Julho" },
-        season: { en: "May-Jul", pt: "Mai-Jul" },
-        seasonBadge: { en: "SEASONAL", pt: "SAZONAL" },
-        warning: { en: "Only available during migration season", pt: "Só disponível durante a temporada de migração" },
-        tags: ["seasonal", "traditional", "azorean"]
+        effortDetail: { en: "By car or bus to Praia do Forte", pt: "De carro ou ônibus até a Praia do Forte" },
+        bestTime: { en: "Late afternoon", pt: "Fim de tarde" },
+        season: { en: "Year-round", pt: "O ano todo" },
+        warning: { en: "Buying online? Check the fort and the date, because tickets are not refunded.", pt: "Vai comprar pela internet? Confira a fortaleza e a data, porque não tem reembolso." },
+        tags: ["fort", "history", "free-sunday"]
     },
     {
-        name: "Dourado Dawn Run",
-        category: { en: "Insider Secret", pt: "Segredo de Insider" },
-        emoji: "🎣",
-        nickname: { en: "The Golden Fish Hunt", pt: "A Caça ao Peixe Dourado" },
+        id: "figueira-da-praca-xv",
+        name: { en: "The fig tree on Praça XV", pt: "Figueira da Praça XV" },
+        coords: [-27.59757, -48.54981],
+        category: { en: "Insider Secret", pt: "Coisa de Manezinho" },
+        nickname: { en: "Count your laps", pt: "Conte as voltas" },
         description: {
-            en: "October through March, Dourado (mahi-mahi) run the waters offshore. Local fishing charters leave at 5am for the hunt.",
-            pt: "De outubro a março, o Dourado corre pelas águas da costa. Barcos de pesca locais saem às 5h pra caçada."
+            en: "The old fig tree in the middle of the main square downtown. It was planted around 1870, near where the cathedral steps are now, and moved here in 1891.",
+            pt: "A figueira antiga no meio da praça principal do Centro. Foi plantada por volta de 1870, perto de onde hoje fica a escadaria da catedral, e veio pra cá em 1891."
         },
         theSecret: {
-            en: "Book with Cultura Radical (Barra da Lagoa). Departure 5am, return 3pm. Deposit required. The early wake is worth the golden prize.",
-            pt: "Reserve com a Cultura Radical (Barra da Lagoa). Saída 5h, retorno 15h. Depósito necessário. Acordar cedo vale o prêmio dourado."
+            en: "Local superstition: walk around it once and you will come back to Florianópolis. Twice, you find love. Three times, you get married.",
+            pt: "Superstição da terra: uma volta em torno dela e você volta pra Florianópolis. Duas, encontra um amor. Três, casa."
         },
-        effort: { en: "Hard", pt: "Difícil" },
-        effortDetail: { en: "Full-day fishing charter, 5am start", pt: "Pescaria de dia inteiro, saída às 5h" },
-        bestTime: { en: "October-March", pt: "Outubro-Março" },
-        season: { en: "Oct-Mar", pt: "Out-Mar" },
-        seasonBadge: { en: "SEASONAL", pt: "SAZONAL" },
-        warning: { en: "R$300+ balance, early departure", pt: "Saldo de R$300+, saída cedo" },
-        tags: ["fishing", "adventure", "seasonal"]
+        effort: { en: "Easy", pt: "Fácil" },
+        effortDetail: { en: "Praça XV de Novembro, downtown", pt: "Praça XV de Novembro, no Centro" },
+        bestTime: { en: "Daytime", pt: "Durante o dia" },
+        season: { en: "Year-round", pt: "O ano todo" },
+        warning: { en: "Single and happy? Stop at one.", pt: "Solteiro e feliz? Pare na primeira." },
+        tags: ["superstition", "downtown", "history"]
     }
 ];
-
-// Get a random gem
-function getRandomGem() {
-    return gems[Math.floor(Math.random() * gems.length)];
-}
-
-// Get gems by category
-function getGemsByCategory(category) {
-    return gems.filter(g => g.category === category || g.category.en === category || g.category.pt === category);
-}
-
-// Get all unique categories
-function getCategories() {
-    return [...new Set(gems.map(g => typeof g.category === 'object' ? g.category.en : g.category))];
-}
-
-// Category colors for styling (keys are now bilingual objects)
-const categoryColors = {
-    "Secret Beach": {
-        bg: "rgba(127, 181, 168, 0.2)",
-        border: "#7FB5A8",
-        icon: "🏖️",
-        label: { en: "Secret Beach", pt: "Praia Secreta" }
-    },
-    "Epic Viewpoint": {
-        bg: "rgba(232, 93, 76, 0.2)",
-        border: "#E85D4C",
-        icon: "📸",
-        label: { en: "Epic Viewpoint", pt: "Mirante Épico" }
-    },
-    "Hidden Eat": {
-        bg: "rgba(201, 162, 39, 0.2)",
-        border: "#C9A227",
-        icon: "🍽️",
-        label: { en: "Hidden Eat", pt: "Restaurante Secreto" }
-    },
-    "Rare Experience": {
-        bg: "rgba(45, 90, 107, 0.2)",
-        border: "#2D5A6B",
-        icon: "✨",
-        label: { en: "Rare Experience", pt: "Experiência Rara" }
-    },
-    "Insider Secret": {
-        bg: "rgba(139, 90, 43, 0.2)",
-        border: "#8B5A2B",
-        icon: "🔑",
-        label: { en: "Insider Secret", pt: "Segredo de Insider" }
-    }
-};

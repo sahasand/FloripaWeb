@@ -1,792 +1,876 @@
-// Beach data for "Find Your Beach" quiz
+// Beach data for Vamos Floripa. Facts last checked on 2026-12-24.
 const beaches = [
-    // HIDDEN GEMS
+    // TRAILS AND BOATS
     {
+        id: "lagoinha-do-leste",
         name: "Lagoinha do Leste",
-        nickname: { en: "The Island's Crown Jewel", pt: "A Joia da Coroa da Ilha" },
-        emoji: "🥾",
-        type: { en: "Pristine Wilderness", pt: "Natureza Intocada" },
-        region: "South",
+        nickname: { en: "The One You Earn", pt: "A Que Você Conquista" },
+        type: { en: "Wild Beach", pt: "Praia Selvagem" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "Earned through jungle trails and coastal paths, this pristine crescent rewards the adventurous. A stunning freshwater lagoon meets the sea, creating a geological phenomenon. Wild camping is permitted, with fresh water available from a stream.",
-            pt: "Conquistada através de trilhas na mata e caminhos costeiros, essa praia em forma de meia-lua recompensa os aventureiros. Uma lagoa de água doce deslumbrante encontra o mar, criando um fenômeno geológico. Camping selvagem é permitido, com água doce disponível de um riacho."
+            en: "No road gets here. You climb over the hill from Pântano do Sul in about an hour, or take the longer coastal trail from Matadeiro. The payoff is open surf with a freshwater lagoon right behind the sand.",
+            pt: "Aqui não chega estrada. Você sobe o morro pelo Pântano do Sul em mais ou menos uma hora ou vai pela trilha mais longa do Matadeiro. No fim, mar aberto com uma lagoa de água doce logo atrás da areia."
         },
-        waves: 5, crowds: 1, infrastructure: 0,
-        water: { en: "Crystal clear, cold Atlantic", pt: "Cristalina, Atlântico gelado" },
-        bestFor: { en: "Adventurers, hikers, photographers", pt: "Aventureiros, trilheiros, fotógrafos" },
-        notIdealFor: { en: "Children, elderly, those wanting facilities", pt: "Crianças, idosos, quem quer infraestrutura" },
-        parking: { en: "Pântano do Sul (~R$30) or Armação", pt: "Pântano do Sul (~R$30) ou Armação" },
-        food: { en: "BRING EVERYTHING — zero commerce", pt: "TRAGA TUDO — zero comércio" },
-        bestTime: { en: "Leave by 7-8am for full day", pt: "Saia às 7-8h pra ter o dia inteiro" },
-        bestSeason: { en: "March-April or Sept-Nov", pt: "Março-abril ou set-nov" },
+        waves: 5, crowds: 2, infrastructure: 0,
+        water: { en: "Open sea, strong waves and rip currents", pt: "Mar aberto, ondas fortes e correntes de retorno" },
+        bestFor: { en: "Hikers, surfers, photographers", pt: "Trilheiros, surfistas, fotógrafos" },
+        notIdealFor: { en: "Small children, anyone who wants shade and a bar", pt: "Crianças pequenas, quem quer sombra e bar" },
+        parking: { en: "In Pântano do Sul or Armação, then walk", pt: "No Pântano do Sul ou na Armação, e o resto é a pé" },
+        food: { en: "Bring everything. A stall may show up on busy summer days", pt: "Leve tudo. Em dia cheio de verão às vezes aparece uma barraca" },
+        bestTime: { en: "Start walking by 8am", pt: "Comece a trilha até as 8h" },
+        bestSeason: { en: "March and April, or September to November", pt: "Março e abril, ou de setembro a novembro" },
         proTip: {
-            en: "Hike in from Matadeiro when fresh, return via Pântano do Sul, then reward yourself at Bar do Arante restaurant.",
-            pt: "Entre pela trilha do Matadeiro quando estiver descansado, volte pelo Pântano do Sul e se presenteie com um almoço no Bar do Arante."
+            en: "Go in from Matadeiro while your legs are fresh, come back over the hill to Pântano do Sul and have lunch at Bar do Arante.",
+            pt: "Vá pelo Matadeiro com a perna descansada, volte pelo morro até o Pântano do Sul e almoce no Bar do Arante."
         },
-        access: { en: "1-3 hour hike only (or boat ~R$50-80)", pt: "Apenas trilha de 1-3 horas (ou barco ~R$50-80)" },
-        tags: ["pristine", "hiking", "adventure", "photography", "camping"],
-        personality: "Hidden Cove Seeker",
-        vibe: "hidden", effort: "hike", priority: "nature", practical: "surprise"
+        access: { en: "Trail of about 1 h from Pântano do Sul or 2.5 to 3 h from Matadeiro. Boats run when the sea allows", pt: "Trilha de cerca de 1 h pelo Pântano do Sul ou de 2h30 a 3 h pelo Matadeiro. Tem barco quando o mar deixa" },
+        tags: ["nature", "hiking", "adventure", "photography", "surf"],
+        vibe: "hidden", effort: "hike", priority: "nature", practical: "surprise",
+        family: false
     },
     {
+        id: "praia-do-saquinho",
         name: "Praia do Saquinho",
-        nickname: { en: "Off-Grid Paradise", pt: "Paraíso Fora da Rede" },
-        emoji: "🏝️",
-        type: { en: "Untouched Solitude", pt: "Solidão Intocada" },
-        region: "South",
+        nickname: { en: "Past the End of the Road", pt: "Depois do Fim da Estrada" },
+        type: { en: "Tiny Fishing Community", pt: "Pequena Comunidade de Pescadores" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "Among the emptiest beaches on the island, this off-grid paradise has no electricity and only ~20 families live here. The turquoise waters and complete isolation make it worth every step of the journey.",
-            pt: "Uma das praias mais vazias da ilha, esse paraíso sem eletricidade tem apenas ~20 famílias morando aqui. As águas turquesa e o isolamento total fazem cada passo valer a pena."
+            en: "The road stops at Solidão and a concrete footpath takes over. About 20 minutes later you reach a small beach with a handful of houses and very little noise.",
+            pt: "A estrada acaba na Solidão e dali segue um caminho de concreto. Uns 20 minutos depois você chega numa praia pequena, com meia dúzia de casas e quase nenhum barulho."
         },
         waves: 3, crowds: 1, infrastructure: 0.5,
-        water: { en: "Crystal clear, turquoise", pt: "Cristalina, turquesa" },
-        bestFor: { en: "Solitude seekers, photographers", pt: "Quem busca solidão, fotógrafos" },
-        notIdealFor: { en: "Those wanting any conveniences", pt: "Quem quer qualquer comodidade" },
-        parking: { en: "End of road at Solidão (~R$20-30)", pt: "Final da estrada na Solidão (~R$20-30)" },
-        food: { en: "Bar do Quirino serves fresh fish—bring cash", pt: "Bar do Quirino serve peixe fresco—traga dinheiro" },
-        bestTime: { en: "Full day excursion, arrive early", pt: "Excursão de dia inteiro, chegue cedo" },
-        bestSeason: { en: "Summer for swimming", pt: "Verão pra nadar" },
+        water: { en: "Clear and cool, with rocks at both ends", pt: "Clara e fresca, com costão dos dois lados" },
+        bestFor: { en: "Quiet days, reading, photos", pt: "Dias de sossego, leitura, fotos" },
+        notIdealFor: { en: "Anyone who needs services close by", pt: "Quem precisa de serviço por perto" },
+        parking: { en: "Paid parking at Solidão", pt: "Estacionamento pago na Solidão" },
+        food: { en: "Bring food and water", pt: "Leve comida e água" },
+        bestTime: { en: "Morning, so you can stay all day", pt: "De manhã, pra ficar o dia todo" },
+        bestSeason: { en: "Summer for swimming", pt: "Verão pra banho" },
         proTip: {
-            en: "The cement trail can be extremely slippery when wet due to moss—proper footwear essential. No cell signal in most areas.",
-            pt: "A trilha de cimento fica extremamente escorregadia quando molhada por causa do limo—calçado adequado é essencial. Sem sinal de celular na maior parte."
+            en: "Parts of the path are steep, so wear shoes with grip after rain. The turnoff to the Solidão waterfall is right at the start.",
+            pt: "Tem trecho íngreme, então vá de calçado firme se choveu. A entrada pra Cachoeira da Solidão fica logo no começo."
         },
-        access: { en: "30-45 min hike from Solidão", pt: "Trilha de 30-45 min da Solidão" },
-        tags: ["solitude", "pristine", "off-grid", "photography"],
-        personality: "Solitude Seeker",
-        vibe: "hidden", effort: "hike", priority: "nature", practical: "surprise"
+        access: { en: "15 to 20 min walk from Solidão", pt: "Caminhada de 15 a 20 min a partir da Solidão" },
+        tags: ["solitude", "nature", "quiet", "photography"],
+        vibe: "hidden", effort: "walk", priority: "nature", practical: "surprise",
+        family: false
     },
     {
+        id: "praia-dos-naufragados",
         name: "Praia dos Naufragados",
-        nickname: { en: "Shipwreck Beach", pt: "Praia dos Náufragos" },
-        emoji: "⚓",
-        type: { en: "Historic Adventure", pt: "Aventura Histórica" },
-        region: "South",
+        nickname: { en: "Shipwreck Beach", pt: "A Praia do Naufrágio" },
+        type: { en: "Hike With a History", pt: "Trilha com História" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "Named for the 1753 shipwreck that killed 180+ Azorean settlers. The 1861 lighthouse delivers stunning panoramic views, and WWII-era cannons at Forte Marechal Moura add to the history. A freshwater river crosses the beach.",
-            pt: "Nomeada pelo naufrágio de 1753 que matou mais de 180 colonos açorianos. O farol de 1861 oferece vistas panorâmicas deslumbrantes, e os canhões da Segunda Guerra no Forte Marechal Moura complementam a história. Um rio de água doce cruza a praia."
+            en: "The island's southern tip, named after a 1753 shipwreck that only 77 of about 250 people survived. You walk in through the forest and find a wide beach, an 1861 lighthouse and an old fort up the hill.",
+            pt: "É a ponta sul da ilha, e o nome vem de um naufrágio de 1753: de umas 250 pessoas, só 77 sobreviveram. Você chega pela mata e encontra uma praia larga, um farol de 1861 e um forte antigo no morro."
         },
-        waves: 4, crowds: 1.5, infrastructure: 1,
-        water: { en: "Powerful waves, clear, cold", pt: "Ondas fortes, água clara e gelada" },
-        bestFor: { en: "History buffs, adventurers", pt: "Amantes de história, aventureiros" },
-        notIdealFor: { en: "Non-swimmers, those wanting luxury", pt: "Quem não sabe nadar, quem quer luxo" },
-        parking: { en: "Caieira da Barra do Sul (~R$20)", pt: "Caieira da Barra do Sul (~R$20)" },
-        food: { en: "Basic seafood restaurants on beach", pt: "Restaurantes simples de frutos do mar na praia" },
-        bestTime: { en: "Morning departure, check tide for lighthouse", pt: "Saia de manhã, cheque a maré pro farol" },
-        bestSeason: { en: "Year-round (avoid muddy trail after heavy rain)", pt: "O ano todo (evite a trilha lamacenta após chuva forte)" },
+        waves: 4, crowds: 1.5, infrastructure: 0.5,
+        water: { en: "Open sea, cold and clear", pt: "Mar aberto, água fria e clara" },
+        bestFor: { en: "Hikers and history lovers", pt: "Trilheiros e quem gosta de história" },
+        notIdealFor: { en: "Weak swimmers, anyone in a hurry", pt: "Quem não nada bem, quem está com pressa" },
+        parking: { en: "In Caieira da Barra do Sul, where the trail starts", pt: "Na Caieira da Barra do Sul, no começo da trilha" },
+        food: { en: "Bring your own. Beach buildings were demolished in 2026, so don't count on a bar", pt: "Leve a sua. Houve demolições na praia em 2026, então não conte com bar aberto" },
+        bestTime: { en: "Leave in the morning", pt: "Saia de manhã" },
+        bestSeason: { en: "Any dry spell. The trail gets muddy after rain", pt: "Qualquer época sem chuva. A trilha vira lama depois de temporal" },
         proTip: {
-            en: "Return options include asking fishermen for boat rides (~R$20-30). Check tide schedules for lighthouse access.",
-            pt: "Na volta, você pode pedir carona de barco pros pescadores (~R$20-30). Cheque a tábua de marés pra acessar o farol."
+            en: "Ask in Caieira about a boat back before you start walking. Then you only do the trail once.",
+            pt: "Antes de começar a trilha, pergunte na Caieira sobre barco pra volta. Assim você só caminha um trecho."
         },
-        access: { en: "50 min hike (~3km) or boat", pt: "Trilha de 50 min (~3km) ou barco" },
-        tags: ["history", "adventure", "lighthouse", "hiking"],
-        personality: "History Explorer",
-        vibe: "hidden", effort: "hike", priority: "nature", practical: "surprise"
+        access: { en: "About 50 min on foot (3 km) from Caieira, or by boat", pt: "Cerca de 50 min a pé (3 km) desde a Caieira, ou de barco" },
+        tags: ["history", "adventure", "lighthouse", "hiking", "nature"],
+        vibe: "hidden", effort: "hike", priority: "nature", practical: "surprise",
+        family: false
     },
     {
+        id: "praia-do-gravata",
         name: "Praia do Gravatá",
-        nickname: { en: "The Secret Cove", pt: "A Enseada Secreta" },
-        emoji: "💎",
-        type: { en: "Intimate Escape", pt: "Refúgio Intimista" },
-        region: "East",
+        nickname: { en: "The Pocket Beach", pt: "A Praia de Bolso" },
+        type: { en: "Small Cove", pt: "Enseada Pequena" },
+        region: { en: "East", pt: "Leste" },
         description: {
-            en: "Unknown even to most locals, this 60-80 meter intimate cove transforms into a 'big blue pool' when swells come from the East or South. Only 2 fishermen's shacks exist here. The Pedra do Urubu viewpoint offers 360° panoramas.",
-            pt: "Desconhecida até pela maioria dos locais, essa enseada intimista de 60-80 metros se transforma numa 'grande piscina azul' quando a ondulação vem do Leste ou Sul. Só existem 2 ranchos de pescadores aqui. O mirante da Pedra do Urubu oferece panoramas de 360°."
+            en: "A cove of about 75 meters between Praia Mole and Joaquina, with rocks on both sides, grass above the sand and a couple of fishing shacks. The trail passes a paragliding ramp with a big view of Mole.",
+            pt: "Uma enseada de uns 75 metros entre a Praia Mole e a Joaquina, com pedra dos dois lados, gramado e dois ranchos de pesca. No caminho você passa pela rampa de parapente, com vista aberta pra Mole."
         },
-        waves: 3, crowds: 1, infrastructure: 0,
-        water: { en: "Cold, crystal clear, highly saline", pt: "Gelada, cristalina, muito salgada" },
-        bestFor: { en: "Couples, photographers, solitude seekers", pt: "Casais, fotógrafos, quem busca solidão" },
-        notIdealFor: { en: "Those needing any facilities", pt: "Quem precisa de qualquer infraestrutura" },
-        parking: { en: "Praia Mole lots (R$30-50 summer)", pt: "Estacionamentos da Praia Mole (R$30-50 no verão)" },
-        food: { en: "Bring everything", pt: "Traga tudo" },
-        bestTime: { en: "Golden hour for photography", pt: "Hora dourada pra fotografia" },
-        bestSeason: { en: "E/S swells create calm lagoon conditions", pt: "Ondulações de L/S criam condições de lagoa calma" },
+        waves: 3, crowds: 1.5, infrastructure: 0,
+        water: { en: "Greenish and cool, between rocks", pt: "Esverdeada e fresca, entre as pedras" },
+        bestFor: { en: "Couples, photos, short hikes", pt: "Casais, fotos, trilha curta" },
+        notIdealFor: { en: "Anyone who needs a toilet or a kiosk", pt: "Quem precisa de banheiro ou quiosque" },
+        parking: { en: "None at the trailhead. Leave the car near Av. das Rendeiras", pt: "Não tem no começo da trilha. Deixe o carro perto da Av. das Rendeiras" },
+        food: { en: "Bring everything", pt: "Leve tudo" },
+        bestTime: { en: "Morning or late afternoon", pt: "De manhã ou no fim da tarde" },
+        bestSeason: { en: "Dry days with a calm sea", pt: "Dias secos e de mar calmo" },
         proTip: {
-            en: "Trail begins at the paragliding ramp (Rampa Praia Mole). At the fork, go LEFT (right leads to private property with dogs).",
-            pt: "A trilha começa na rampa de parapente (Rampa Praia Mole). Na bifurcação, vá pela ESQUERDA (direita leva a propriedade privada com cachorros)."
+            en: "Take the short detour to the Pedra do Urubu lookout. The first climb is the hard part, then it gets easy.",
+            pt: "Vale o desvio curto até o mirante da Pedra do Urubu. O puxado é a primeira subida, depois fica tranquilo."
         },
-        access: { en: "30 min trail from Praia Mole", pt: "Trilha de 30 min da Praia Mole" },
-        tags: ["secret", "romantic", "photography", "intimate"],
-        personality: "Secret Spot Finder",
-        vibe: "hidden", effort: "walk", priority: "nature", practical: "surprise"
+        access: { en: "About 30 min on foot (1.4 km), starting beside the road to Praia Mole", pt: "Cerca de 30 min a pé (1,4 km), saindo da beira da estrada da Praia Mole" },
+        tags: ["quiet", "romantic", "photography", "nature"],
+        vibe: "hidden", effort: "walk", priority: "nature", practical: "surprise",
+        family: false
     },
     {
+        id: "costa-da-lagoa",
         name: "Costa da Lagoa",
-        nickname: { en: "Boat-Access Paradise", pt: "Paraíso Acessível por Barco" },
-        emoji: "⛵",
-        type: { en: "Culinary Adventure", pt: "Aventura Gastronômica" },
-        region: "Lagoon",
+        nickname: { en: "Lunch by Boat", pt: "Almoço de Barco" },
+        type: { en: "Village Without Cars", pt: "Vila Sem Carro" },
+        region: { en: "Lagoon", pt: "Lagoa" },
         description: {
-            en: "Accessible only by 40-minute boat ride or 3-hour trail, this hidden gem features multiple beaches, a crystal pool waterfall, and 15+ restaurants serving authentic seafood including the famous carapeva fish found only in this lagoon.",
-            pt: "Acessível apenas por barco (40 minutos) ou trilha de 3 horas, esse tesouro escondido tem várias praias, uma cachoeira com piscina cristalina e mais de 15 restaurantes servindo frutos do mar autênticos, incluindo o famoso peixe carapeva encontrado só nessa lagoa."
+            en: "A lagoon village with no road for cars. You take the public boat with the residents, get off at a numbered pier and eat fresh fish by the water. There's a small waterfall a short walk from pier 16.",
+            pt: "Uma vila na beira da lagoa onde carro não entra. Você pega o barco de linha com os moradores, desce num ponto numerado e come peixe na beira d'água. Perto do ponto 16 tem uma cachoeira pequena."
         },
-        waves: 1, crowds: 2, infrastructure: 3,
-        water: { en: "Calm lagoon", pt: "Lagoa calma" },
-        bestFor: { en: "Day trips, gastronomy, couples, adventurous families", pt: "Passeios de dia, gastronomia, casais, famílias aventureiras" },
-        notIdealFor: { en: "Late visitors (boats stop 6pm)", pt: "Visitantes tardios (barcos param às 18h)" },
-        parking: { en: "Free at Terminal Lacustre", pt: "Gratuito no Terminal Lacustre" },
-        food: { en: "EXCELLENT — Restaurante Cachoeira, Lagoa Azul", pt: "EXCELENTE — Restaurante Cachoeira, Lagoa Azul" },
-        bestTime: { en: "Leave 11:30am for lunch", pt: "Saia às 11h30 pro almoço" },
+        waves: 1, crowds: 3, infrastructure: 3,
+        water: { en: "Flat lagoon water", pt: "Água parada de lagoa" },
+        bestFor: { en: "Long lunches, couples, families", pt: "Almoço demorado, casais, famílias" },
+        notIdealFor: { en: "Anyone who came for waves or a wide beach", pt: "Quem quer onda ou praia larga" },
+        parking: { en: "Near the boat terminal in Lagoa. Hard to find in summer", pt: "Perto do terminal de barcos na Lagoa. Difícil no verão" },
+        food: { en: "Very good. Cabral, Sabor da Costa and Lagoa Azul are well known", pt: "Muito boa. Cabral, Sabor da Costa e Lagoa Azul são conhecidos" },
+        bestTime: { en: "Take a boat before noon", pt: "Pegue o barco antes do meio-dia" },
         bestSeason: { en: "Year-round", pt: "O ano todo" },
         proTip: {
-            en: "Try the carapeva fish—unique to this lagoon. Walk 15 minutes from Point 16 to visit the Cachoeira da Costa waterfall.",
-            pt: "Experimente o peixe carapeva—exclusivo dessa lagoa. Caminhe 15 minutos do Ponto 16 pra visitar a Cachoeira da Costa."
+            en: "Not every boat stops at every pier. Ask before boarding, and check the time of the last boat back.",
+            pt: "Nem todo barco para em todo ponto. Pergunte antes de embarcar e confira o horário do último barco da volta."
         },
-        access: { en: "Boat only (40-50 min, R$25 round trip) OR 3-hour trail", pt: "Apenas barco (40-50 min, R$25 ida e volta) OU trilha de 3 horas" },
-        tags: ["gastronomy", "boat", "waterfall", "unique"],
-        personality: "Culinary Explorer",
-        vibe: "hidden", effort: "walk", priority: "restaurants", practical: "surprise"
+        access: { en: "About 30 min by boat from Lagoa, or a trail of about 2.5 h from Canto dos Araçás", pt: "Cerca de 30 min de barco da Lagoa, ou trilha de umas 2h30 desde o Canto dos Araçás" },
+        tags: ["gastronomy", "boat", "waterfall", "calm", "family"],
+        vibe: "hidden", effort: "walk", priority: "restaurants", practical: "surprise",
+        family: true
+    },
+    {
+        id: "ilha-do-campeche",
+        name: "Ilha do Campeche",
+        nickname: { en: "The Island Off the Island", pt: "A Ilha da Ilha" },
+        type: { en: "Protected Island", pt: "Ilha Protegida" },
+        region: { en: "South", pt: "Sul" },
+        description: {
+            en: "A small protected island with very clear water and ancient rock carvings. High season is capped at 800 visitors a day, so it takes planning: city authorization first, then the boat.",
+            pt: "Uma ilha pequena e protegida, com água bem clara e gravuras antigas nas pedras. Na alta temporada entram no máximo 800 pessoas por dia, então planeje: primeiro a autorização da prefeitura, depois o barco."
+        },
+        waves: 1.5, crowds: 4, infrastructure: 2,
+        water: { en: "Very clear, usually calm on the beach side", pt: "Bem clara, em geral calma do lado da praia" },
+        bestFor: { en: "Snorkeling, clear water, rock carvings", pt: "Snorkel, água clara, gravuras rupestres" },
+        notIdealFor: { en: "Last-minute plans, people who get seasick", pt: "Plano de última hora, quem enjoa em barco" },
+        parking: { en: "At your departure point: Armação, Campeche or Barra da Lagoa", pt: "No ponto de embarque: Armação, Campeche ou Barra da Lagoa" },
+        food: { en: "Limited and pricey on the island. Bring water and snacks", pt: "Pouca opção e preço alto na ilha. Leve água e lanche" },
+        bestTime: { en: "First boats of the morning. Landing is allowed from 9am to 5pm", pt: "Primeiros barcos da manhã. O desembarque é permitido das 9h às 17h" },
+        bestSeason: { en: "Summer, on days with a calm sea", pt: "Verão, em dia de mar calmo" },
+        proTip: {
+            en: "Trips get cancelled when the sea is rough. Go early in your stay, so you still have days left to try again.",
+            pt: "Com mar agitado, o passeio é cancelado. Marque pros primeiros dias da viagem, assim sobra tempo pra tentar de novo."
+        },
+        access: { en: "Boat only: 5 to 10 min from Campeche, 30 to 40 min from Armação. Authorization costs R$ 35 in high season 2026/27", pt: "Só de barco: 5 a 10 min do Campeche, 30 a 40 min da Armação. A autorização custa R$ 35 na alta temporada 2026/27" },
+        tags: ["boat", "nature", "snorkeling", "rock art", "history"],
+        vibe: "hidden", effort: "walk", priority: "nature", practical: "surprise",
+        family: false
     },
 
-    // EAST COAST - SURF
+    // EAST COAST
     {
+        id: "praia-da-joaquina",
         name: "Praia da Joaquina",
         nickname: { en: "Joaca", pt: "Joaca" },
-        emoji: "🏄",
-        type: { en: "Championship Surf", pt: "Surf de Campeonato" },
-        region: "East",
+        type: { en: "Surf and Dunes", pt: "Surf e Dunas" },
+        region: { en: "East", pt: "Leste" },
         description: {
-            en: "Brazil's first international surf competition site (1986). Powerful beach breaks produce waves to 3+ meters. Famous left-handers break from the rocks toward the middle. The adjacent dunes offer sandboarding rentals.",
-            pt: "Primeiro local de competição internacional de surf do Brasil (1986). Ondas potentes de até 3+ metros. Famosas esquerdas quebram das pedras pro meio. As dunas ao lado oferecem aluguel de pranchas de sandboard."
+            en: "Surf history lives here: the 1986 Hang Loose Pro brought the World Tour back to Brazil on these waves. Not surfing? Rent a sandboard at the dunes on the way in and climb up for the view of the lagoon.",
+            pt: "Foi aqui que o Hang Loose Pro de 1986 trouxe o Circuito Mundial de surf de volta ao Brasil. Não surfa? Alugue uma prancha de sandboard nas dunas da entrada e suba pra ver a lagoa lá de cima."
         },
-        waves: 5, crowds: 5, infrastructure: 4,
-        water: { en: "Rough surf, steep drop-off, dangerous currents", pt: "Surf pesado, fundo irregular, correntes perigosas" },
-        bestFor: { en: "Experienced surfers, sandboard enthusiasts", pt: "Surfistas experientes, entusiastas de sandboard" },
-        notIdealFor: { en: "Small children, non-swimmers", pt: "Crianças pequenas, quem não sabe nadar" },
-        parking: { en: "Paid parking at entrance", pt: "Estacionamento pago na entrada" },
-        food: { en: "Kiosks at beach; Lagoa da Conceição 3km away", pt: "Quiosques na praia; Lagoa da Conceição a 3km" },
-        bestTime: { en: "Early morning (less crowd, cleaner conditions)", pt: "Bem cedinho (menos gente, mar mais limpo)" },
-        bestSeason: { en: "Winter/autumn for biggest swells", pt: "Inverno/outono pras maiores ondulações" },
+        waves: 5, crowds: 4.5, infrastructure: 4,
+        water: { en: "Strong surf and dangerous rip currents", pt: "Ondas fortes e correntes de retorno perigosas" },
+        bestFor: { en: "Experienced surfers, sandboarders", pt: "Surfistas experientes, quem quer descer duna" },
+        notIdealFor: { en: "Small children, weak swimmers", pt: "Crianças pequenas, quem não nada bem" },
+        parking: { en: "Public lot facing the beach, paid in high season", pt: "Estacionamento público de frente pra praia, pago na temporada" },
+        food: { en: "Restaurants by the sand, many more in Lagoa", pt: "Restaurantes na beira da praia, muito mais opção na Lagoa" },
+        bestTime: { en: "Early morning for surf, late afternoon for the dunes", pt: "Cedinho pro surf, fim de tarde pras dunas" },
+        bestSeason: { en: "Winter for the best waves", pt: "Inverno pras melhores ondas" },
         proTip: {
-            en: "Works best with South and East swells, offshore winds from northwest. Don't miss the dunes for sandboarding!",
-            pt: "Funciona melhor com ondulação de Sul e Leste, vento terral de noroeste. Não perca as dunas pro sandboard!"
+            en: "On sunny summer weekends the lot fills early. Arrive before 9:30am or take a ride from Lagoa.",
+            pt: "Em fim de semana de sol no verão o estacionamento enche cedo. Chegue antes das 9h30 ou vá de carro de aplicativo da Lagoa."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
+        access: { en: "Drive right up", pt: "Dá pra chegar de carro" },
         tags: ["surf", "championship", "dunes", "sandboarding"],
-        personality: "Wave Hunter",
-        vibe: "surf", effort: "drive", priority: "waves", practical: "parking"
+        vibe: "surf", effort: "drive", priority: "waves", practical: "parking",
+        family: false
     },
     {
+        id: "praia-mole",
         name: "Praia Mole",
-        nickname: { en: "The Scene Beach", pt: "A Praia do Agito" },
-        emoji: "🎭",
-        type: { en: "Surf & Social Hub", pt: "Point de Surf e Social" },
-        region: "East",
+        nickname: { en: "Where People Go to Be Seen", pt: "Onde Todo Mundo se Encontra" },
+        type: { en: "Surf and Social Life", pt: "Surf e Movimento" },
+        region: { en: "East", pt: "Leste" },
         description: {
-            en: "Strong, consistent waves to 3+ meters meet the island's vibrant social scene. The north end is the recognized LGBT+-friendly area, home to Bar do Deca (39+ years operating). Site of Gabriel Medina's first professional victory (2009).",
-            pt: "Ondas fortes e consistentes de até 3+ metros encontram a cena social mais vibrante da ilha. A ponta norte é a área LGBT+ reconhecida, lar do Bar do Deca (39+ anos de funcionamento). Local da primeira vitória profissional de Gabriel Medina (2009)."
+            en: "Soft sand, strong waves and a young crowd that stays until late afternoon. It has a long tradition of welcoming LGBT+ visitors. Gabriel Medina won a pro contest here in 2009, at age 15.",
+            pt: "Areia fofa, onda forte e uma galera jovem que fica até o fim da tarde. É uma praia com longa tradição de receber bem o público LGBT+. Em 2009, Gabriel Medina venceu um campeonato aqui, aos 15 anos."
         },
-        waves: 5, crowds: 5, infrastructure: 4,
-        water: { en: "Rough surf, steep beach, dangerous currents", pt: "Surf pesado, praia íngreme, correntes perigosas" },
-        bestFor: { en: "Surfers, young partygoers, LGBT+ travelers", pt: "Surfistas, jovens festeiros, viajantes LGBT+" },
-        notIdealFor: { en: "Children, non-swimmers (one of most dangerous for drowning)", pt: "Crianças, quem não sabe nadar (uma das mais perigosas pra afogamento)" },
-        parking: { en: "Paid and free options", pt: "Opções pagas e gratuitas" },
-        food: { en: "Bar do Deca, açaí, seafood", pt: "Bar do Deca, açaí, frutos do mar" },
-        bestTime: { en: "Morning for surf; afternoon for scene; sunset for parties", pt: "Manhã pro surf; tarde pro agito; pôr do sol pras festas" },
-        bestSeason: { en: "Year-round; autumn-winter for biggest waves", pt: "O ano todo; outono-inverno pras maiores ondas" },
+        waves: 5, crowds: 5, infrastructure: 3.5,
+        water: { en: "Strong surf. It gets deep fast near the edge", pt: "Ondas fortes. Fica fundo rápido perto da beira" },
+        bestFor: { en: "Surfers, groups of friends, LGBT+ travelers", pt: "Surfistas, turma de amigos, viajantes LGBT+" },
+        notIdealFor: { en: "Children, weak swimmers", pt: "Crianças, quem não nada bem" },
+        parking: { en: "Paid, expensive and contested in summer", pt: "Pago, caro e disputado no verão" },
+        food: { en: "Beach bars and chair rental. Check what's open, a 2025 court ruling ordered some removed", pt: "Bares e aluguel de cadeira. Confira o que está aberto, uma decisão de 2025 mandou retirar alguns" },
+        bestTime: { en: "Morning for surf, afternoon for the crowd", pt: "Manhã pro surf, tarde pro movimento" },
+        bestSeason: { en: "Summer for the scene, autumn and winter for waves", pt: "Verão pelo movimento, outono e inverno pelas ondas" },
         proTip: {
-            en: "The Gravatá Point at the south corner holds big waves (12+ feet) during major south swells—expert surfers only.",
-            pt: "A Ponta do Gravatá no canto sul segura ondas grandes (4+ metros) durante grandes ondulações de sul—apenas surfistas experientes."
+            en: "Swim only in front of a lifeguard post. For an easier dip, Barra da Lagoa is a short drive away.",
+            pt: "Entre na água só na frente do posto de guarda-vidas. Pra um banho mais tranquilo, a Barra da Lagoa fica pertinho."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["surf", "LGBT+", "nightlife", "social", "scene"],
-        personality: "Scene Surfer",
-        vibe: "party", effort: "drive", priority: "waves", practical: "infrastructure"
+        access: { en: "Short walk from the parking lots", pt: "Caminhada curta desde os estacionamentos" },
+        tags: ["surf", "LGBT+", "party", "social"],
+        vibe: "party", effort: "drive", priority: "waves", practical: "infrastructure",
+        family: false
     },
     {
+        id: "praia-da-galheta",
         name: "Praia da Galheta",
-        nickname: { en: "Naturist Beach", pt: "Praia de Naturismo" },
-        emoji: "🌿",
-        type: { en: "Free Spirit's Shore", pt: "Praia dos Espíritos Livres" },
-        region: "East",
+        nickname: { en: "Mole's Wild Neighbor", pt: "A Vizinha Selvagem da Mole" },
+        type: { en: "Protected Beach", pt: "Praia em Área Protegida" },
+        region: { en: "East", pt: "Leste" },
         description: {
-            en: "A conservation area with clothing-optional status, attracting free spirits and nature lovers. Smaller than Mole but with excellent tubular waves. Protected from north/northeast winds at the left corner. Part of the Federação Brasileira de Naturismo.",
-            pt: "Uma área de preservação com status de roupa opcional, atraindo espíritos livres e amantes da natureza. Menor que a Mole, mas com excelentes tubos. Protegida dos ventos norte/nordeste no canto esquerdo. Faz parte da Federação Brasileira de Naturismo."
+            en: "A municipal natural monument, reached by a short trail from Praia Mole. A 1997 law allowed naturism here. The city says a 2016 law ended that, naturists dispute it, and some people still go nude.",
+            pt: "Um monumento natural municipal, com acesso por trilha curta desde a Praia Mole. Uma lei de 1997 permitia o naturismo. A prefeitura diz que a lei de 2016 acabou com isso, naturistas contestam e ainda há quem pratique."
         },
-        waves: 4, crowds: 2.5, infrastructure: 1.5,
-        water: { en: "Moderate surf, great tubes", pt: "Surf moderado, ótimos tubos" },
-        bestFor: { en: "Naturists, LGBT+ travelers, surfers seeking uncrowded waves", pt: "Naturistas, viajantes LGBT+, surfistas buscando ondas vazias" },
-        notIdealFor: { en: "Families, those uncomfortable with nudity", pt: "Famílias, quem não se sente confortável com nudez" },
-        parking: { en: "None — park at Praia Mole", pt: "Nenhum — estacione na Praia Mole" },
-        food: { en: "Limited beach kiosks; bring your own", pt: "Quiosques limitados; traga o seu" },
-        bestTime: { en: "Morning for surf; all day for naturism", pt: "Manhã pro surf; o dia todo pro naturismo" },
-        bestSeason: { en: "Aug-Nov for best surf (east swells = long lefts)", pt: "Ago-nov pro melhor surf (ondulação leste = esquerdas longas)" },
+        waves: 4, crowds: 2.5, infrastructure: 0.5,
+        water: { en: "Open sea with good surf", pt: "Mar aberto, bom pra surf" },
+        bestFor: { en: "Surfers, walkers, LGBT+ travelers", pt: "Surfistas, quem gosta de caminhar, viajantes LGBT+" },
+        notIdealFor: { en: "Families with children, anyone uncomfortable with nudity", pt: "Famílias com crianças, quem não fica à vontade com nudez" },
+        parking: { en: "None. Park at Praia Mole", pt: "Não tem. Estacione na Praia Mole" },
+        food: { en: "Bring water and food", pt: "Leve água e comida" },
+        bestTime: { en: "Morning", pt: "De manhã" },
+        bestSeason: { en: "Year-round, on dry days", pt: "O ano todo, em dias secos" },
         proTip: {
-            en: "Naturism status is legally contested—practice at your own discretion. Some harassment incidents reported—stay aware.",
-            pt: "O status de naturismo é juridicamente contestado—pratique por sua conta e risco. Alguns incidentes de assédio foram reportados—fique atento."
+            en: "The rules on nudity are still in dispute, so check the current situation first. Stay on the main trail and go with company.",
+            pt: "A regra sobre nudez segue em disputa, então confira a situação atual antes. Fique na trilha principal e vá acompanhado."
         },
-        access: { en: "10-20 min trail from Praia Mole", pt: "Trilha de 10-20 min da Praia Mole" },
-        tags: ["naturist", "LGBT+", "surf", "nature", "freedom"],
-        personality: "Free Spirit Explorer",
-        vibe: "hidden", effort: "walk", priority: "nature", practical: "surprise"
+        access: { en: "About 15 min on foot from the north end of Praia Mole", pt: "Cerca de 15 min a pé desde o canto norte da Praia Mole" },
+        tags: ["LGBT+", "surf", "nature", "trail"],
+        vibe: "hidden", effort: "walk", priority: "nature", practical: "surprise",
+        family: false
     },
     {
+        id: "barra-da-lagoa",
         name: "Barra da Lagoa",
         nickname: { en: "Barra", pt: "Barra" },
-        emoji: "🎓",
-        type: { en: "Beginner's Paradise", pt: "Paraíso dos Iniciantes" },
-        region: "East",
+        type: { en: "Learn to Surf Here", pt: "Lugar de Aprender a Surfar" },
+        region: { en: "East", pt: "Leste" },
         description: {
-            en: "Mellow waves perfect for learning to surf, with a full village of surf schools, hostels, and the Projeto Tamar sea turtle conservation center. The canal walk to the lighthouse is beautiful. Strong localism when conditions are good.",
-            pt: "Ondas suaves perfeitas pra aprender a surfar, com uma vila completa de escolas de surf, hostels e o centro de conservação de tartarugas marinhas Projeto Tamar. A caminhada pelo canal até o farol é linda. Localismo forte quando as condições estão boas."
+            en: "A fishing village at the mouth of the lagoon canal, with the gentlest waves on the east side and surf schools on the sand. Cross the footbridge for Prainha and the natural pools, or visit the turtles at Projeto Tamar.",
+            pt: "Vila de pescadores na saída do canal da lagoa, com as ondas mais mansas do leste e escolinhas de surf na areia. Atravesse a ponte pra chegar na Prainha e nas piscinas naturais, ou veja as tartarugas do Projeto Tamar."
         },
-        waves: 2.5, crowds: 3.5, infrastructure: 5,
-        water: { en: "Gentle to moderate, more forgiving", pt: "Suave a moderado, mais tranquilo" },
-        bestFor: { en: "Beginners, longboarders, families, backpackers", pt: "Iniciantes, longboarders, famílias, mochileiros" },
-        notIdealFor: { en: "Advanced surfers (except rare big days)", pt: "Surfistas avançados (exceto dias raros de ondas grandes)" },
-        parking: { en: "Street parking; difficult high season", pt: "Estacionamento na rua; difícil na alta temporada" },
-        food: { en: "Excellent — traditional seafood, cafes", pt: "Excelente — frutos do mar tradicionais, cafés" },
-        bestTime: { en: "Morning before wind", pt: "Manhã antes do vento" },
-        bestSeason: { en: "Autumn/winter for consistency; year-round for beginners", pt: "Outono/inverno pra consistência; o ano todo pra iniciantes" },
+        waves: 2.5, crowds: 4, infrastructure: 5,
+        water: { en: "Gentlest by the canal, a bit stronger further along", pt: "Mais mansa perto do canal, um pouco mais forte adiante" },
+        bestFor: { en: "Beginner surfers, families, backpackers", pt: "Surfistas iniciantes, famílias, mochileiros" },
+        notIdealFor: { en: "Anyone who wants an empty beach in January", pt: "Quem quer praia vazia em janeiro" },
+        parking: { en: "Hard in high season", pt: "Difícil na alta temporada" },
+        food: { en: "Seafood by the canal, plus cafés and snack bars", pt: "Frutos do mar na beira do canal, cafés e lanchonetes" },
+        bestTime: { en: "Morning", pt: "De manhã" },
+        bestSeason: { en: "Year-round for beginners", pt: "O ano todo pra iniciantes" },
         proTip: {
-            en: "Visit Projeto Tamar (R$20) for sea turtle conservation. Stay at Sea Wolf Surf Hostel for authentic experience.",
-            pt: "Visite o Projeto Tamar (R$20) pra conhecer a conservação das tartarugas marinhas. Fique no Sea Wolf Surf Hostel pra uma experiência autêntica."
+            en: "With kids, stay on the right side near the canal and in front of the lifeguards. Save the natural pools for a calm day.",
+            pt: "Com criança, fique do lado direito, perto do canal e na frente dos guarda-vidas. Deixe as piscinas naturais pra dia de mar calmo."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
+        access: { en: "Drive right up. Expect traffic in summer", pt: "Dá pra chegar de carro. No verão tem fila" },
         tags: ["beginner", "surf school", "family", "turtles", "village"],
-        personality: "Surf Apprentice",
-        vibe: "surf", effort: "drive", priority: "waves", practical: "infrastructure"
+        vibe: "surf", effort: "drive", priority: "waves", practical: "infrastructure",
+        family: true
     },
     {
+        id: "praia-do-mocambique",
         name: "Praia do Moçambique",
         nickname: { en: "Moçamba", pt: "Moçamba" },
-        emoji: "🦅",
-        type: { en: "Wild & Empty", pt: "Selvagem e Vazia" },
-        region: "East",
+        type: { en: "Long and Empty", pt: "Comprida e Vazia" },
+        region: { en: "East", pt: "Leste" },
         description: {
-            en: "The least crowded major surf beach with 8.5km of zero facilities. Powerful, tubular waves with heavy shorebreak. Named after the white clam (moçambique/marisco branco) abundant here. Multiple peaks spread along the beach.",
-            pt: "A praia de surf grande menos lotada, com 8,5km sem nenhuma infraestrutura. Ondas potentes e tubulares com shorebreak pesado. Nomeada pelo moçambique (marisco branco) abundante aqui. Vários picos espalhados pela praia."
+            en: "The longest beach on the island, with a state park behind it and almost no buildings in sight. It became a National Surf Reserve in 2025 and has the Blue Flag for summer 2026/27.",
+            pt: "A maior praia da ilha, com um parque estadual atrás e quase nenhuma construção à vista. Virou Reserva Nacional de Surf em 2025 e tem a Bandeira Azul no verão 2026/27."
         },
-        waves: 5, crowds: 1.5, infrastructure: 1,
-        water: { en: "Rough surf, cold, strong currents", pt: "Surf pesado, gelado, correntes fortes" },
-        bestFor: { en: "Experienced surfers, nature lovers, campers", pt: "Surfistas experientes, amantes da natureza, campistas" },
-        notIdealFor: { en: "Families, beginners, anyone needing facilities", pt: "Famílias, iniciantes, quem precisa de infraestrutura" },
-        parking: { en: "Limited; Rio Vermelho Park access", pt: "Limitado; acesso pelo Parque Rio Vermelho" },
-        food: { en: "None — bring everything", pt: "Nenhuma — traga tudo" },
-        bestTime: { en: "Morning with offshore winds", pt: "Manhã com vento terral" },
-        bestSeason: { en: "Winter/autumn for biggest swells", pt: "Inverno/outono pras maiores ondulações" },
+        waves: 5, crowds: 1.5, infrastructure: 1.5,
+        water: { en: "Open sea, cold, with strong currents", pt: "Mar aberto, água fria e correntes fortes" },
+        bestFor: { en: "Experienced surfers, long walks, nature", pt: "Surfistas experientes, caminhadas longas, natureza" },
+        notIdealFor: { en: "Small children, anyone who wants a bar nearby", pt: "Crianças pequenas, quem quer bar por perto" },
+        parking: { en: "Limited, at the entrances off the SC-406 road", pt: "Limitado, nas entradas pela SC-406" },
+        food: { en: "Bring your own", pt: "Leve a sua" },
+        bestTime: { en: "Morning", pt: "De manhã" },
+        bestSeason: { en: "Autumn and winter for bigger waves", pt: "Outono e inverno pras ondas maiores" },
         proTip: {
-            en: "The Trilha Moçambique-Santinho crossing Morro das Aranhas is spectacular for hiking. Camping available at Rio Vermelho Park.",
-            pt: "A Trilha Moçambique-Santinho cruzando o Morro das Aranhas é espetacular pra caminhada. Camping disponível no Parque Rio Vermelho."
+            en: "Hike the Morro das Aranhas trail from Santinho. It ends here and has the best view of the whole beach.",
+            pt: "Faça a trilha do Morro das Aranhas saindo do Santinho. Ela termina aqui e tem a melhor vista da praia inteira."
         },
-        access: { en: "Moderate to difficult; 4x4 recommended for some areas", pt: "Moderado a difícil; 4x4 recomendado pra algumas áreas" },
-        tags: ["wild", "empty", "powerful surf", "nature", "camping"],
-        personality: "Wilderness Surfer",
-        vibe: "surf", effort: "walk", priority: "waves", practical: "surprise"
+        access: { en: "By car to an entrance, then a short walk", pt: "De carro até uma das entradas, depois caminhada curta" },
+        tags: ["empty", "surf", "nature", "walking", "Blue Flag"],
+        vibe: "surf", effort: "walk", priority: "waves", practical: "surprise",
+        family: false
     },
 
-    // SOUTH COAST
+    // SOUTH
     {
+        id: "praia-do-campeche",
         name: "Praia do Campeche",
-        nickname: { en: "The Local Favorite", pt: "A Favorita dos Locais" },
-        emoji: "🐋",
-        type: { en: "Surf & Whale Watching", pt: "Surf e Observação de Baleias" },
-        region: "South",
+        nickname: { en: "The South's Big Beach", pt: "A Grande Praia do Sul" },
+        type: { en: "Surf, Kites and Whales", pt: "Surf, Kite e Baleias" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "One of the longest right-hand waves in Brazil when conditions align. The dunes area is protected Natural Heritage. Baleias-franca (right whales) visit July-August as nursery grounds—one of the best watching spots on the island.",
-            pt: "Uma das direitas mais longas do Brasil quando as condições se alinham. A área de dunas é Patrimônio Natural protegido. Baleias-franca visitam em julho-agosto como área de reprodução—um dos melhores pontos de observação da ilha."
+            en: "A long open beach facing Ilha do Campeche. Surfers wait for a south swell and its long right-handers, kites fill the sky on windy days, and in winter right whales sometimes pass close to shore.",
+            pt: "Uma praia comprida e aberta, de frente pra Ilha do Campeche. Surfista espera a ondulação de sul e as direitas longas, em dia de vento o céu enche de kite e no inverno às vezes passa baleia-franca perto da areia."
         },
         waves: 4, crowds: 4, infrastructure: 4,
-        water: { en: "Rough surf, cold", pt: "Surf pesado, gelado" },
-        bestFor: { en: "Surfers, kitesurfers, active people", pt: "Surfistas, kitesurfistas, pessoas ativas" },
-        notIdealFor: { en: "Non-swimmers, those seeking calm waters", pt: "Quem não sabe nadar, quem busca águas calmas" },
-        parking: { en: "Street and paid lots", pt: "Rua e estacionamentos pagos" },
-        food: { en: "Excellent — Av. Pequeno Príncipe restaurants", pt: "Excelente — restaurantes da Av. Pequeno Príncipe" },
-        bestTime: { en: "Morning for calmer winds", pt: "Manhã pra ventos mais calmos" },
-        bestSeason: { en: "July-August for whale watching", pt: "Julho-agosto pra observação de baleias" },
+        water: { en: "Open, rough and cold", pt: "Mar aberto, agitado e frio" },
+        bestFor: { en: "Surfers, kitesurfers, long walks", pt: "Surfistas, kitesurfistas, caminhadas longas" },
+        notIdealFor: { en: "Small children, weak swimmers", pt: "Crianças pequenas, quem não nada bem" },
+        parking: { en: "On the street. Fills up in summer", pt: "Na rua. Enche no verão" },
+        food: { en: "Plenty of cafés and restaurants in the neighborhood", pt: "Muitos cafés e restaurantes no bairro" },
+        bestTime: { en: "Morning, before the wind picks up", pt: "De manhã, antes do vento apertar" },
+        bestSeason: { en: "Winter for waves, July to November for whales", pt: "Inverno pras ondas, julho a novembro pras baleias" },
         proTip: {
-            en: "Best waves with south swell + west/north wind. Watch for whales from shore during winter months!",
-            pt: "Melhores ondas com ondulação de sul + vento oeste/norte. Observe as baleias da praia durante os meses de inverno!"
+            en: "Take the currents seriously: no beach in the state had more drowning calls in January 2026. Swim by the lifeguards.",
+            pt: "Leve as correntes a sério: em janeiro de 2026 foi a praia com mais casos de afogamento no estado. Fique perto dos guarda-vidas."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["surf", "whales", "local favorite", "long waves"],
-        personality: "Wave Hunter",
-        vibe: "surf", effort: "drive", priority: "waves", practical: "parking"
+        access: { en: "Drive right up. Traffic is heavy in high season", pt: "Dá pra chegar de carro. O trânsito pesa na temporada" },
+        tags: ["surf", "kitesurf", "whales", "local favorite"],
+        vibe: "surf", effort: "drive", priority: "waves", practical: "infrastructure",
+        family: false
     },
     {
+        id: "novo-campeche",
         name: "Praia do Novo Campeche",
-        nickname: { en: "The Trendy Hidden Gem", pt: "O Tesouro Escondido da Moda" },
-        emoji: "☕",
-        type: { en: "Sophisticated Surf Village", pt: "Vila de Surf Sofisticada" },
-        region: "South",
+        nickname: { en: "Coffee, Then Waves", pt: "Café, Depois Onda" },
+        type: { en: "Beach Neighborhood", pt: "Bairro de Praia" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "A modern 'mini-bairro' with wide streets, excellent restaurants, organic markets—feels like a surf village. Preserved restinga vegetation gives rustic charm. Low-profile atmosphere attracts digital nomads and quality-of-life seekers.",
-            pt: "Um 'mini-bairro' moderno com ruas largas, restaurantes excelentes, feiras orgânicas—parece uma vila de surf. A vegetação de restinga preservada dá um charme rústico. O clima discreto atrai nômades digitais e quem busca qualidade de vida."
+            en: "The newer end of Campeche: wide streets, good cafés and low dune vegetation between the houses and the sand. The sea is the same open, cold one as next door, with a bit more room for your towel.",
+            pt: "A ponta mais nova do Campeche: ruas largas, café bom e restinga entre as casas e a areia. O mar é o mesmo do vizinho, aberto e gelado, só que com mais espaço pra canga."
         },
-        waves: 3.5, crowds: 2.5, infrastructure: 2,
-        water: { en: "Rough surf, cold", pt: "Surf pesado, gelado" },
-        bestFor: { en: "Sophisticated travelers, surfers, families wanting quiet", pt: "Viajantes sofisticados, surfistas, famílias que querem sossego" },
-        notIdealFor: { en: "Those wanting beach kiosks, nightlife", pt: "Quem quer quiosques na praia, vida noturna" },
-        parking: { en: "Good — organized neighborhood", pt: "Bom — bairro organizado" },
-        food: { en: "Excellent neighborhood restaurants, food trucks", pt: "Excelentes restaurantes de bairro, food trucks" },
-        bestTime: { en: "Morning for surf, sunset for walks", pt: "Manhã pro surf, pôr do sol pra caminhadas" },
-        bestSeason: { en: "Year-round; best waves winter/autumn", pt: "O ano todo; melhores ondas no inverno/outono" },
+        waves: 4, crowds: 3, infrastructure: 2.5,
+        water: { en: "Open, rough and cold", pt: "Mar aberto, agitado e frio" },
+        bestFor: { en: "Surfers, walkers, a slow morning", pt: "Surfistas, quem gosta de caminhar, manhã sem pressa" },
+        notIdealFor: { en: "Small children in the water, nightlife", pt: "Banho com criança pequena, vida noturna" },
+        parking: { en: "On the neighborhood streets", pt: "Nas ruas do bairro" },
+        food: { en: "Good cafés and restaurants a few blocks back", pt: "Bons cafés e restaurantes a poucas quadras" },
+        bestTime: { en: "Morning for surf, late afternoon for a walk", pt: "Manhã pro surf, fim de tarde pra caminhar" },
+        bestSeason: { en: "Year-round. Winter has the best waves", pt: "O ano todo. No inverno as ondas são melhores" },
         proTip: {
-            en: "Lagoa Pequena nearby offers hidden swimming trails. Check out the organic markets and artisan food trucks.",
-            pt: "A Lagoa Pequena por perto oferece trilhas escondidas pra nadar. Confira as feiras orgânicas e food trucks artesanais."
+            en: "When the sea is too rough, go to Lagoa Pequena, a freshwater lagoon behind the dunes. People go there to picnic and paddle.",
+            pt: "Se o mar estiver bravo, vá até a Lagoa Pequena, de água doce, atrás das dunas. O pessoal vai lá pra piquenique e SUP."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["trendy", "digital nomads", "quiet", "quality", "organic"],
-        personality: "Quality Seeker",
-        vibe: "relaxation", effort: "drive", priority: "nature", practical: "parking"
+        access: { en: "Drive, then a short path through the dunes", pt: "De carro, depois um caminho curto pela restinga" },
+        tags: ["cafés", "surf", "quiet", "walking"],
+        vibe: "relaxation", effort: "drive", priority: "nature", practical: "parking",
+        family: false
     },
     {
+        id: "praia-da-armacao",
         name: "Praia da Armação",
-        nickname: { en: "The Gateway", pt: "O Portal" },
-        emoji: "⛪",
-        type: { en: "Historic Base Camp", pt: "Acampamento Base Histórico" },
-        region: "South",
+        nickname: { en: "The Starting Point", pt: "O Ponto de Partida" },
+        type: { en: "Old Whaling Village", pt: "Antiga Vila Baleeira" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "Main departure point for boats to Ilha do Campeche (the 'Brazilian Caribbean'). Historic 1772 Santa Ana church built during whaling era. Gateway to Matadeiro and Lagoinha do Leste trails. Walk to Ilha das Campanhas for beautiful views.",
-            pt: "Principal ponto de partida de barcos pra Ilha do Campeche (o 'Caribe Brasileiro'). Igreja histórica de Santa Ana de 1772, construída na era baleeira. Portal pras trilhas do Matadeiro e Lagoinha do Leste. Caminhe até a Ilha das Campanhas pra vistas lindas."
+            en: "A fishing village that began as a whaling station, with a church from 1772 by the beach. The south corner is calm and shallow, the north side is open sea. Boats to Ilha do Campeche leave from here.",
+            pt: "Vila de pescadores que nasceu como armação de baleias, com uma igreja de 1772 na beira da praia. O canto sul é calmo e raso, o lado norte é mar aberto. Daqui saem barcos pra Ilha do Campeche."
         },
-        waves: 3, crowds: 3, infrastructure: 4,
-        water: { en: "Mixed — calm bay (south), moderate surf (north)", pt: "Misto — baía calma (sul), surf moderado (norte)" },
-        bestFor: { en: "Families, history lovers, base for south exploration", pt: "Famílias, amantes de história, base pra explorar o sul" },
-        notIdealFor: { en: "Those seeking isolated beaches", pt: "Quem busca praias isoladas" },
-        parking: { en: "Free street and paid lots", pt: "Rua gratuita e estacionamentos pagos" },
-        food: { en: "Traditional seafood restaurants", pt: "Restaurantes tradicionais de frutos do mar" },
-        bestTime: { en: "All day", pt: "O dia todo" },
-        bestSeason: { en: "Year-round; winter for whale watching", pt: "O ano todo; inverno pra observação de baleias" },
+        waves: 3, crowds: 3.5, infrastructure: 4,
+        water: { en: "Calm and shallow in the south corner, rough to the north", pt: "Calma e rasa no canto sul, agitada pro norte" },
+        bestFor: { en: "Families, history, boat trips and trails", pt: "Famílias, história, passeios de barco e trilhas" },
+        notIdealFor: { en: "Anyone looking for an empty beach", pt: "Quem procura praia vazia" },
+        parking: { en: "Streets near the church. Arrive early in summer", pt: "Ruas perto da igreja. Chegue cedo no verão" },
+        food: { en: "Seafood places and snack bars by the south corner", pt: "Frutos do mar e lanches perto do canto sul" },
+        bestTime: { en: "Morning", pt: "De manhã" },
+        bestSeason: { en: "Year-round", pt: "O ano todo" },
         proTip: {
-            en: "Book boat trips to Ilha do Campeche early in summer. The church and Ilha das Campanhas are worth visiting.",
-            pt: "Reserve os passeios de barco pra Ilha do Campeche cedo no verão. A igreja e a Ilha das Campanhas valem a visita."
+            en: "With kids, stay in the south corner by the rocks. From there a footbridge takes you to Matadeiro in a few minutes.",
+            pt: "Com criança, fique no canto sul, perto das pedras. Dali uma passarela leva pro Matadeiro em poucos minutos."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["historic", "gateway", "island trips", "family", "versatile"],
-        personality: "Explorer Base Camper",
-        vibe: "family", effort: "drive", priority: "restaurants", practical: "infrastructure"
+        access: { en: "Drive right up. The road south gets slow in summer", pt: "Dá pra chegar de carro. A estrada do sul fica lenta no verão" },
+        tags: ["history", "island trips", "family", "village"],
+        vibe: "family", effort: "drive", priority: "restaurants", practical: "infrastructure",
+        family: true
     },
     {
+        id: "praia-do-matadeiro",
         name: "Praia do Matadeiro",
-        nickname: { en: "Slaughterhouse Beach", pt: "Praia do Matadouro" },
-        emoji: "🌊",
-        type: { en: "Surfer's Refuge", pt: "Refúgio do Surfista" },
-        region: "South",
+        nickname: { en: "Across the Footbridge", pt: "Do Outro Lado da Passarela" },
+        type: { en: "Surf Between Green Hills", pt: "Surf Entre Morros" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "Only south island surf option when south winds blow (protected position). Cross the river from Armação early morning when tide is lowest. 900 meters of preserved beach with native vegetation. Starting point for the long trail to Lagoinha do Leste.",
-            pt: "Única opção de surf no sul da ilha quando sopra vento sul (posição protegida). Atravesse o rio da Armação bem cedo quando a maré está mais baixa. 900 metros de praia preservada com vegetação nativa. Ponto de partida pra longa trilha até Lagoinha do Leste."
+            en: "No cars, only a footbridge and a short path from Armação. The name comes from the days when whales were killed in this bay. Today it's surfers, a few simple bars and green hills on both sides.",
+            pt: "Carro não entra: é uma passarela e um caminho curto desde a Armação. O nome vem do tempo em que se matavam baleias nesta enseada. Hoje tem surfista, uns barzinhos simples e morro verde dos dois lados."
+        },
+        waves: 4, crowds: 3, infrastructure: 2,
+        water: { en: "Strong, steady waves. Cold and clear", pt: "Ondas fortes e constantes. Fria e clara" },
+        bestFor: { en: "Surfers, couples, nature", pt: "Surfistas, casais, natureza" },
+        notIdealFor: { en: "Small children, people with reduced mobility", pt: "Crianças pequenas, pessoas com mobilidade reduzida" },
+        parking: { en: "None. Park in Armação, before 9am on summer weekends", pt: "Não tem. Estacione na Armação, antes das 9h em fim de semana de verão" },
+        food: { en: "A few bars with snacks and seafood", pt: "Alguns bares com petiscos e frutos do mar" },
+        bestTime: { en: "Morning", pt: "De manhã" },
+        bestSeason: { en: "Surf is best with an east swell and south wind", pt: "O surf rende mais com ondulação de leste e vento sul" },
+        proTip: {
+            en: "Use the footbridge instead of wading: the channel gets deep at high tide and after rain. Swim near the lifeguards.",
+            pt: "Use a passarela em vez de atravessar pela água: o canal fica fundo na maré alta e depois de chuva. Nade perto dos guarda-vidas."
+        },
+        access: { en: "5 to 10 min on foot from Armação", pt: "5 a 10 min a pé desde a Armação" },
+        tags: ["surf", "nature", "trail", "whaling history"],
+        vibe: "surf", effort: "walk", priority: "waves", practical: "surprise",
+        family: false
+    },
+    {
+        id: "pantano-do-sul",
+        name: "Pântano do Sul",
+        nickname: { en: "The Fishermen's Beach", pt: "A Praia dos Pescadores" },
+        type: { en: "Fishing Village", pt: "Vila de Pescadores" },
+        region: { en: "South", pt: "Sul" },
+        description: {
+            en: "Boats on the sand, nets drying and lunch with your feet almost in the water. People have fished here for some 5,000 years. At Bar do Arante, handwritten notes from visitors cover the walls.",
+            pt: "Barco na areia, rede secando e almoço quase com o pé na água. Aqui se pesca há uns 5 mil anos. No Bar do Arante, as paredes são cobertas de bilhetes escritos à mão por quem passou por lá."
+        },
+        waves: 2.5, crowds: 3, infrastructure: 4,
+        water: { en: "Cold. Usually calmer near the boats, rougher toward Açores", pt: "Fria. Em geral mais calma perto dos barcos, mais agitada pros lados dos Açores" },
+        bestFor: { en: "Seafood lunches, families, village life", pt: "Almoço de frutos do mar, famílias, vida de vila" },
+        notIdealFor: { en: "Nightlife", pt: "Vida noturna" },
+        parking: { en: "Limited. Arrive before lunch", pt: "Limitado. Chegue antes do almoço" },
+        food: { en: "Very good. Bar do Arante is the famous one", pt: "Muito boa. O Bar do Arante é o famoso" },
+        bestTime: { en: "Late morning, then stay for lunch", pt: "Fim da manhã, já emendando no almoço" },
+        bestSeason: { en: "May to July is mullet season", pt: "De maio a julho é época da tainha" },
+        proTip: {
+            en: "Write your own note at Bar do Arante. In season, ask on the beach about boats to Lagoinha do Leste, 10 to 15 minutes away.",
+            pt: "Deixe seu bilhete no Bar do Arante. Na temporada, pergunte na praia sobre barco pra Lagoinha do Leste, a 10 ou 15 minutos."
+        },
+        access: { en: "Drive right up", pt: "Dá pra chegar de carro" },
+        tags: ["seafood", "fishing village", "family", "gastronomy", "history"],
+        vibe: "family", effort: "drive", priority: "restaurants", practical: "infrastructure",
+        family: true
+    },
+    {
+        id: "praia-dos-acores",
+        name: "Praia dos Açores",
+        nickname: { en: "Pântano's Open Side", pt: "O Lado Aberto do Pântano" },
+        type: { en: "Open Beach, Few Tourists", pt: "Praia Aberta, Pouco Turista" },
+        region: { en: "South", pt: "Sul" },
+        description: {
+            en: "The same strip of sand as Pântano do Sul, but with fewer people, few services and a stronger sea. It has the Blue Flag for summer 2026/27 and plenty of room to walk.",
+            pt: "É a mesma faixa de areia do Pântano do Sul, só que com menos gente, pouco comércio e mar mais forte. Tem a Bandeira Azul no verão 2026/27 e espaço de sobra pra caminhar."
         },
         waves: 4, crowds: 2, infrastructure: 2,
-        water: { en: "Rough, crystal clear, cold", pt: "Agitado, cristalino, gelado" },
-        bestFor: { en: "Surfers, nature lovers, couples", pt: "Surfistas, amantes da natureza, casais" },
-        notIdealFor: { en: "Families with small children, mobility issues", pt: "Famílias com crianças pequenas, pessoas com mobilidade reduzida" },
-        parking: { en: "None — park in Armação", pt: "Nenhum — estacione na Armação" },
-        food: { en: "One bar; bring snacks", pt: "Um bar; traga lanches" },
-        bestTime: { en: "Morning for surf", pt: "Manhã pro surf" },
-        bestSeason: { en: "Best with east swell, south winds", pt: "Melhor com ondulação de leste, ventos sul" },
+        water: { en: "Choppy, with undertow and sudden holes", pt: "Mexida, com repuxo e buracos no fundo" },
+        bestFor: { en: "Surfers, long walks, quiet days", pt: "Surfistas, caminhadas longas, dias tranquilos" },
+        notIdealFor: { en: "Small children in the water, weak swimmers", pt: "Banho com criança pequena, quem não nada bem" },
+        parking: { en: "On the neighborhood streets", pt: "Nas ruas do bairro" },
+        food: { en: "Few options. Pântano do Sul is next door", pt: "Pouca opção. O Pântano do Sul fica ao lado" },
+        bestTime: { en: "Morning", pt: "De manhã" },
+        bestSeason: { en: "Summer for the beach, winter for surf", pt: "Verão pra praia, inverno pro surf" },
         proTip: {
-            en: "Cross the river early morning at low tide. This is the gateway to the epic Lagoinha do Leste trail (2-3 hours).",
-            pt: "Atravesse o rio bem cedo na maré baixa. Esse é o portal pra épica trilha da Lagoinha do Leste (2-3 horas)."
+            en: "Don't trust a sea that looks calm. The bottom has holes, so go in only where there's a lifeguard.",
+            pt: "Não confie no mar com cara de calmo. O fundo tem buracos, então só entre onde tiver guarda-vidas."
         },
-        access: { en: "10-20 min walk — cross river from Armação", pt: "Caminhada de 10-20 min — atravesse o rio da Armação" },
-        tags: ["surf", "protected", "nature", "trail gateway"],
-        personality: "Trail Surfer",
-        vibe: "surf", effort: "walk", priority: "waves", practical: "surprise"
+        access: { en: "Drive right up, about 31 km from downtown", pt: "Dá pra chegar de carro, a uns 31 km do centro" },
+        tags: ["quiet", "surf", "walking", "Blue Flag", "nature"],
+        vibe: "relaxation", effort: "drive", priority: "nature", practical: "surprise",
+        family: false
     },
     {
-        name: "Pântano do Sul",
-        nickname: { en: "Aldeia dos Pescadores", pt: "Aldeia dos Pescadores" },
-        emoji: "🦐",
-        type: { en: "Seafood Paradise", pt: "Paraíso dos Frutos do Mar" },
-        region: "South",
+        id: "praia-da-solidao",
+        name: "Praia da Solidão",
+        nickname: { en: "The Last Beach by Car", pt: "A Última Praia de Carro" },
+        type: { en: "Cove, River and Waterfall", pt: "Enseada, Rio e Cachoeira" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "Largest artisanal fishing center on the island. Bar do Arante is iconic—walls covered with notes from visitors, fresh fish never frozen. Archaeological site with sambaqui (shell mounds) from 4,500 years ago. Boat departures for Lagoinha do Leste.",
-            pt: "Maior centro de pesca artesanal da ilha. O Bar do Arante é icônico—paredes cobertas de bilhetes de visitantes, peixe fresco nunca congelado. Sítio arqueológico com sambaqui de 4.500 anos atrás. Saída de barcos pra Lagoinha do Leste."
+            en: "A small cove where the southern road ends. The Rio das Pacas runs into the sea here, and an easy trail of about 15 minutes leads to a waterfall with a pool of cold, clear water.",
+            pt: "Uma enseada pequena onde acaba a estrada do sul. O Rio das Pacas deságua na praia, e uma trilha fácil de uns 15 minutos leva a uma cachoeira com poço de água fria e clara."
         },
-        waves: 2, crowds: 3, infrastructure: 4,
-        water: { en: "Calm bay, can have undertow in SW section", pt: "Baía calma, pode ter correnteza na seção SW" },
-        bestFor: { en: "Families, foodies, authentic fishing culture", pt: "Famílias, foodies, cultura de pesca autêntica" },
-        notIdealFor: { en: "Surfers, nightlife seekers", pt: "Surfistas, quem busca vida noturna" },
-        parking: { en: "Limited — arrive early; paid available", pt: "Limitado — chegue cedo; pago disponível" },
-        food: { en: "EXCELLENT — legendary Bar do Arante", pt: "EXCELENTE — lendário Bar do Arante" },
-        bestTime: { en: "Lunch for seafood", pt: "Almoço pros frutos do mar" },
-        bestSeason: { en: "May-July for tainha fishing season", pt: "Maio-julho pra temporada de pesca da tainha" },
+        waves: 3.5, crowds: 2, infrastructure: 2,
+        water: { en: "Open sea with waves. The river is the calmer spot", pt: "Mar aberto com ondas. O rio é a parte mais calma" },
+        bestFor: { en: "Quiet days, waterfall swims, surfers", pt: "Dias de sossego, banho de cachoeira, surfistas" },
+        notIdealFor: { en: "Sea swimming with small children", pt: "Banho de mar com criança pequena" },
+        parking: { en: "Paid parking near the beach", pt: "Estacionamento pago perto da praia" },
+        food: { en: "One or two simple places. Bring snacks", pt: "Um ou dois lugares simples. Leve um lanche" },
+        bestTime: { en: "Morning, with the waterfall after", pt: "De manhã, com a cachoeira depois" },
+        bestSeason: { en: "Summer", pt: "Verão" },
         proTip: {
-            en: "Must try: sequência de camarão, tainha grelhada, caldeirada at Bar do Arante. Book boat to Lagoinha do Leste here.",
-            pt: "Tem que provar: sequência de camarão, tainha grelhada, caldeirada no Bar do Arante. Reserve o barco pra Lagoinha do Leste aqui."
+            en: "Do three in one day: beach in the morning, waterfall at noon, then the concrete path to Saquinho.",
+            pt: "Faça três em um dia: praia de manhã, cachoeira ao meio-dia e depois o caminho de concreto até o Saquinho."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["seafood", "fishing village", "authentic", "family", "gastronomy"],
-        personality: "Culinary Explorer",
-        vibe: "family", effort: "drive", priority: "restaurants", practical: "infrastructure"
+        access: { en: "Drive to the end of the road", pt: "De carro até o fim da estrada" },
+        tags: ["quiet", "waterfall", "nature", "river", "trail"],
+        vibe: "relaxation", effort: "drive", priority: "nature", practical: "surprise",
+        family: false
     },
     {
+        id: "lagoa-do-peri",
+        name: "Lagoa do Peri",
+        nickname: { en: "The Freshwater Option", pt: "A Opção de Água Doce" },
+        type: { en: "Freshwater Lagoon", pt: "Lagoa de Água Doce" },
+        region: { en: "South", pt: "Sul" },
+        description: {
+            en: "No salt and no waves: the largest freshwater lagoon on the Santa Catarina coast, inside a protected park with trees down to the sand. It has the Blue Flag for summer 2026/27.",
+            pt: "Sem sal e sem onda: a maior lagoa de água doce do litoral catarinense, dentro de um parque protegido e com árvore até perto da areia. Tem a Bandeira Azul no verão 2026/27."
+        },
+        waves: 1, crowds: 3, infrastructure: 3,
+        water: { en: "Fresh, calm and shallow at the edge", pt: "Doce, calma e rasa na beira" },
+        bestFor: { en: "Families with children, picnics, kayaking", pt: "Famílias com crianças, piquenique, caiaque" },
+        notIdealFor: { en: "Anyone who came for the sea", pt: "Quem veio pelo mar" },
+        parking: { en: "Parking lot at the park entrance", pt: "Estacionamento na entrada do parque" },
+        food: { en: "Snack bar at the entrance, or bring a picnic", pt: "Lanchonete na entrada, ou leve piquenique" },
+        bestTime: { en: "Morning. Shade goes first on hot days", pt: "De manhã. Em dia quente a sombra acaba logo" },
+        bestSeason: { en: "Summer for swimming, all year for trails", pt: "Verão pra banho, o ano todo pra trilha" },
+        proTip: {
+            en: "Projeto Lontra, on the shore, runs guided visits about otters. Contact them first, then add the Gurita waterfall trail.",
+            pt: "O Projeto Lontra, na beira da lagoa, tem visita guiada sobre as lontras. Fale com eles antes e emende na trilha da Cachoeira da Gurita."
+        },
+        access: { en: "Drive right up, just past Morro das Pedras", pt: "Dá pra chegar de carro, logo depois do Morro das Pedras" },
+        tags: ["freshwater", "family", "Blue Flag", "kayak", "calm"],
+        vibe: "family", effort: "drive", priority: "calm", practical: "parking",
+        family: true
+    },
+    {
+        id: "ribeirao-da-ilha",
         name: "Ribeirão da Ilha",
-        nickname: { en: "Oyster Capital", pt: "Capital da Ostra" },
-        emoji: "🦪",
-        type: { en: "Gastronomic Heritage", pt: "Patrimônio Gastronômico" },
-        region: "South",
+        nickname: { en: "Oyster Village", pt: "A Vila das Ostras" },
+        type: { en: "Azorean Village", pt: "Vila Açoriana" },
+        region: { en: "South Bay", pt: "Baía Sul" },
         description: {
-            en: "Brazil's largest oyster producer with 18th-century Azorean architecture perfectly preserved. Igreja Nossa Senhora da Lapa (1806) built with whale oil and stone. Visit oyster farms for unique experience. Famous sunset views over the bay.",
-            pt: "Maior produtor de ostras do Brasil com arquitetura açoriana do século XVIII perfeitamente preservada. Igreja Nossa Senhora da Lapa (1806) construída com óleo de baleia e pedra. Visite as fazendas de ostras pra uma experiência única. Famosas vistas do pôr do sol sobre a baía."
+            en: "Come hungry. Most of the oysters farmed in Florianópolis come from this village, and restaurants serve them on decks over the bay. Walk it off among colorful Azorean houses and the old Lapa church.",
+            pt: "Venha com fome. A maior parte das ostras cultivadas em Florianópolis sai desta vila, e os restaurantes servem em decks sobre a baía. Depois caminhe entre as casinhas açorianas e a antiga igreja da Lapa."
         },
-        waves: 1, crowds: 2, infrastructure: 3,
-        water: { en: "Calm, shallow bay", pt: "Baía calma e rasa" },
-        bestFor: { en: "Foodies, history lovers, sunset watching", pt: "Foodies, amantes de história, observadores de pôr do sol" },
-        notIdealFor: { en: "Beach swimmers (muddy bottom, narrow sand)", pt: "Banhistas (fundo lamacento, faixa de areia estreita)" },
-        parking: { en: "Available along road", pt: "Disponível ao longo da estrada" },
-        food: { en: "EXCEPTIONAL — Ostradamus, Rancho Açoriano, Porto do Contrato", pt: "EXCEPCIONAL — Ostradamus, Rancho Açoriano, Porto do Contrato" },
-        bestTime: { en: "Sunset (west-facing), lunch for oysters", pt: "Pôr do sol (voltado pro oeste), almoço pras ostras" },
-        bestSeason: { en: "October for Oyster Festival", pt: "Outubro pra Festa da Ostra" },
+        waves: 1, crowds: 2.5, infrastructure: 3.5,
+        water: { en: "Calm bay, narrow sand, muddy in places", pt: "Baía calma, areia estreita, com lodo em alguns pontos" },
+        bestFor: { en: "Oysters, history, sunset", pt: "Ostras, história, pôr do sol" },
+        notIdealFor: { en: "A classic beach day", pt: "Um dia clássico de praia" },
+        parking: { en: "Along the main road and at restaurants", pt: "Ao longo da estrada e nos restaurantes" },
+        food: { en: "Excellent. Ostradamus is the best known", pt: "Excelente. O Ostradamus é o mais conhecido" },
+        bestTime: { en: "Lunch, or late afternoon for the sunset", pt: "Almoço, ou fim de tarde pelo pôr do sol" },
+        bestSeason: { en: "Year-round. The Fenaostra festival is in October, downtown", pt: "O ano todo. A Fenaostra é em outubro, no centro" },
         proTip: {
-            en: "Try fresh oysters at the source! Visit the oyster farms and combine with a trip to Naufragados beach.",
-            pt: "Experimente ostras frescas na fonte! Visite as fazendas de ostras e combine com uma ida à praia dos Naufragados."
+            en: "New to oysters? Order them gratinated first, then raw with lime. Book ahead on weekends.",
+            pt: "Nunca comeu ostra? Comece pela gratinada e depois prove a crua com limão. Em fim de semana, reserve antes."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["oysters", "gastronomy", "historic", "sunset", "Azorean"],
-        personality: "Gastronomy Connoisseur",
-        vibe: "relaxation", effort: "drive", priority: "restaurants", practical: "infrastructure"
+        access: { en: "Drive right up on a slow, scenic road", pt: "Dá pra chegar de carro, por uma estrada lenta e bonita" },
+        tags: ["oysters", "gastronomy", "history", "sunset", "Azorean"],
+        vibe: "relaxation", effort: "drive", priority: "restaurants", practical: "infrastructure",
+        family: false
     },
 
-    // NORTH COAST
+    // NORTH
     {
+        id: "jurere-internacional",
         name: "Jurerê Internacional",
-        nickname: { en: "Miami Brasileira", pt: "Miami Brasileira" },
-        emoji: "🥂",
-        type: { en: "Luxury Beach Club", pt: "Beach Club de Luxo" },
-        region: "North",
+        nickname: { en: "The Fancy One", pt: "A Chique" },
+        type: { en: "Beach Clubs", pt: "Beach Clubs" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "Recognized as 'Best Urban Beach in Ibero-America' (2025). Beach clubs with loungers and full service. Calm, warm, emerald-green waters. The New York Times called it 'the place to be' in 2009. Peak scene during New Year's and Carnival.",
-            pt: "Reconhecida como 'Melhor Praia Urbana da Ibero-América' (2025). Beach clubs com espreguiçadeiras e serviço completo. Águas calmas, mornas e verde-esmeralda. O New York Times chamou de 'o lugar pra estar' em 2009. Pico do agito no Ano Novo e Carnaval."
+            en: "Mansions without walls, beach clubs and a flat, warm sea. It came first among urban beaches in a 2025 Ibero-American ranking. New Year's and Carnival are the loud weeks, May is a different place.",
+            pt: "Mansões sem muro, beach clubs e um mar morno que parece piscina. Ficou em primeiro entre as praias urbanas num ranking ibero-americano de 2025. No Réveillon e no Carnaval ferve, em maio é outro lugar."
         },
         waves: 1, crowds: 5, infrastructure: 5,
-        water: { en: "Calm, warm, emerald-green", pt: "Calma, morna, verde-esmeralda" },
-        bestFor: { en: "Luxury travelers, party-goers, celebrities", pt: "Viajantes de luxo, festeiros, celebridades" },
-        notIdealFor: { en: "Budget travelers, those avoiding crowds", pt: "Viajantes econômicos, quem evita multidões" },
-        parking: { en: "Paid at beach clubs and shopping", pt: "Pago nos beach clubs e shopping" },
-        food: { en: "High-end restaurants, Café de la Musique, Parador 12", pt: "Restaurantes sofisticados, Café de la Musique, Parador 12" },
-        bestTime: { en: "All day; sunset for drinks; night for parties", pt: "O dia todo; pôr do sol pros drinks; noite pras festas" },
-        bestSeason: { en: "Summer; New Year's Eve and Carnival especially", pt: "Verão; especialmente Réveillon e Carnaval" },
+        water: { en: "Calm, warm and shallow", pt: "Calma, morna e rasa" },
+        bestFor: { en: "Parties, comfort, calm swimming", pt: "Festa, conforto, banho calmo" },
+        notIdealFor: { en: "Tight budgets, anyone avoiding crowds", pt: "Orçamento apertado, quem foge de multidão" },
+        parking: { en: "Contested in summer. Arrive early", pt: "Disputado no verão. Chegue cedo" },
+        food: { en: "Beach clubs such as P12, plus upscale restaurants", pt: "Beach clubs como o P12 e restaurantes mais caros" },
+        bestTime: { en: "Morning for swimming, late afternoon for the clubs", pt: "Manhã pra banho, fim de tarde pros clubes" },
+        bestSeason: { en: "December to Carnival", pt: "De dezembro ao Carnaval" },
         proTip: {
-            en: "Beach clubs charge entrance but include loungers and full service. Book ahead for major holiday weekends.",
-            pt: "Os beach clubs cobram entrada, mas incluem espreguiçadeiras e serviço completo. Reserve com antecedência pros feriados."
+            en: "The sand is public, so you can lay your towel down for free. If you want a club, ask what the entry price includes.",
+            pt: "A areia é pública, então dá pra estender a canga de graça. Se quiser clube, pergunte antes o que a entrada inclui."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["luxury", "party", "beach clubs", "celebrities", "nightlife"],
-        personality: "Beach Scene Star",
-        vibe: "party", effort: "drive", priority: "restaurants", practical: "infrastructure"
+        access: { en: "Drive right up. Expect queues in high season", pt: "Dá pra chegar de carro. Na temporada tem fila" },
+        tags: ["luxury", "party", "beach clubs", "calm"],
+        vibe: "party", effort: "drive", priority: "restaurants", practical: "infrastructure",
+        family: true
     },
     {
+        id: "jurere-tradicional",
         name: "Jurerê Tradicional",
-        nickname: { en: "Jurerê Velha", pt: "Jurerê Velha" },
-        emoji: "🏖️",
-        type: { en: "Local's Alternative", pt: "Alternativa dos Locais" },
-        region: "North",
+        nickname: { en: "The Quieter Jurerê", pt: "O Jurerê Mais Sossegado" },
+        type: { en: "Family Beach", pt: "Praia de Família" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "Same gorgeous calm, warm, crystal-clear water as Internacional but at a fraction of the price. Walk through the alamedas (public paths) designed by Oscar Niemeyer. More affordable with authentic local culture.",
-            pt: "Mesma água linda, calma, morna e cristalina da Internacional, mas por uma fração do preço. Caminhe pelas alamedas projetadas por Oscar Niemeyer. Mais acessível com cultura local autêntica."
+            en: "The same calm sea as Internacional, without the DJ. The neighborhood grew from a 1950s plan by Oscar Niemeyer, with paths only for pedestrians, the alamedas, linking the houses to the beach.",
+            pt: "O mesmo mar calmo do Internacional, sem o DJ. O bairro nasceu de um projeto de Oscar Niemeyer dos anos 1950, com alamedas só pra pedestres ligando as casas à praia."
         },
-        waves: 1, crowds: 3, infrastructure: 4,
-        water: { en: "Calm, warm, crystal-clear green", pt: "Calma, morna, verde cristalina" },
-        bestFor: { en: "Families, budget travelers, local culture", pt: "Famílias, viajantes econômicos, cultura local" },
-        notIdealFor: { en: "Surfers, party-seekers", pt: "Surfistas, quem busca festas" },
-        parking: { en: "Moderate — alameda parking", pt: "Moderado — estacionamento nas alamedas" },
-        food: { en: "Local seafood spots", pt: "Restaurantes locais de frutos do mar" },
-        bestTime: { en: "All day; beautiful sunset", pt: "O dia todo; pôr do sol lindo" },
-        bestSeason: { en: "Year-round; summer peak", pt: "O ano todo; pico no verão" },
+        waves: 1, crowds: 3.5, infrastructure: 4,
+        water: { en: "Calm, warm and shallow", pt: "Calma, morna e rasa" },
+        bestFor: { en: "Families, easy swimming, slow days", pt: "Famílias, banho fácil, dias sem pressa" },
+        notIdealFor: { en: "Surfers, party people", pt: "Surfistas, quem quer festa" },
+        parking: { en: "On the streets behind the beach", pt: "Nas ruas atrás da praia" },
+        food: { en: "Simple seafood places and snack bars", pt: "Restaurantes simples de frutos do mar e lanchonetes" },
+        bestTime: { en: "Morning", pt: "De manhã" },
+        bestSeason: { en: "Summer, or March for fewer people", pt: "Verão, ou março pra pegar menos gente" },
         proTip: {
-            en: "Walk through Oscar Niemeyer's alamedas design. Same beach quality as Internacional without the premium prices.",
-            pt: "Caminhe pelas alamedas projetadas por Oscar Niemeyer. Mesma qualidade de praia da Internacional sem os preços premium."
+            en: "Walk to the beach through the alamedas instead of along the main street. They're green, quiet and free of cars.",
+            pt: "Vá pra praia pelas alamedas em vez da rua principal. São verdes, tranquilas e sem carro."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["family", "budget-friendly", "calm", "local", "Niemeyer"],
-        personality: "Smart Beach Lover",
-        vibe: "family", effort: "drive", priority: "calm", practical: "parking"
+        access: { en: "Drive right up", pt: "Dá pra chegar de carro" },
+        tags: ["family", "calm", "quiet", "Niemeyer"],
+        vibe: "family", effort: "drive", priority: "calm", practical: "parking",
+        family: true
     },
     {
-        name: "Praia Brava",
-        nickname: { en: "Fierce Beach", pt: "Praia Feroz" },
-        emoji: "💪",
-        type: { en: "North's Surf Spot", pt: "Point de Surf do Norte" },
-        region: "North",
+        id: "praia-da-daniela",
+        name: "Praia da Daniela",
+        nickname: { en: "The Shallow One", pt: "A Rasinha" },
+        type: { en: "Quiet Family Beach", pt: "Praia Sossegada de Família" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "One of the best surf spots in the north with powerful waves to 2.5m. Stop at the Mirante da Praia Brava for spectacular photos before descending. Irregular sandy bottom creates powerful breaks. Not for beginners.",
-            pt: "Um dos melhores picos de surf do norte com ondas potentes de até 2,5m. Pare no Mirante da Praia Brava pra fotos espetaculares antes de descer. Fundo de areia irregular cria quebras potentes. Não é pra iniciantes."
+            en: "About 2.5 km of sand facing the bay, with almost no waves and summer houses behind it. It ends in the Pontal, a sandbank next to the mangrove. First Blue Flag in summer 2026/27.",
+            pt: "Uns 2,5 km de areia virada pra baía, quase sem onda e com casas de veraneio atrás. Termina no Pontal, um banco de areia ao lado do mangue. Ganhou a primeira Bandeira Azul no verão 2026/27."
+        },
+        waves: 1, crowds: 3, infrastructure: 2.5,
+        water: { en: "Calm, warm and shallow. Strong currents at the Pontal", pt: "Calma, morna e rasa. Correnteza forte no Pontal" },
+        bestFor: { en: "Small children, quiet days, long walks", pt: "Crianças pequenas, dias tranquilos, caminhadas" },
+        notIdealFor: { en: "Surfers, nightlife", pt: "Surfistas, vida noturna" },
+        parking: { en: "On the neighborhood streets", pt: "Nas ruas do bairro" },
+        food: { en: "A few kiosks and small markets", pt: "Alguns quiosques e mercadinhos" },
+        bestTime: { en: "Morning, or sunset at the Pontal", pt: "De manhã, ou pôr do sol no Pontal" },
+        bestSeason: { en: "Summer", pt: "Verão" },
+        proTip: {
+            en: "Walk about 20 minutes to the Pontal for the sunset, but swim before you get there. Currents meet at the tip.",
+            pt: "Caminhe uns 20 minutos até o Pontal pra ver o pôr do sol, mas tome banho antes de chegar lá. Na ponta as correntes se encontram."
+        },
+        access: { en: "Drive right up, about 10 min from Jurerê", pt: "Dá pra chegar de carro, a uns 10 min de Jurerê" },
+        tags: ["family", "calm", "quiet", "Blue Flag", "sunset"],
+        vibe: "family", effort: "drive", priority: "calm", practical: "surprise",
+        family: true
+    },
+    {
+        id: "praia-do-forte",
+        name: "Praia do Forte",
+        nickname: { en: "Below the Fortress", pt: "Ao Pé da Fortaleza" },
+        type: { en: "Calm Water and a Fort", pt: "Mar Calmo e Fortaleza" },
+        region: { en: "North", pt: "Norte" },
+        description: {
+            en: "A small, calm beach over the hill from Jurerê, right below the São José da Ponta Grossa fortress, begun in 1740. Swim, eat oysters with your feet in the sand, then climb up for the view.",
+            pt: "Uma praia pequena e calma do outro lado do morro de Jurerê, bem embaixo da Fortaleza de São José da Ponta Grossa, de 1740. Dá pra nadar, comer ostra com o pé na areia e subir pra ver a vista."
+        },
+        waves: 1, crowds: 3, infrastructure: 3,
+        water: { en: "Calm, warm and shallow", pt: "Calma, morna e rasa" },
+        bestFor: { en: "Families, history, seafood lunches", pt: "Famílias, história, almoço de frutos do mar" },
+        notIdealFor: { en: "Anyone arriving late on a summer Sunday", pt: "Quem chega tarde num domingo de verão" },
+        parking: { en: "Few spaces. Arrive early in summer", pt: "Poucas vagas. Chegue cedo no verão" },
+        food: { en: "Seafood restaurants on the beach", pt: "Restaurantes de frutos do mar na beira da praia" },
+        bestTime: { en: "Morning, then the fortress", pt: "De manhã, depois a fortaleza" },
+        bestSeason: { en: "Year-round", pt: "O ano todo" },
+        proTip: {
+            en: "The fortress is free on the last Sunday of the month from March to November. In low season, check hours on the UFSC site.",
+            pt: "A fortaleza é de graça no último domingo do mês, de março a novembro. Fora da temporada, confira o horário no site da UFSC."
+        },
+        access: { en: "By car. The last stretch is steep and narrow", pt: "De carro. O último trecho é íngreme e estreito" },
+        tags: ["history", "fort", "calm", "family", "seafood"],
+        vibe: "hidden", effort: "drive", priority: "calm", practical: "surprise",
+        family: true
+    },
+    {
+        id: "canasvieiras",
+        name: "Canasvieiras",
+        nickname: { en: "Everything Within Walking Distance", pt: "Tudo a Pé" },
+        type: { en: "Classic Summer Resort", pt: "Balneário Clássico" },
+        region: { en: "North", pt: "Norte" },
+        description: {
+            en: "Calm, warm sea with hotels, ice cream shops and supermarkets a few steps from the sand. In January you'll hear plenty of Spanish. Pirate-themed boats leave the pier for Anhatomirim island and its fort.",
+            pt: "Mar calmo e morno, com hotel, sorveteria e mercado a poucos passos da areia. Em janeiro se ouve muito espanhol. Do trapiche saem barcos de pirata pra Ilha de Anhatomirim e sua fortaleza."
+        },
+        waves: 1, crowds: 5, infrastructure: 5,
+        water: { en: "Calm and warm, almost no waves", pt: "Calma e morna, quase sem onda" },
+        bestFor: { en: "Families, trips without a car, boat rides", pt: "Famílias, viagem sem carro, passeio de barco" },
+        notIdealFor: { en: "Surfers, anyone who wants quiet in January", pt: "Surfistas, quem quer sossego em janeiro" },
+        parking: { en: "Hard in summer. Stay nearby and walk", pt: "Difícil no verão. Fique por perto e vá a pé" },
+        food: { en: "Lots of restaurants, bars and ice cream", pt: "Muitos restaurantes, bares e sorveterias" },
+        bestTime: { en: "Early morning, before the umbrellas", pt: "Cedinho, antes dos guarda-sóis" },
+        bestSeason: { en: "December to March", pt: "De dezembro a março" },
+        proTip: {
+            en: "Calm water still needs attention. Drownings went up after the beach was widened in 2020, so keep kids within arm's reach.",
+            pt: "Mar calmo também pede atenção. Os afogamentos aumentaram depois do alargamento de 2020, então fique grudado nas crianças."
+        },
+        access: { en: "Drive right up, about 27 km from downtown", pt: "Dá pra chegar de carro, a uns 27 km do centro" },
+        tags: ["family", "calm", "boat", "shops", "town"],
+        vibe: "family", effort: "drive", priority: "calm", practical: "infrastructure",
+        family: true
+    },
+    {
+        id: "lagoinha-do-norte",
+        name: "Lagoinha do Norte",
+        nickname: { en: "The Natural Pool", pt: "A Piscina do Norte" },
+        type: { en: "Calm Family Beach", pt: "Praia Calma de Família" },
+        region: { en: "North", pt: "Norte" },
+        description: {
+            en: "A short beach at the northern tip with calm water, shallow stretches and restaurants on the sand. A trail of about 3 km over Morro do Rapa links it to Praia Brava, with lookouts on the way.",
+            pt: "Uma praia curtinha na ponta norte, com mar calmo, trechos rasos e restaurante na areia. Uma trilha de uns 3 km pelo Morro do Rapa liga até a Praia Brava, com mirantes no caminho."
+        },
+        waves: 1, crowds: 3.5, infrastructure: 3,
+        water: { en: "Calm, warm, with shallow stretches", pt: "Calma, morna, com trechos rasos" },
+        bestFor: { en: "Families, easy swimming, lunch by the sea", pt: "Famílias, banho tranquilo, almoço na beira" },
+        notIdealFor: { en: "Surfers, nightlife", pt: "Surfistas, vida noturna" },
+        parking: { en: "Contested in high season. Arrive early", pt: "Disputado na alta temporada. Chegue cedo" },
+        food: { en: "Restaurants right on the beach", pt: "Restaurantes na beira da praia" },
+        bestTime: { en: "Morning", pt: "De manhã" },
+        bestSeason: { en: "Summer for swimming. March has fewer people than January", pt: "Verão pra banho. Em março tem menos gente que em janeiro" },
+        proTip: {
+            en: "Start the Morro do Rapa trail on the Praia Brava side. You finish with a swim in calm water.",
+            pt: "Comece a trilha do Morro do Rapa pelo lado da Praia Brava. Assim você termina com banho de mar calmo."
+        },
+        access: { en: "Drive right up", pt: "Dá pra chegar de carro" },
+        tags: ["family", "calm", "hiking", "restaurants"],
+        vibe: "family", effort: "drive", priority: "calm", practical: "surprise",
+        family: true
+    },
+    {
+        id: "praia-brava",
+        name: "Praia Brava",
+        nickname: { en: "Brava Means Fierce", pt: "Brava no Nome e no Mar" },
+        type: { en: "Surf in the North", pt: "Surf no Norte" },
+        region: { en: "North", pt: "Norte" },
+        description: {
+            en: "The exception in the calm north: a beach between green hills with strong waves and holes in the bottom. Stop at the free lookout at the top of the road before you drive down.",
+            pt: "A exceção do norte calmo: uma praia entre morros verdes, com onda forte e buraco no fundo. Antes de descer, pare no mirante gratuito no alto da estrada."
         },
         waves: 4.5, crowds: 4, infrastructure: 4,
-        water: { en: "Rough surf, strong currents, to 2.5m", pt: "Surf pesado, correntes fortes, até 2,5m" },
-        bestFor: { en: "Surfers, bodyboarders, young adults", pt: "Surfistas, bodyboarders, jovens adultos" },
-        notIdealFor: { en: "Young children, non-swimmers", pt: "Crianças pequenas, quem não sabe nadar" },
-        parking: { en: "Free lots — arrive before 9am in summer", pt: "Estacionamentos gratuitos — chegue antes das 9h no verão" },
-        food: { en: "Beach bars, upscale restaurants", pt: "Bares de praia, restaurantes sofisticados" },
-        bestTime: { en: "Morning for surf; sunset from mirante", pt: "Manhã pro surf; pôr do sol do mirante" },
-        bestSeason: { en: "Year-round; east/southeast swells with west winds", pt: "O ano todo; ondulação leste/sudeste com ventos oeste" },
+        water: { en: "Strong waves, currents and sudden holes", pt: "Ondas fortes, correntes e buracos" },
+        bestFor: { en: "Surfers, bodyboarders, young groups", pt: "Surfistas, bodyboarders, turma jovem" },
+        notIdealFor: { en: "Small children, weak swimmers", pt: "Crianças pequenas, quem não nada bem" },
+        parking: { en: "Parking near the beach. The hill jams in summer", pt: "Estacionamento perto da praia. O morro trava no verão" },
+        food: { en: "Bars and restaurants on the beach", pt: "Bares e restaurantes na beira da praia" },
+        bestTime: { en: "Morning", pt: "De manhã" },
+        bestSeason: { en: "Year-round. Best with an east swell and west wind", pt: "O ano todo. Melhor com ondulação de leste e vento oeste" },
         proTip: {
-            en: "The mirante (lookout) photo op is mandatory! Dangerous rip currents—respect the ocean here.",
-            pt: "A foto no mirante é obrigatória! Correntes de retorno perigosas—respeite o mar aqui."
+            en: "Two trails leave from here: Morro do Rapa to Lagoinha do Norte (3 km) and Feiticeira to Ingleses (2 km).",
+            pt: "Daqui saem duas trilhas: Morro do Rapa até a Lagoinha do Norte (3 km) e Feiticeira até os Ingleses (2 km)."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["surf", "powerful", "mirante", "north surf"],
-        personality: "Power Wave Rider",
-        vibe: "surf", effort: "drive", priority: "waves", practical: "parking"
+        access: { en: "Drive over the hill from Ponta das Canas", pt: "De carro, pelo morro da Ponta das Canas" },
+        tags: ["surf", "lookout", "hiking", "young crowd"],
+        vibe: "surf", effort: "drive", priority: "waves", practical: "infrastructure",
+        family: false
     },
     {
+        id: "praia-dos-ingleses",
+        name: "Praia dos Ingleses",
+        nickname: { en: "The Busy North", pt: "O Norte Agitado" },
+        type: { en: "Big Beach Town", pt: "Bairro Grande de Praia" },
+        region: { en: "North", pt: "Norte" },
+        description: {
+            en: "A full beach town with buffets, ice cream queues and dunes at the end. Pick your corner: the right side has almost no waves, the left side has surf. The name is said to come from an English ship that sank here.",
+            pt: "Um bairro inteiro de praia, com buffet, fila de sorvete e dunas no fim. Escolha seu canto: o direito quase não tem onda, o esquerdo tem surf. Dizem que o nome vem de um navio inglês que afundou aqui."
+        },
+        waves: 2.5, crowds: 5, infrastructure: 5,
+        water: { en: "Warm. Calm on the right, stronger on the left", pt: "Morna. Calma no canto direito, mais forte no esquerdo" },
+        bestFor: { en: "Families in the right corner, groups, sandboarding", pt: "Famílias no canto direito, grupos, sandboard" },
+        notIdealFor: { en: "Anyone who wants space in January", pt: "Quem quer espaço em janeiro" },
+        parking: { en: "Difficult in summer", pt: "Difícil no verão" },
+        food: { en: "Seafood, buffets and a famous ice cream shop, Monte Pelmo", pt: "Frutos do mar, buffets e a sorveteria Monte Pelmo, famosa" },
+        bestTime: { en: "Morning, or late afternoon on the dunes", pt: "De manhã, ou fim de tarde nas dunas" },
+        bestSeason: { en: "December to March", pt: "De dezembro a março" },
+        proTip: {
+            en: "With kids, stay in the right corner near a lifeguard. This beach led the city in rescue calls in 2024.",
+            pt: "Com criança, fique no canto direito e perto do guarda-vidas. Em 2024 foi a praia da cidade com mais ocorrências no mar."
+        },
+        access: { en: "Drive right up, about 35 km from downtown", pt: "Dá pra chegar de carro, a uns 35 km do centro" },
+        tags: ["family", "dunes", "sandboarding", "shops", "town"],
+        vibe: "family", effort: "drive", priority: "restaurants", practical: "infrastructure",
+        family: true
+    },
+    {
+        id: "praia-do-santinho",
         name: "Praia do Santinho",
-        nickname: { en: "Archaeology Beach", pt: "Praia da Arqueologia" },
-        emoji: "🏛️",
-        type: { en: "Surf & History", pt: "Surf e História" },
-        region: "North",
+        nickname: { en: "Rock Art Beach", pt: "A Praia das Inscrições" },
+        type: { en: "Surf and Archaeology", pt: "Surf e Arqueologia" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "Best surf waves in north region combined with the largest open-air archaeological site on the island. Rock art (Inscrições Rupestres) at Costão do Santinho dates back 4,000-5,000 years. Hosted WQS surf competitions.",
-            pt: "Melhores ondas de surf da região norte combinadas com o maior sítio arqueológico a céu aberto da ilha. Arte rupestre (Inscrições Rupestres) no Costão do Santinho datam de 4.000-5.000 anos. Já sediou competições WQS de surf."
+            en: "Open sea with good surf, and on the rocks at the right end, carvings left thousands of years ago by the island's first peoples. Visiting them is free, with signs to help you spot each one.",
+            pt: "Mar aberto, bom de surf, e no costão direito gravuras feitas há milhares de anos pelos primeiros povos da ilha. A visita é gratuita e tem placas pra ajudar a achar cada desenho."
         },
-        waves: 4, crowds: 3, infrastructure: 3.5,
-        water: { en: "Strong waves, dangerous in rough conditions", pt: "Ondas fortes, perigoso em condições agitadas" },
-        bestFor: { en: "Surfers, archaeology enthusiasts, hikers", pt: "Surfistas, entusiastas de arqueologia, trilheiros" },
-        notIdealFor: { en: "Families with small children in water", pt: "Famílias com crianças pequenas na água" },
-        parking: { en: "Available near beach and resort", pt: "Disponível perto da praia e resort" },
-        food: { en: "Resort dining, kiosks", pt: "Restaurantes do resort, quiosques" },
-        bestTime: { en: "Morning for surf; afternoon for rock art", pt: "Manhã pro surf; tarde pra arte rupestre" },
+        waves: 4, crowds: 3, infrastructure: 3,
+        water: { en: "Open sea with strong waves", pt: "Mar aberto com ondas fortes" },
+        bestFor: { en: "Surfers, hikers, archaeology fans", pt: "Surfistas, trilheiros, quem curte arqueologia" },
+        notIdealFor: { en: "Small children in the water", pt: "Banho com criança pequena" },
+        parking: { en: "Near the beach. Arrive early in summer", pt: "Perto da praia. Chegue cedo no verão" },
+        food: { en: "A few options here, many more in Ingleses", pt: "Algumas opções aqui, muito mais nos Ingleses" },
+        bestTime: { en: "Morning", pt: "De manhã" },
         bestSeason: { en: "Year-round", pt: "O ano todo" },
         proTip: {
-            en: "Don't miss the Inscrições Rupestres (rock art). Trilha do Morro das Aranhas connects to Moçambique with spectacular views.",
-            pt: "Não perca as Inscrições Rupestres. A Trilha do Morro das Aranhas conecta ao Moçambique com vistas espetaculares."
+            en: "After the carvings, keep going on the Morro das Aranhas trail. At the top you see Santinho, Ingleses and Moçambique.",
+            pt: "Depois das inscrições, siga pela trilha do Morro das Aranhas. Lá de cima dá pra ver Santinho, Ingleses e Moçambique."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
+        access: { en: "Drive right up, or walk 25 to 30 min over the dunes from Ingleses", pt: "Dá pra chegar de carro, ou a pé pelas dunas dos Ingleses em 25 a 30 min" },
         tags: ["surf", "archaeology", "rock art", "history", "hiking"],
-        personality: "Culture Surfer",
-        vibe: "surf", effort: "drive", priority: "waves", practical: "parking"
-    },
-    {
-        name: "Lagoinha do Norte",
-        nickname: { en: "Peaceful Escape", pt: "Refúgio de Paz" },
-        emoji: "🧘",
-        type: { en: "Tranquil Haven", pt: "Refúgio Tranquilo" },
-        region: "North",
-        description: {
-            en: "Quiet even in summer, this calm estuary where river meets sea offers perfect conditions for families seeking tranquility and stress recovery. The Trilha do Morro do Rapa starts here—connecting to Praia Brava with stunning views.",
-            pt: "Calma até no verão, esse estuário tranquilo onde o rio encontra o mar oferece condições perfeitas pra famílias buscando tranquilidade e recuperação do estresse. A Trilha do Morro do Rapa começa aqui—conectando à Praia Brava com vistas deslumbrantes."
-        },
-        waves: 1, crowds: 1.5, infrastructure: 2,
-        water: { en: "Calm, warm, river-meets-sea", pt: "Calma, morna, rio encontra o mar" },
-        bestFor: { en: "Families seeking tranquility, stress recovery", pt: "Famílias buscando tranquilidade, recuperação do estresse" },
-        notIdealFor: { en: "Nightlife, shopping", pt: "Vida noturna, compras" },
-        parking: { en: "Limited — arrive early weekends", pt: "Limitado — chegue cedo nos fins de semana" },
-        food: { en: "Simple local restaurants", pt: "Restaurantes locais simples" },
-        bestTime: { en: "All day; quiet mornings", pt: "O dia todo; manhãs tranquilas" },
-        bestSeason: { en: "Year-round; excellent off-season", pt: "O ano todo; excelente na baixa temporada" },
-        proTip: {
-            en: "The Trilha do Morro do Rapa to Praia Brava (2.8km, 1.5hrs) offers stunning panoramic views.",
-            pt: "A Trilha do Morro do Rapa até a Praia Brava (2,8km, 1h30) oferece vistas panorâmicas deslumbrantes."
-        },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["peaceful", "family", "calm", "estuary", "hiking"],
-        personality: "Tranquility Seeker",
-        vibe: "relaxation", effort: "drive", priority: "calm", practical: "surprise"
-    },
-    {
-        name: "Praia do Forte",
-        nickname: { en: "Hidden Northern Gem", pt: "Joia Escondida do Norte" },
-        emoji: "🏰",
-        type: { en: "Historic Hideaway", pt: "Refúgio Histórico" },
-        region: "North",
-        description: {
-            en: "Very quiet with historic Fortaleza de São José da Ponta Grossa (built 1739-1745). Watch local oyster farming boats—this is where famous Floripa oysters originate. Perfect for history buffs seeking solitude.",
-            pt: "Muito tranquila com a histórica Fortaleza de São José da Ponta Grossa (construída 1739-1745). Observe os barcos de cultivo de ostras—aqui é onde as famosas ostras de Floripa se originam. Perfeita pra amantes de história buscando solidão."
-        },
-        waves: 1, crowds: 1.5, infrastructure: 2,
-        water: { en: "Calm, warm", pt: "Calma, morna" },
-        bestFor: { en: "History buffs, solitude seekers", pt: "Amantes de história, quem busca solidão" },
-        notIdealFor: { en: "Those wanting amenities", pt: "Quem quer comodidades" },
-        parking: { en: "Limited — arrive early summer", pt: "Limitado — chegue cedo no verão" },
-        food: { en: "Few seafood restaurants", pt: "Poucos restaurantes de frutos do mar" },
-        bestTime: { en: "Morning; combine with fort visit", pt: "Manhã; combine com visita ao forte" },
-        bestSeason: { en: "Year-round", pt: "O ano todo" },
-        proTip: {
-            en: "Visit Fortaleza de São José da Ponta Grossa (R$8 entry). The oyster farming boats are fascinating to watch.",
-            pt: "Visite a Fortaleza de São José da Ponta Grossa (entrada R$8). Os barcos de cultivo de ostras são fascinantes de observar."
-        },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["historic", "fort", "quiet", "oysters", "solitude"],
-        personality: "History Explorer",
-        vibe: "hidden", effort: "drive", priority: "nature", practical: "surprise"
+        vibe: "surf", effort: "drive", priority: "waves", practical: "surprise",
+        family: false
     },
 
-    // LAGOON & CALM WATERS
+    // LAGOON AND NORTH BAY
     {
+        id: "lagoa-da-conceicao",
         name: "Lagoa da Conceição",
-        nickname: { en: "Avenida das Rendeiras", pt: "Avenida das Rendeiras" },
-        emoji: "🚣",
-        type: { en: "Water Sports Hub", pt: "Centro de Esportes Aquáticos" },
-        region: "Lagoon",
+        nickname: { en: "The Island's Living Room", pt: "A Sala de Estar da Ilha" },
+        type: { en: "Wind Sports and Dinner", pt: "Vela, SUP e Jantar" },
+        region: { en: "Lagoon", pt: "Lagoa" },
         description: {
-            en: "Brackish lagoon reaching 27°C in summer, perfect for SUP and kayak. Excellent restaurants line the shore. Rent SUP at EasySUP (R$30/half hour). Best route: downwind across lagoon to Costa da Lagoa restaurants.",
-            pt: "Lagoa salobra que chega a 27°C no verão, perfeita pra SUP e caiaque. Excelentes restaurantes ao longo da margem. Alugue SUP na EasySUP (R$30/meia hora). Melhor rota: a favor do vento atravessando a lagoa até os restaurantes da Costa da Lagoa."
+            en: "Kites and windsurfers when it blows, stand-up paddle when it doesn't, and dozens of restaurants for afterwards. Schools and rentals line Avenida das Rendeiras, including lessons for beginners.",
+            pt: "Com vento, kite e windsurf. Sem vento, SUP. E dezenas de restaurantes pra depois. As escolas e os aluguéis ficam na Avenida das Rendeiras, com aula pra iniciante."
+        },
+        waves: 1, crowds: 4, infrastructure: 5,
+        water: { en: "Flat and brackish. Some spots are often unfit for swimming", pt: "Parada e salobra. Alguns pontos costumam ficar impróprios pra banho" },
+        bestFor: { en: "Windsurf, kitesurf, SUP, eating out", pt: "Windsurf, kitesurf, SUP, sair pra comer" },
+        notIdealFor: { en: "A classic beach day", pt: "Um dia clássico de praia" },
+        parking: { en: "Difficult in summer, and the hill road jams", pt: "Difícil no verão, e o morro da Lagoa trava" },
+        food: { en: "Excellent, from seafood to pizza and brunch", pt: "Excelente, de frutos do mar a pizza e brunch" },
+        bestTime: { en: "Morning for SUP, afternoon for wind, night for dinner", pt: "Manhã pro SUP, tarde pro vento, noite pro jantar" },
+        bestSeason: { en: "Year-round", pt: "O ano todo" },
+        proTip: {
+            en: "Water quality changes from one spot to the next. Check the official bulletin before you swim, especially after rain.",
+            pt: "A qualidade da água muda de um ponto pro outro. Veja o boletim oficial antes de entrar, principalmente depois de chuva."
+        },
+        access: { en: "Drive, but leave time for traffic", pt: "De carro, mas conte com o trânsito" },
+        tags: ["SUP", "kitesurf", "windsurf", "dining", "nightlife"],
+        vibe: "relaxation", effort: "drive", priority: "restaurants", practical: "infrastructure",
+        family: false
+    },
+    {
+        id: "santo-antonio-de-lisboa",
+        name: "Santo Antônio de Lisboa",
+        nickname: { en: "Sunset Village", pt: "A Vila do Pôr do Sol" },
+        type: { en: "Azorean Village", pt: "Vila Açoriana" },
+        region: { en: "North Bay", pt: "Baía Norte" },
+        description: {
+            en: "People come here to watch the sun go down over the bay with a plate of oysters in front of them. Before that, wander the old streets around the church, built between 1750 and 1756.",
+            pt: "Aqui o programa é ver o sol se pôr na baía com um prato de ostras na mesa. Antes disso, passeie pelas ruas antigas em volta da igreja, construída entre 1750 e 1756."
         },
         waves: 1, crowds: 3, infrastructure: 4,
-        water: { en: "Brackish lagoon, warm (27°C summer)", pt: "Lagoa salobra, morna (27°C no verão)" },
-        bestFor: { en: "Families, SUP, kayak, couples dining", pt: "Famílias, SUP, caiaque, casais jantando" },
-        notIdealFor: { en: "Surfers, those expecting beach sand", pt: "Surfistas, quem espera areia de praia" },
-        parking: { en: "Difficult summer; paid lots R$6/hour", pt: "Difícil no verão; estacionamentos pagos R$6/hora" },
-        food: { en: "Excellent — Canto do Chico, many seafood spots", pt: "Excelente — Canto do Chico, muitos restaurantes de frutos do mar" },
-        bestTime: { en: "Late afternoon for sunset", pt: "Fim de tarde pro pôr do sol" },
+        water: { en: "Calm bay. Most people come for the view", pt: "Baía calma. A maioria vem pela vista" },
+        bestFor: { en: "Sunset, seafood, couples", pt: "Pôr do sol, frutos do mar, casais" },
+        notIdealFor: { en: "A classic beach day", pt: "Um dia clássico de praia" },
+        parking: { en: "On the street. Tight on weekends", pt: "Na rua. Apertado no fim de semana" },
+        food: { en: "Excellent seafood along the waterfront", pt: "Ótimos frutos do mar na beira da baía" },
+        bestTime: { en: "From about 5pm until dark", pt: "Das 17h até escurecer" },
         bestSeason: { en: "Year-round", pt: "O ano todo" },
         proTip: {
-            en: "Check balneability reports before swimming. Best SUP route: paddle to Costa da Lagoa for lunch!",
-            pt: "Cheque os relatórios de balneabilidade antes de nadar. Melhor rota de SUP: reme até a Costa da Lagoa pro almoço!"
+            en: "Get a waterfront table at least an hour before sunset. On clear weekends they go fast.",
+            pt: "Pegue uma mesa na beira d'água pelo menos uma hora antes do pôr do sol. Em fim de semana de céu limpo acaba rápido."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["SUP", "kayak", "dining", "sunset", "water sports"],
-        personality: "Paddle Explorer",
-        vibe: "relaxation", effort: "drive", priority: "calm", practical: "infrastructure"
+        access: { en: "Drive right up", pt: "Dá pra chegar de carro" },
+        tags: ["sunset", "gastronomy", "romantic", "history", "Azorean"],
+        vibe: "relaxation", effort: "drive", priority: "sunset", practical: "infrastructure",
+        family: false
     },
     {
-        name: "Lagoa do Peri",
-        nickname: { en: "Freshwater Heaven", pt: "Paraíso de Água Doce" },
-        emoji: "💧",
-        type: { en: "Blue Flag Paradise", pt: "Paraíso Bandeira Azul" },
-        region: "South",
-        description: {
-            en: "The largest freshwater lake on the Santa Catarina coast, Blue Flag certified as among Brazil's cleanest swimming areas. Best SUP/kayak spot for beginners. Take Trilha da Gurita to beautiful Cachoeira da Gurita waterfall.",
-            pt: "A maior lagoa de água doce da costa catarinense, certificada Bandeira Azul como uma das áreas de banho mais limpas do Brasil. Melhor lugar de SUP/caiaque pra iniciantes. Faça a Trilha da Gurita até a linda Cachoeira da Gurita."
-        },
-        waves: 1, crowds: 2, infrastructure: 2,
-        water: { en: "FRESHWATER — Blue Flag certified", pt: "ÁGUA DOCE — certificada Bandeira Azul" },
-        bestFor: { en: "Families with children, picnics, kayak", pt: "Famílias com crianças, piqueniques, caiaque" },
-        notIdealFor: { en: "Ocean lovers", pt: "Amantes do oceano" },
-        parking: { en: "FREE large lot", pt: "Estacionamento GRATUITO grande" },
-        food: { en: "Peri Restaurante; bring picnic", pt: "Peri Restaurante; traga piquenique" },
-        bestTime: { en: "Morning for birds; all day", pt: "Manhã pros pássaros; o dia todo" },
-        bestSeason: { en: "Year-round", pt: "O ano todo" },
-        proTip: {
-            en: "Visit Projeto Lontra (Otter Project)—book ahead at (48) 3237-5071. The Trilha da Gurita waterfall is beautiful.",
-            pt: "Visite o Projeto Lontra—reserve com antecedência pelo (48) 3237-5071. A cachoeira da Trilha da Gurita é linda."
-        },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["freshwater", "family", "Blue Flag", "clean", "kayak"],
-        personality: "Nature Family",
-        vibe: "family", effort: "drive", priority: "calm", practical: "parking"
-    },
-    {
-        name: "Santo Antônio de Lisboa",
-        nickname: { en: "Sunset Capital", pt: "Capital do Pôr do Sol" },
-        emoji: "🌅",
-        type: { en: "Golden Hour Destination", pt: "Destino da Hora Dourada" },
-        region: "North Bay",
-        description: {
-            en: "Famous sunsets over the bay with the 'Rota Gastronômica do Sol Poente' (Setting Sun Gastronomic Route). Visit Feira das Alfaias artisan fair on weekends. Igreja Nossa Senhora das Necessidades (1750) and the 1860 functioning flour mill.",
-            pt: "Famosos pôr do sol sobre a baía com a 'Rota Gastronômica do Sol Poente'. Visite a Feira das Alfaias nos fins de semana. Igreja Nossa Senhora das Necessidades (1750) e o moinho de farinha de 1860 em funcionamento."
-        },
-        waves: 1, crowds: 2, infrastructure: 4,
-        water: { en: "Calm bay (not ideal for swimming)", pt: "Baía calma (não ideal pra banho)" },
-        bestFor: { en: "Sunset watching, gastronomy, couples", pt: "Observar pôr do sol, gastronomia, casais" },
-        notIdealFor: { en: "Beach swimming", pt: "Banho de praia" },
-        parking: { en: "Street and restaurant lots", pt: "Rua e estacionamentos de restaurantes" },
-        food: { en: "EXCEPTIONAL — Rota Gastronômica do Sol Poente", pt: "EXCEPCIONAL — Rota Gastronômica do Sol Poente" },
-        bestTime: { en: "4-7pm — FAMOUS sunsets", pt: "16h-19h — pôr do sol FAMOSO" },
-        bestSeason: { en: "Year-round", pt: "O ano todo" },
-        proTip: {
-            en: "Visit Casarão Engenho dos Andrade (1860 functioning flour mill)—call (48) 9615-4080 for reservation.",
-            pt: "Visite o Casarão Engenho dos Andrade (moinho de farinha de 1860 em funcionamento)—ligue (48) 9615-4080 pra reserva."
-        },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["sunset", "gastronomy", "romantic", "historic", "Azorean"],
-        personality: "Sunset Chaser",
-        vibe: "relaxation", effort: "drive", priority: "sunset", practical: "infrastructure"
-    },
-    {
+        id: "sambaqui",
         name: "Sambaqui",
-        nickname: { en: "The Authentic Village", pt: "A Vila Autêntica" },
-        emoji: "🎸",
-        type: { en: "Local Music Scene", pt: "Cena Musical Local" },
-        region: "North Bay",
+        nickname: { en: "One Village Further", pt: "Uma Vila Adiante" },
+        type: { en: "Bayside Fishing Village", pt: "Vila de Pescadores na Baía" },
+        region: { en: "North Bay", pt: "Baía Norte" },
         description: {
-            en: "Sunday nights, locals gather for live Brazilian roots music at a fisherman's house on the beach—tourists rarely find this. Multiple beach sections to explore. Archaeological significance from prehistoric shell mounds (sambaqui).",
-            pt: "Nas noites de domingo, os locais se reúnem pra música ao vivo de raízes brasileiras na casa de um pescador na praia—turistas raramente encontram isso. Várias seções de praia pra explorar. Significado arqueológico dos sambaquis (montes de conchas pré-históricos)."
+            en: "Just past Santo Antônio and slower still. Shallow bay water, seafood bars and a small park on the point where you can sit and watch the sunset. The name means shell mound, a trace of the first islanders.",
+            pt: "Logo depois de Santo Antônio, e mais devagar ainda. Água rasa de baía, bares de frutos do mar e um parque na ponta pra ver o pôr do sol. O nome quer dizer monte de conchas, marca dos primeiros moradores."
         },
         waves: 1, crowds: 2, infrastructure: 3,
-        water: { en: "Calm bay", pt: "Baía calma" },
-        bestFor: { en: "Families, sunset, authentic experience", pt: "Famílias, pôr do sol, experiência autêntica" },
-        notIdealFor: { en: "Pristine sand beach seekers", pt: "Quem busca praia de areia impecável" },
-        parking: { en: "Free along road", pt: "Gratuito ao longo da estrada" },
-        food: { en: "Botequim das Flores (2023 champion), Posto Alfandegário", pt: "Botequim das Flores (campeão 2023), Posto Alfandegário" },
-        bestTime: { en: "Late afternoon; Sunday for live music", pt: "Fim de tarde; domingo pra música ao vivo" },
+        water: { en: "Calm and shallow, with some mud and algae", pt: "Calma e rasa, com um pouco de lodo e algas" },
+        bestFor: { en: "Sunset, seafood, small children paddling", pt: "Pôr do sol, frutos do mar, criança brincando na beira" },
+        notIdealFor: { en: "Anyone who wants waves or clear water", pt: "Quem quer onda ou água transparente" },
+        parking: { en: "Along the road. Arrive early on sunny days", pt: "Ao longo da rua. Chegue cedo em dia de sol" },
+        food: { en: "Seafood bars on the waterfront, with local oysters", pt: "Bares de frutos do mar na orla, com ostra local" },
+        bestTime: { en: "Late afternoon", pt: "Fim de tarde" },
         bestSeason: { en: "Year-round", pt: "O ano todo" },
         proTip: {
-            en: "Sunday nights: find the fisherman's house with live Brazilian roots music. Locals only—magical experience.",
-            pt: "Noites de domingo: encontre a casa do pescador com música ao vivo de raízes brasileiras. Só locais—experiência mágica."
+            en: "Walk out to the park at Ponta do Sambaqui before sunset. On a clear day you can see the Hercílio Luz bridge.",
+            pt: "Vá até o parque da Ponta do Sambaqui antes do pôr do sol. Em dia limpo dá pra ver a Ponte Hercílio Luz."
         },
-        access: { en: "Drive right up", pt: "Acesso direto de carro" },
-        tags: ["authentic", "music", "local", "sunset", "archaeology"],
-        personality: "Culture Seeker",
-        vibe: "relaxation", effort: "drive", priority: "sunset", practical: "surprise"
+        access: { en: "Drive right up, 17 to 20 km from downtown", pt: "Dá pra chegar de carro, a 17 ou 20 km do centro" },
+        tags: ["sunset", "seafood", "quiet", "village", "calm"],
+        vibe: "relaxation", effort: "drive", priority: "sunset", practical: "surprise",
+        family: true
     }
 ];
-
-// Quiz questions for beach finder
-const beachQuestions = [
-    {
-        label: { en: "The Call", pt: "O Chamado" },
-        text: { en: "What's calling you to the shore?", pt: "O que está te chamando pro litoral?" },
-        options: [
-            { value: "surf", icon: "🏄", title: { en: "Waves & Adventure", pt: "Ondas e Aventura" }, desc: { en: "I came to ride", pt: "Vim pra surfar" } },
-            { value: "relaxation", icon: "🧘", title: { en: "Peace & Restoration", pt: "Paz e Restauração" }, desc: { en: "Reset my soul", pt: "Resetar minha alma" } },
-            { value: "family", icon: "👨‍👩‍👧", title: { en: "Family Time", pt: "Tempo em Família" }, desc: { en: "Making memories together", pt: "Criando memórias juntos" } },
-            { value: "hidden", icon: "🗺️", title: { en: "Secret Places", pt: "Lugares Secretos" }, desc: { en: "Off the beaten path", pt: "Fora do caminho comum" } },
-            { value: "party", icon: "🎉", title: { en: "Social Scene", pt: "Cena Social" }, desc: { en: "Where the people are", pt: "Onde o povo está" } }
-        ]
-    },
-    {
-        label: { en: "The Journey", pt: "A Jornada" },
-        text: { en: "How much effort to reach paradise?", pt: "Quanto esforço pra chegar no paraíso?" },
-        options: [
-            { value: "drive", icon: "🚗", title: { en: "Drive Right Up", pt: "Chegar de Carro" }, desc: { en: "Beach should be easy", pt: "Praia tem que ser fácil" } },
-            { value: "walk", icon: "🚶", title: { en: "Short Walk", pt: "Caminhada Curta" }, desc: { en: "A little effort, big reward", pt: "Pouco esforço, grande recompensa" } },
-            { value: "hike", icon: "🥾", title: { en: "Trail Adventure", pt: "Aventura de Trilha" }, desc: { en: "The journey IS the destination", pt: "A jornada É o destino" } }
-        ]
-    },
-    {
-        label: { en: "The Dream", pt: "O Sonho" },
-        text: { en: "What matters most when you arrive?", pt: "O que mais importa quando você chega?" },
-        options: [
-            { value: "waves", icon: "🌊", title: { en: "Epic Waves", pt: "Ondas Épicas" }, desc: { en: "Surfable swells", pt: "Ondulações surfáveis" } },
-            { value: "calm", icon: "🪷", title: { en: "Calm Waters", pt: "Águas Calmas" }, desc: { en: "Peaceful swimming", pt: "Banho tranquilo" } },
-            { value: "restaurants", icon: "🍽️", title: { en: "Food & Drinks", pt: "Comida e Bebida" }, desc: { en: "Beachside bites", pt: "Petiscos na praia" } },
-            { value: "nature", icon: "🌴", title: { en: "Pristine Nature", pt: "Natureza Intocada" }, desc: { en: "Untouched beauty", pt: "Beleza preservada" } },
-            { value: "sunset", icon: "🌅", title: { en: "Sunset Views", pt: "Vistas do Pôr do Sol" }, desc: { en: "Golden hour magic", pt: "Magia da hora dourada" } }
-        ]
-    },
-    {
-        label: { en: "The Reality", pt: "A Realidade" },
-        text: { en: "One more thing that would make it perfect?", pt: "Mais uma coisa que deixaria perfeito?" },
-        options: [
-            { value: "infrastructure", icon: "🏪", title: { en: "Good Amenities", pt: "Boa Infraestrutura" }, desc: { en: "Restrooms, showers, rentals", pt: "Banheiros, chuveiros, aluguéis" } },
-            { value: "parking", icon: "🅿️", title: { en: "Easy Parking", pt: "Estacionamento Fácil" }, desc: { en: "No stress arrival", pt: "Chegada sem estresse" } },
-            { value: "dog", icon: "🐕", title: { en: "Dog-Friendly", pt: "Aceita Cachorros" }, desc: { en: "Bringing my buddy", pt: "Trazendo meu parceiro" } },
-            { value: "surprise", icon: "🎲", title: { en: "Surprise Me", pt: "Me Surpreenda" }, desc: { en: "I'm feeling adventurous", pt: "Tô me sentindo aventureiro" } }
-        ]
-    }
-];
-
-// Helper function to calculate best beach match
-function calculateBeachMatch(answers) {
-    let bestMatch = beaches[0];
-    let bestScore = 0;
-
-    beaches.forEach(beach => {
-        let score = 0;
-        if (beach.vibe === answers.vibe) score += 5;
-        if (beach.effort === answers.effort) score += 3;
-        if (beach.priority === answers.priority) score += 4;
-        if (beach.practical === answers.practical) score += 2;
-
-        // Tag bonuses
-        Object.values(answers).forEach(answer => {
-            if (beach.tags.some(tag => tag.toLowerCase().includes(answer.toLowerCase()))) {
-                score += 1;
-            }
-        });
-
-        // Special matching logic
-        if (answers.priority === 'calm' && beach.waves <= 2) score += 2;
-        if (answers.priority === 'waves' && beach.waves >= 4) score += 2;
-        if (answers.practical === 'infrastructure' && beach.infrastructure >= 4) score += 2;
-
-        if (score > bestScore) {
-            bestScore = score;
-            bestMatch = beach;
-        }
-    });
-
-    return bestMatch;
-}

@@ -1,641 +1,601 @@
 // Neighborhood data for "Where to Stay" quiz
+// Prices are rough guides, checked in December 2026. New Year and Carnival cost more.
 const neighborhoods = [
-    // NORTH REGION
+    // NORTH
     {
-        name: "Jurere Internacional",
-        nickname: { en: "Miami Brasileira", pt: "Miami Brasileira" },
-        emoji: "🥂",
-        type: { en: "Luxury Beach Club District", pt: "Distrito de Beach Clubs de Luxo" },
-        region: "North",
+        id: "jurere-internacional",
+        name: "Jurerê Internacional",
+        nickname: { en: "Brazilian Miami", pt: "Miami Brasileira" },
+        type: { en: "Beach Clubs and Big Houses", pt: "Beach Clubs e Casarões" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "The glamour capital of Floripa. Master-planned with Oscar Niemeyer influence, featuring mansions, designer beach clubs, and celebrity sightings. P12, Cafe de la Musique, and Donna transform afternoons into DJ-fueled parties.",
-            pt: "A capital do glamour de Floripa. Planejada com influencia de Oscar Niemeyer, com mansoes, beach clubs de grife e celebridades. P12, Cafe de la Musique e Donna transformam as tardes em festas com DJs."
+            en: "Wide streets, big houses with no walls and a calm sea. In summer the beach clubs run the show: places like P12 bring in big-name DJs and the party starts in the afternoon. Off season, it's almost silent.",
+            pt: "Ruas largas, casarões sem muro e mar calminho. No verão quem manda são os beach clubs: casas como o P12 trazem DJ grande e a festa começa de tarde. Fora de temporada, é quase silêncio."
         },
         bestFor: {
-            en: "Luxury seekers, beach club enthusiasts, celebrities, those wanting to be seen",
-            pt: "Quem busca luxo, amantes de beach clubs, celebridades, quem quer ver e ser visto"
+            en: "People who came to party, groups of friends, couples who want comfort by the sea",
+            pt: "Quem veio pra festa, grupos de amigos, casais que querem conforto perto do mar"
         },
         notIdealFor: {
-            en: "Budget travelers, families seeking quiet, those wanting authentic local culture",
-            pt: "Viajantes economicos, familias que buscam sossego, quem quer cultura local autentica"
+            en: "Tight budgets, surfers, anyone looking for old fishing village Floripa",
+            pt: "Quem tá com o orçamento apertado, surfistas, quem procura a Floripa de vila de pescador"
         },
-        shortTermLow: "R$700-1,500/night",
-        shortTermHigh: "R$1,500-3,000+/night",
-        longTerm: "R$5,000-18,000/month",
-        nearbyBeaches: ["Jurere Beach", "Forte Beach", "Daniela"],
+        shortTermLow: { en: "R$350 to 1,000 a night", pt: "R$ 350 a 1.000 por noite" },
+        shortTermHigh: { en: "R$900 to 3,000 a night", pt: "R$ 900 a 3.000 por noite" },
+        longTerm: { en: "R$6,000 to 20,000 a month", pt: "R$ 6.000 a 20.000 por mês" },
+        nearbyBeaches: ["Jurerê", "Praia do Forte", "Daniela"],
         proTip: {
-            en: "Beach clubs charge entrance (R$80-200+) but include loungers and full service. Book ahead for New Year's and Carnival.",
-            pt: "Beach clubs cobram entrada (R$80-200+) mas incluem espreguicadeiras e servico completo. Reserve com antecedencia pro Ano Novo e Carnaval."
+            en: "P12 tickets start around R$150 and climb fast on big nights. For oysters, Puro Oyster Bar came 50th in Exame's 2026 list of Brazil's best restaurants.",
+            pt: "Ingresso do P12 começa perto de R$ 150 e sobe rápido em noite grande. Pra ostra, o Puro Oyster Bar ficou em 50º na lista 2026 da Exame."
         },
-        tags: ["luxury", "party", "beach clubs", "celebrities", "nightlife"],
+        tags: ["luxury", "party", "beach clubs", "calm waters", "nightlife"],
         personality: "Beach Scene Star",
-        tripType: "party", budget: "luxury", scene: "social", priority: "nightlife"
+        trips: ["party", "beach"],
+        nights: ["lively", "beach"],
+        tripType: "party", budget: ["midrange", "luxury"], scene: "social", priority: "nightlife"
     },
     {
-        name: "Jurere Tradicional",
-        nickname: { en: "Jurere Velha", pt: "Jurere Velha" },
-        emoji: "🏖️",
-        type: { en: "Family-Friendly Value", pt: "Custo-Beneficio pra Familias" },
-        region: "North",
+        id: "jurere-tradicional",
+        name: "Jurerê Tradicional",
+        nickname: { en: "The Original Jurerê", pt: "O Jurerê Original" },
+        type: { en: "Calm Family Beach", pt: "Praia Calma de Família" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "Same gorgeous calm, warm, crystal-clear water as Internacional but at a fraction of the price. Walk through the alamedas (public paths) designed by Oscar Niemeyer. More affordable with authentic local culture.",
-            pt: "A mesma agua calma, quentinha e cristalina do Internacional, mas por uma fracao do preco. Caminhe pelas alamedas projetadas por Oscar Niemeyer. Mais acessivel e com cultura local autentica."
+            en: "Same stretch of beach as Internacional, minus the show. Calm, shallow sea, simple guesthouses and beach houses. Oscar Niemeyer drew the original plan in 1958, with green lanes just for walking.",
+            pt: "É a mesma faixa de praia do Internacional, sem a ostentação. Mar calmo e raso, pousada simples e casa de praia. O Niemeyer desenhou o plano original em 1958, com alamedas só pra pedestre."
         },
         bestFor: {
-            en: "Families with children, couples seeking value, first-time Floripa visitors",
-            pt: "Familias com criancas, casais buscando economia, quem visita Floripa pela primeira vez"
+            en: "Families with kids, couples who like it quiet, first visits to Floripa",
+            pt: "Famílias com crianças, casais que gostam de sossego, primeira vez em Floripa"
         },
         notIdealFor: {
-            en: "Surfers, party-seekers, luxury seekers",
-            pt: "Surfistas, quem busca festa, quem quer luxo"
+            en: "Surfers, night owls",
+            pt: "Surfistas, quem quer balada na porta"
         },
-        shortTermLow: "R$350-550/night",
-        shortTermHigh: "R$550-800/night",
-        longTerm: "R$2,500-5,500/month",
-        nearbyBeaches: ["Jurere Beach", "Forte Beach", "Canasvieiras"],
+        shortTermLow: { en: "R$250 to 500 a night", pt: "R$ 250 a 500 por noite" },
+        shortTermHigh: { en: "R$500 to 1,100 a night", pt: "R$ 500 a 1.100 por noite" },
+        longTerm: { en: "R$3,500 to 8,000 a month", pt: "R$ 3.500 a 8.000 por mês" },
+        nearbyBeaches: ["Jurerê", "Praia do Forte", "Canasvieiras"],
         proTip: {
-            en: "Walk through Oscar Niemeyer's alamedas design. Same beach quality as Internacional without premium prices.",
-            pt: "Caminhe pelas alamedas projetadas por Oscar Niemeyer. Mesma qualidade de praia do Internacional sem pagar caro."
+            en: "Walk to the sea along the alamedas, away from the cars. The São José da Ponta Grossa fort is past Internacional, on the way to Praia do Forte.",
+            pt: "Vá pro mar pelas alamedas, longe dos carros. A Fortaleza de São José da Ponta Grossa fica depois do Internacional, a caminho da Praia do Forte."
         },
-        tags: ["family", "budget-friendly", "calm waters", "local culture"],
+        tags: ["family", "calm waters", "quiet", "walkable"],
         personality: "Smart Beach Lover",
-        tripType: "family", budget: "midrange", scene: "families", priority: "beach"
+        trips: ["beach", "family"],
+        nights: ["quiet", "beach"],
+        tripType: "family", budget: ["midrange"], scene: "families", priority: "beach"
     },
     {
+        id: "canasvieiras",
         name: "Canasvieiras",
-        nickname: { en: "International Hub", pt: "Polo Internacional" },
-        emoji: "🌍",
-        type: { en: "Complete Beach Town", pt: "Cidade Praiana Completa" },
-        region: "North",
+        nickname: { en: "Little Argentina", pt: "Pedacinho da Argentina" },
+        type: { en: "Beach Town with Everything", pt: "Praia com Tudo Perto" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "The north's commercial heart with bilingual services (Portuguese-Spanish), complete infrastructure, and TICAN bus terminal. Calm, turquoise waters ideal for children. Population doubles in summer with Argentine tourists.",
-            pt: "O coracao comercial do norte com servicos bilingues (portugues-espanhol), infraestrutura completa e terminal de onibus TICAN. Aguas calmas e turquesa, ideais pra criancas. A populacao dobra no verao com turistas argentinos."
+            en: "Warm, calm sea and everything on foot: supermarket, pharmacy, restaurants. Argentines have been coming since the 1960s, so in summer the street speaks portuñol. January is packed.",
+            pt: "Mar quentinho e calmo, e tudo a pé: mercado, farmácia, restaurante. Os argentinos vêm desde os anos 60, então no verão a rua fala portunhol. Em janeiro lota."
         },
         bestFor: {
-            en: "Families, budget travelers wanting beach access, Spanish speakers, first-time visitors",
-            pt: "Familias, viajantes economicos que querem praia, quem fala espanhol, primeira visita"
+            en: "Families with small kids, travelers without a car, Spanish speakers, smaller budgets",
+            pt: "Famílias com criança pequena, quem tá sem carro, quem fala espanhol, quem quer gastar menos"
         },
         notIdealFor: {
-            en: "Those seeking exclusivity or quiet beaches, surfers",
-            pt: "Quem busca exclusividade ou praias tranquilas, surfistas"
+            en: "Surfers, anyone who wants an empty beach in January",
+            pt: "Surfistas, quem quer praia vazia em janeiro"
         },
-        shortTermLow: "R$80-300/night",
-        shortTermHigh: "R$300-600/night",
-        longTerm: "R$2,000-4,500/month",
-        nearbyBeaches: ["Canasvieiras Beach", "Jurere", "Cachoeira do Bom Jesus"],
+        shortTermLow: { en: "R$110 to 300 a night", pt: "R$ 110 a 300 por noite" },
+        shortTermHigh: { en: "R$300 to 700 a night", pt: "R$ 300 a 700 por noite" },
+        longTerm: { en: "R$2,500 to 4,500 a month", pt: "R$ 2.500 a 4.500 por mês" },
+        nearbyBeaches: ["Canasvieiras", "Jurerê", "Cachoeira do Bom Jesus"],
         proTip: {
-            en: "TICAN terminal provides best north-island transit connections. 24-hour UPA hospital, banks, pharmacies all available.",
-            pt: "O terminal TICAN tem as melhores conexoes de onibus do norte da ilha. UPA 24 horas, bancos e farmacias disponiveis."
+            en: "No car? Stay near the TICAN bus terminal, the hub for buses in the north. If someone gets sick, UPA Norte is the public urgent care for this side of the island.",
+            pt: "Tá sem carro? Fique perto do TICAN, o terminal de ônibus do norte. Se alguém passar mal, a UPA Norte é o pronto atendimento público da região."
         },
         tags: ["infrastructure", "family", "budget", "international", "calm waters"],
         personality: "Practical Explorer",
-        tripType: "family", budget: "budget", scene: "families", priority: "central"
+        trips: ["beach", "family"],
+        nights: ["lively", "central", "beach"],
+        tripType: "family", budget: ["budget", "midrange"], scene: "families", priority: "central"
     },
     {
+        id: "ingleses",
         name: "Ingleses",
-        nickname: { en: "Self-Sufficient Beach City", pt: "Cidade Praiana Autossuficiente" },
-        emoji: "🏙️",
-        type: { en: "Urban Beach Town", pt: "Cidade Praiana Urbana" },
-        region: "North",
+        nickname: { en: "The Beach That Became a City", pt: "A Praia que Virou Cidade" },
+        type: { en: "Big Beach Neighborhood", pt: "Bairrão de Praia" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "With 4.8km of sand and complete urban infrastructure, Ingleses functions as a mini-city. Southern section has calm family waters, northern end offers surfable waves. Sand dunes for sandboarding nearby.",
-            pt: "Com 4,8km de areia e infraestrutura urbana completa, Ingleses funciona como uma mini-cidade. A parte sul tem aguas calmas pra familias, o norte oferece ondas pra surfar. Dunas pra sandboard pertinho."
+            en: "Almost 5 km of beach and over 46,000 residents, so it works all year round. The south end is calmer and leads to the dunes, where you can sandboard. The north end gets stronger waves.",
+            pt: "Quase 5 km de praia e mais de 46 mil moradores, então funciona o ano todo. O canto sul é mais calmo e dá nas dunas, boas pra sandboard. O norte pega onda mais forte."
         },
         bestFor: {
-            en: "Long-term stays, budget travelers, families wanting infrastructure",
-            pt: "Estadias longas, viajantes economicos, familias que querem infraestrutura"
+            en: "Families, long stays, anyone who wants a beach without paying Jurerê prices",
+            pt: "Famílias, estadias longas, quem quer praia sem pagar preço de Jurerê"
         },
         notIdealFor: {
-            en: "Those seeking boutique experience, nightlife seekers",
-            pt: "Quem busca experiencia boutique, quem quer vida noturna"
+            en: "Quiet village seekers, people who need to be in Centro every day (it's about 30 km)",
+            pt: "Quem procura vila sossegada, quem precisa ir ao Centro todo dia (são uns 30 km)"
         },
-        shortTermLow: "R$80-350/night",
-        shortTermHigh: "R$350-600/night",
-        longTerm: "R$3,000/month average",
-        nearbyBeaches: ["Ingleses Beach", "Santinho", "Mocambique"],
+        shortTermLow: { en: "R$80 to 300 a night", pt: "R$ 80 a 300 por noite" },
+        shortTermHigh: { en: "R$350 to 700 a night", pt: "R$ 350 a 700 por noite" },
+        longTerm: { en: "R$2,000 to 4,000 a month", pt: "R$ 2.000 a 4.000 por mês" },
+        nearbyBeaches: ["Ingleses", "Santinho", "Moçambique"],
         proTip: {
-            en: "Costa Norte Ingleses Hotel is the standout property with tennis, pools, and spa. Most affordable major beach neighborhood.",
-            pt: "O Costa Norte Ingleses Hotel e o destaque com tenis, piscinas e spa. Bairro de praia mais acessivel da ilha."
+            en: "Rent per square meter here runs below the city average. With kids, Costa Norte Ingleses has an indoor pool for rainy days.",
+            pt: "O aluguel por metro quadrado aqui fica abaixo da média da cidade. Com criança, o Costa Norte Ingleses tem piscina coberta pros dias de chuva."
         },
-        tags: ["affordable", "infrastructure", "family", "long-term", "urban"],
+        tags: ["affordable", "infrastructure", "family", "budget", "long-term", "urban"],
         personality: "Value Seeker",
-        tripType: "family", budget: "budget", scene: "families", priority: "beach"
+        trips: ["beach", "family"],
+        nights: ["central", "beach"],
+        tripType: "family", budget: ["budget", "midrange"], scene: "families", priority: "beach"
     },
     {
+        id: "santinho",
         name: "Santinho",
-        nickname: { en: "Resort Destination", pt: "Destino de Resort" },
-        emoji: "🏨",
-        type: { en: "All-Inclusive Paradise", pt: "Paraiso All-Inclusive" },
-        region: "North",
+        nickname: { en: "Resort and Rock Carvings", pt: "Resort e Arte na Pedra" },
+        type: { en: "Resort Beach with Surf", pt: "Praia de Resort e Surf" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "Dominated by the five-star Costao do Santinho Resort, backed by 750,000+ m2 of native forest. Archaeological sites feature prehistoric rock inscriptions (4,000-5,000 years old). White sand and good waves.",
-            pt: "Dominado pelo resort cinco estrelas Costao do Santinho, com mais de 750.000 m2 de mata nativa. Sitios arqueologicos com inscricoes rupestres de 4.000 a 5.000 anos. Areia branca e boas ondas."
+            en: "Open sea, dunes and native forest. The Costão do Santinho resort takes up the south end, with 11 pools and all meals included. Out on the rocks there are carvings more than 5,000 years old.",
+            pt: "Mar aberto, duna e mata nativa. O resort Costão do Santinho ocupa o canto sul, com 11 piscinas e comida incluída. Ali nas pedras tem inscrições rupestres de mais de 5 mil anos."
         },
         bestFor: {
-            en: "Resort seekers, families wanting all-inclusive, nature enthusiasts",
-            pt: "Quem busca resort, familias que querem all-inclusive, amantes da natureza"
+            en: "Families who want a resort, surfers, people who like trails and history",
+            pt: "Famílias que querem resort, surfistas, quem gosta de trilha e história"
         },
         notIdealFor: {
-            en: "Independent travelers, budget seekers, nightlife",
-            pt: "Viajantes independentes, quem busca economia, vida noturna"
+            en: "Small kids in the sea (it's rough), nightlife, people without a car",
+            pt: "Criança pequena no mar (é bravo), vida noturna, quem tá sem carro"
         },
-        shortTermLow: "R$1,200/night",
-        shortTermHigh: "R$2,500+/night",
-        longTerm: { en: "Limited options outside resort", pt: "Poucas opcoes fora do resort" },
-        nearbyBeaches: ["Santinho Beach", "Mocambique", "Ingleses"],
+        shortTermLow: { en: "Resort from about R$1,500 a night for two, all-inclusive. Guesthouses cost far less", pt: "Resort a partir de uns R$ 1.500 por noite o casal, tudo incluído. Pousada sai bem menos" },
+        shortTermHigh: { en: "Resort from about R$2,500 a night for two, over R$3,000 at New Year", pt: "Resort a partir de uns R$ 2.500 por noite o casal, mais de R$ 3.000 no Réveillon" },
+        longTerm: { en: "R$2,500 to 5,000 a month", pt: "R$ 2.500 a 5.000 por mês" },
+        nearbyBeaches: ["Santinho", "Moçambique", "Ingleses"],
         proTip: {
-            en: "Costao do Santinho Resort consistently ranks as Brazil's best beach resort-645 rooms, 11 pools, L'Occitane spa.",
-            pt: "O Costao do Santinho sempre aparece como melhor resort de praia do Brasil - 645 quartos, 11 piscinas, spa L'Occitane."
+            en: "The rock carvings are free to visit, even if you're not a resort guest. For supermarkets and more restaurants, Ingleses is 5 minutes away by car.",
+            pt: "Ver as inscrições nas pedras é de graça, mesmo sem ser hóspede do resort. Pra mercado e mais restaurante, Ingleses fica a 5 minutos de carro."
         },
-        tags: ["resort", "all-inclusive", "nature", "archaeology", "family"],
+        tags: ["resort", "all-inclusive", "nature", "archaeology", "family", "surf"],
         personality: "Resort Retreater",
-        tripType: "beach", budget: "luxury", scene: "families", priority: "beach"
+        trips: ["beach", "family", "surf"],
+        nights: ["quiet", "beach"],
+        tripType: "beach", budget: ["midrange", "luxury"], scene: "families", priority: "beach"
     },
     {
+        id: "praia-brava",
         name: "Praia Brava",
-        nickname: { en: "Surfer's Enclave", pt: "Reduto dos Surfistas" },
-        emoji: "🏄",
-        type: { en: "Upscale Surf District", pt: "Bairro de Surf Sofisticado" },
-        region: "North",
+        nickname: { en: "Surf Up North", pt: "O Surf do Norte" },
+        type: { en: "Upscale Surf Beach", pt: "Praia de Surf Mais Chique" },
+        region: { en: "North", pt: "Norte" },
         description: {
-            en: "Powerful waves, crystal-clear water, and a single access road over a steep hill. The Mirante viewpoint offers spectacular photos. Upscale residential with trendy summer crowd.",
-            pt: "Ondas fortes, agua cristalina e uma unica estrada de acesso por um morro ingreme. O Mirante oferece fotos espetaculares. Residencial de alto padrao com galera descolada no verao."
+            en: "Strong waves, green hills and apartment buildings close to the sand. You come in over a hill, and the lookout at the top shows you the whole beach. Lots of surfers and young people in summer.",
+            pt: "Onda forte, morro verde e prédio perto da areia. Você chega por cima do morro, e o mirante lá no alto mostra a praia inteira. No verão enche de surfista e gente nova."
         },
         bestFor: {
-            en: "Surfers, wealthy vacationers seeking exclusivity, paragliding enthusiasts",
-            pt: "Surfistas, turistas com grana buscando exclusividade, amantes de parapente"
+            en: "Surfers, couples, groups of friends with a car, people who want to try paragliding",
+            pt: "Surfistas, casais, grupos de amigos com carro, quem quer voar de parapente"
         },
         notIdealFor: {
-            en: "Families with small children, anyone without a car, budget travelers",
-            pt: "Familias com criancas pequenas, quem nao tem carro, viajantes economicos"
+            en: "Small kids (the sea is rough), tight budgets, anyone without a car",
+            pt: "Criança pequena (o mar é bravo), orçamento apertado, quem tá sem carro"
         },
-        shortTermLow: "R$300-600/night",
-        shortTermHigh: "R$600-1,200/night",
-        longTerm: "R$3,500-12,000/month",
-        nearbyBeaches: ["Praia Brava", "Lagoinha do Norte"],
+        shortTermLow: { en: "R$250 to 500 a night", pt: "R$ 250 a 500 por noite" },
+        shortTermHigh: { en: "R$600 to 1,500 a night", pt: "R$ 600 a 1.500 por noite" },
+        longTerm: { en: "R$3,500 to 12,000 a month", pt: "R$ 3.500 a 12.000 por mês" },
+        nearbyBeaches: ["Praia Brava", "Lagoinha do Norte", "Ponta das Canas"],
         proTip: {
-            en: "Single access road creates traffic nightmares in summer-arrive early. The mirante photo op is mandatory!",
-            pt: "A unica estrada de acesso vira pesadelo no verao - chegue cedo. A foto no mirante e obrigatoria!"
+            en: "In summer the road back over the hill jams at the end of the day, so leave early or stay for dinner. The best waves come in winter.",
+            pt: "No verão a volta pelo morro trava no fim do dia: saia cedo ou fique pra jantar. As melhores ondas vêm no inverno."
         },
-        tags: ["surf", "upscale", "exclusive", "views", "young adults"],
+        tags: ["surf", "upscale", "views", "paragliding", "young adults"],
         personality: "Wave Chaser",
-        tripType: "surf", budget: "midrange", scene: "social", priority: "beach"
+        trips: ["surf", "beach"],
+        nights: ["quiet", "beach"],
+        tripType: "surf", budget: ["midrange", "luxury"], scene: "social", priority: "beach"
     },
 
-    // EAST REGION
+    // EAST
     {
-        name: "Lagoa da Conceicao",
-        nickname: { en: "Beating Heart of Floripa", pt: "Coracao Pulsante de Floripa" },
-        emoji: "🎭",
-        type: { en: "Bohemian Digital Nomad Hub", pt: "Polo Boemio de Nomades Digitais" },
-        region: "East",
+        id: "lagoa-da-conceicao",
+        name: "Lagoa da Conceição",
+        nickname: { en: "The Island's Meeting Point", pt: "O Ponto de Encontro da Ilha" },
+        type: { en: "Bars, Laptops and Surf Nearby", pt: "Bar, Notebook e Surf Perto" },
+        region: { en: "East", pt: "Leste" },
         description: {
-            en: "THE primary digital nomad hub. Bohemian village around a stunning 20km2 lagoon with cafes, coworking, nightlife, and Brazil's best surf beaches nearby. Centrinho concentrates restaurants and bars along the waterfront.",
-            pt: "O PRINCIPAL polo de nomades digitais. Vila boemia ao redor de uma lagoa deslumbrante de 20km2, com cafes, coworkings, vida noturna e as melhores praias de surf do Brasil pertinho. O Centrinho concentra restaurantes e bares na beira da lagoa."
+            en: "Bars, sushi, live music and people with laptops, all around a lagoon full of sails. The Centrinho is where the night happens. Joaquina and Praia Mole are about 3 km away.",
+            pt: "Bar, sushi, música ao vivo e gente de notebook, tudo em volta de uma lagoa cheia de vela. A noite acontece no Centrinho. Joaquina e Praia Mole ficam a uns 3 km."
         },
         bestFor: {
-            en: "Digital nomads, young travelers, party-goers, water sports enthusiasts, surfers, foodies",
-            pt: "Nomades digitais, jovens viajantes, festeiros, amantes de esportes aquaticos, surfistas, gastronomos"
+            en: "Digital nomads, surfers, solo travelers, people who like going out on foot at night",
+            pt: "Nômades digitais, surfistas, quem viaja sozinho, quem gosta de sair a pé de noite"
         },
         notIdealFor: {
-            en: "Families seeking quiet, those needing direct ocean beach, light sleepers",
-            pt: "Familias buscando sossego, quem precisa de praia de mar, quem tem sono leve"
+            en: "Light sleepers, anyone who wants the ocean at the door",
+            pt: "Quem tem sono leve, quem quer o mar na porta"
         },
-        shortTermLow: "R$50-200/night",
-        shortTermHigh: "R$400-1,500/night",
-        longTerm: "R$1,790-4,650/month",
-        nearbyBeaches: ["Praia Mole (5km)", "Joaquina (5km)", "Galheta (5km + trail)"],
+        shortTermLow: { en: "R$100 to 400 a night", pt: "R$ 100 a 400 por noite" },
+        shortTermHigh: { en: "R$250 to 1,000 a night", pt: "R$ 250 a 1.000 por noite" },
+        longTerm: { en: "R$3,500 to 7,500 a month", pt: "R$ 3.500 a 7.500 por mês" },
+        nearbyBeaches: ["Praia Mole", "Joaquina", "Galheta"],
         proTip: {
-            en: "Traffic brutal Dec-Feb-15 min becomes 60-90 min. Multiple coworking spaces: Impact Hub, Village, Sandbox.",
-            pt: "Transito brutal de dez a fev - 15 min viram 60-90 min. Varios coworkings: Impact Hub, Village, Sandbox."
+            en: "The new bridge opened in 2025 and helped a little, but summer weekends still jam. Go to the beach before 9 am or leave the car at home.",
+            pt: "A ponte nova abriu em 2025 e ajudou um pouco, mas fim de semana de verão ainda trava. Vá pra praia antes das 9h ou deixe o carro em casa."
         },
-        coworking: { en: "We Cowork It Out, Sandbox, Impact Hub, Village Coworking", pt: "We Cowork It Out, Sandbox, Impact Hub, Village Coworking" },
-        internet: { en: "Excellent-50-100 Mbps typical, fiber widely available", pt: "Excelente - 50-100 Mbps tipico, fibra disponivel em toda parte" },
-        tags: ["digital nomad", "nightlife", "bohemian", "coworking", "water sports"],
+        coworking: { en: "Casa Maré, a coliving with coworking. Ask about day passes first", pt: "Casa Maré, coliving com coworking. Pergunte antes se tem diária avulsa" },
+        internet: { en: "Ask your host for a speed test before you book", pt: "Peça um teste de velocidade pro anfitrião antes de fechar" },
+        tags: ["digital nomad", "nightlife", "bohemian", "coworking", "water sports", "surf"],
         personality: "Digital Nomad Pioneer",
-        tripType: "remote", budget: "midrange", scene: "social", priority: "nightlife"
+        trips: ["remote", "party", "surf"],
+        nights: ["lively", "central"],
+        tripType: "remote", budget: ["budget", "midrange", "luxury"], scene: "social", priority: "nightlife"
     },
     {
+        id: "barra-da-lagoa",
         name: "Barra da Lagoa",
-        nickname: { en: "Surf Village Haven", pt: "Refugio da Vila de Surf" },
-        emoji: "🐢",
-        type: { en: "Traditional Fishing Village", pt: "Vila de Pescadores Tradicional" },
-        region: "East",
+        nickname: { en: "Learn to Surf Here", pt: "Aqui se Aprende a Surfar" },
+        type: { en: "Fishing Village with Surf Schools", pt: "Vila de Pescador com Escola de Surf" },
+        region: { en: "East", pt: "Leste" },
         description: {
-            en: "Where the lagoon meets the Atlantic through a picturesque channel. Functioning fishing community, surf schools, and colivings. Projeto TAMAR turtle conservation center. Quieter than Lagoa.",
-            pt: "Onde a lagoa encontra o Atlantico por um canal pitoresco. Comunidade de pescadores ativa, escolas de surf e colivings. Centro de conservacao de tartarugas Projeto TAMAR. Mais tranquilo que a Lagoa."
+            en: "Here the lagoon meets the sea through a channel full of fishing boats. The waves are gentle, so it's full of surf schools. There are hostels, colivings and Projeto Tamar, with its sea turtles.",
+            pt: "Aqui a lagoa encontra o mar por um canal cheio de barco de pesca. A onda é mansa, por isso tem tanta escolinha de surf. Tem hostel, coliving e o Projeto Tamar, com as tartarugas."
         },
         bestFor: {
-            en: "Beginner surfers, nature lovers, families, budget travelers, digital nomads seeking tranquility",
-            pt: "Surfistas iniciantes, amantes da natureza, familias, viajantes economicos, nomades digitais buscando tranquilidade"
+            en: "Beginner surfers, solo travelers, families, remote workers who like a small place",
+            pt: "Surfistas iniciantes, quem viaja sozinho, famílias, quem trabalha remoto e gosta de lugar pequeno"
         },
         notIdealFor: {
-            en: "Nightlife seekers (must travel to Lagoa), those without transport",
-            pt: "Quem busca vida noturna (precisa ir ate a Lagoa), quem nao tem transporte"
+            en: "Nightlife (that's in Lagoa), experienced surfers after big waves",
+            pt: "Quem quer balada (fica na Lagoa), surfista experiente atrás de onda grande"
         },
-        shortTermLow: "R$45-150/night",
-        shortTermHigh: "R$150-400/night",
-        longTerm: "R$1,800-3,500/month",
-        nearbyBeaches: ["Barra da Lagoa", "Mocambique (11km)", "Prainha"],
+        shortTermLow: { en: "R$110 to 350 a night", pt: "R$ 110 a 350 por noite" },
+        shortTermHigh: { en: "R$250 to 700 a night", pt: "R$ 250 a 700 por noite" },
+        longTerm: { en: "R$2,500 to 5,000 a month", pt: "R$ 2.500 a 5.000 por mês" },
+        nearbyBeaches: ["Barra da Lagoa", "Prainha", "Moçambique"],
         proTip: {
-            en: "Sea Wolf Surf Hostel for authentic experience. Nomadico and Rosemary colivings have fiber WiFi. 20-30% cheaper than Lagoa.",
-            pt: "Sea Wolf Surf Hostel pra experiencia autentica. Nomadico e Rosemary colivings tem WiFi fibra. 20-30% mais barato que a Lagoa."
+            en: "Sea Wolf has a hostel and surf lessons in the village. Check Tamar's opening days before you go, because they change with the season.",
+            pt: "O Sea Wolf tem hostel e aula de surf na vila. Confira os dias do Tamar antes de ir, porque mudam conforme a época."
         },
-        coworking: { en: "Coliving spaces with work areas", pt: "Colivings com areas de trabalho" },
-        internet: { en: "Good fiber available", pt: "Boa fibra disponivel" },
-        tags: ["surf", "beginner friendly", "fishing village", "turtles", "budget"],
+        coworking: { en: "Nômades Adventure Hostel & Coworking", pt: "Nômades Adventure Hostel & Coworking" },
+        internet: { en: "Ask your host for a speed test before you book", pt: "Peça um teste de velocidade pro anfitrião antes de fechar" },
+        tags: ["surf", "beginner friendly", "fishing village", "turtles", "budget", "family"],
         personality: "Surf Village Seeker",
-        tripType: "surf", budget: "budget", scene: "solo", priority: "beach"
+        trips: ["surf", "beach", "family", "remote"],
+        nights: ["quiet", "beach"],
+        tripType: "surf", budget: ["budget", "midrange"], scene: "solo", priority: "beach"
     },
 
-    // SOUTH REGION
+    // SOUTH
     {
+        id: "campeche",
         name: "Campeche",
-        nickname: { en: "Digital Nomad Alternative", pt: "Alternativa pros Nomades Digitais" },
-        emoji: "🐋",
-        type: { en: "Bohemian Surf Culture", pt: "Cultura de Surf Boemia" },
-        region: "South",
+        nickname: { en: "Surf Before Work", pt: "Surf Antes do Trabalho" },
+        type: { en: "Laid-back Surf Neighborhood", pt: "Bairro de Surf Tranquilo" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "Quieter alternative to Lagoa with the island's most complete southern infrastructure. Only 7km from airport-closest beach neighborhood. Growing expat community, excellent surf, whale watching July-August.",
-            pt: "Alternativa mais tranquila a Lagoa com a infraestrutura mais completa do sul da ilha. So 7km do aeroporto - bairro de praia mais proximo. Comunidade de expats crescendo, surf excelente, avistamento de baleias em julho-agosto."
+            en: "A real neighborhood with 31,000 people, a bike lane and shops all along Avenida Pequeno Príncipe. The beach is long and the waves are good. The airport is about 10 km away.",
+            pt: "Bairro de verdade, com 31 mil moradores, ciclovia e comércio na Avenida Pequeno Príncipe inteira. A praia é comprida e a onda é boa. O aeroporto fica a uns 10 km."
         },
         bestFor: {
-            en: "Surfers, digital nomads seeking Lagoa alternative, young professionals, beach lifestyle with infrastructure",
-            pt: "Surfistas, nomades digitais buscando alternativa a Lagoa, jovens profissionais, estilo de vida praiano com infraestrutura"
+            en: "Surfers, remote workers who want calm, stays of a month or more",
+            pt: "Surfistas, quem trabalha remoto e quer calma, estadias de um mês ou mais"
         },
         notIdealFor: {
-            en: "Those wanting warm calm water, nightlife seekers",
-            pt: "Quem quer agua calma e quentinha, quem busca vida noturna"
+            en: "Kids in the sea (it gets deep fast), nightlife",
+            pt: "Criança no mar (afunda rápido), quem quer balada"
         },
-        shortTermLow: "R$80-375/night",
-        shortTermHigh: "R$375-700/night",
-        longTerm: "R$3,700-6,500/month",
-        nearbyBeaches: ["Campeche Beach", "Morro das Pedras", "Armacao"],
+        shortTermLow: { en: "R$150 to 400 a night", pt: "R$ 150 a 400 por noite" },
+        shortTermHigh: { en: "R$350 to 800 a night", pt: "R$ 350 a 800 por noite" },
+        longTerm: { en: "R$3,500 to 7,000 a month", pt: "R$ 3.500 a 7.000 por mês" },
+        nearbyBeaches: ["Campeche", "Morro das Pedras", "Joaquina"],
         proTip: {
-            en: "Airport proximity (15-20 min) is unbeatable. Watch for whales from shore during winter! Zen Telecom offers up to 1000 Mbps fiber.",
-            pt: "Proximidade do aeroporto (15-20 min) e imbativel. Observe baleias da praia no inverno! Zen Telecom oferece fibra de ate 1000 Mbps."
+            en: "From July to November, keep an eye on the sea: southern right whales pass by with their calves. Morro das Pedras is a good place to look.",
+            pt: "De julho a novembro, fique de olho no mar: a baleia franca passa por aqui com filhote. O Morro das Pedras é um bom lugar pra procurar."
         },
-        coworking: { en: "Limited locally; 20-min drive to Lagoa spaces", pt: "Limitado localmente; 20 min de carro ate os espacos da Lagoa" },
-        internet: { en: "Good fiber up to 1000 Mbps (Zen Telecom)", pt: "Boa fibra ate 1000 Mbps (Zen Telecom)" },
+        coworking: { en: "Mahalo Coworking, with day passes", pt: "Mahalo Coworking, com diária avulsa" },
+        internet: { en: "Ask your host for a speed test before you book", pt: "Peça um teste de velocidade pro anfitrião antes de fechar" },
         tags: ["surf", "digital nomad", "whales", "airport proximity", "quiet"],
         personality: "Surf & Work Seeker",
-        tripType: "remote", budget: "midrange", scene: "solo", priority: "quiet"
+        trips: ["surf", "remote", "beach"],
+        nights: ["quiet", "beach"],
+        tripType: "remote", budget: ["budget", "midrange"], scene: "solo", priority: "quiet"
     },
     {
-        name: "Armacao",
-        nickname: { en: "Gateway to Paradise", pt: "Portal pro Paraiso" },
-        emoji: "⛪",
-        type: { en: "Historic Fishing Village", pt: "Vila de Pescadores Historica" },
-        region: "South",
+        id: "armacao",
+        name: "Armação",
+        nickname: { en: "Boats to Ilha do Campeche", pt: "O Porto da Ilha do Campeche" },
+        type: { en: "Historic Fishing Village", pt: "Vila de Pescadores Histórica" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "Traditional fishing village and departure point for Ilha do Campeche (the 'Brazilian Caribbean'). Historic 1772 Santa Ana church from whaling era. Gateway to Matadeiro beach and legendary Lagoinha do Leste trail.",
-            pt: "Vila de pescadores tradicional e ponto de partida pra Ilha do Campeche (o 'Caribe Brasileiro'). Igreja historica de Santa Ana de 1772, da era baleeira. Portal pra praia do Matadeiro e a lendaria trilha da Lagoinha do Leste."
+            en: "A fishing village with a church from 1772, from the whaling days. The south corner has calm, shallow sea; the north gets waves. Boats to Ilha do Campeche leave from here, and Matadeiro is a short walk.",
+            pt: "Vila de pescador com igreja de 1772, do tempo da caça à baleia. O canto sul tem mar calmo e raso; o norte pega onda. Daqui sai o barco pra Ilha do Campeche, e o Matadeiro é logo ali a pé."
         },
         bestFor: {
-            en: "Hikers, nature photographers, experienced surfers, those seeking authentic atmosphere",
-            pt: "Trilheiros, fotografos de natureza, surfistas experientes, quem busca atmosfera autentica"
+            en: "Hikers, families who stay in the south corner, surfers, people who like a village pace",
+            pt: "Trilheiros, famílias que ficam no canto sul, surfistas, quem gosta de ritmo de vila"
         },
         notIdealFor: {
-            en: "Families with children (beach conditions), infrastructure-dependent travelers",
-            pt: "Familias com criancas (condicoes da praia), viajantes que dependem de infraestrutura"
+            en: "Nightlife, anyone who needs a big supermarket or a bank next door",
+            pt: "Vida noturna, quem precisa de mercado grande ou banco do lado"
         },
-        shortTermLow: "R$365-620/night",
-        shortTermHigh: "R$620-1,000/night",
-        longTerm: { en: "Limited-primarily seasonal rentals", pt: "Limitado - principalmente alugueis de temporada" },
-        nearbyBeaches: ["Armacao", "Matadeiro (1.3km walk)", "Lagoinha do Leste (4km trail)"],
+        shortTermLow: { en: "R$200 to 450 a night", pt: "R$ 200 a 450 por noite" },
+        shortTermHigh: { en: "R$400 to 900 a night", pt: "R$ 400 a 900 por noite" },
+        longTerm: { en: "Few options, mostly seasonal rentals", pt: "Poucas opções, quase tudo aluguel de temporada" },
+        nearbyBeaches: ["Armação", "Matadeiro", "Lagoinha do Leste"],
         proTip: {
-            en: "Book Ilha do Campeche boat trips early in summer. The church and Ilha das Campanhas viewpoint are worth visiting.",
-            pt: "Reserve os passeios de barco pra Ilha do Campeche cedo no verao. A igreja e o mirante da Ilha das Campanhas valem a visita."
+            en: "Ilha do Campeche takes only 800 people a day. Book the boat early, get the city's online permit and set aside R$35 for the entry fee.",
+            pt: "A Ilha do Campeche só recebe 800 pessoas por dia. Reserve o barco cedo, emita o bilhete no site da Prefeitura e separe R$ 35 pra taxa."
         },
-        tags: ["historic", "trails", "authentic", "nature", "photography"],
+        tags: ["historic", "trails", "nature", "family", "surf", "photography"],
         personality: "Trail Explorer",
-        tripType: "beach", budget: "midrange", scene: "couples", priority: "quiet"
+        trips: ["beach", "family", "surf"],
+        nights: ["quiet", "beach"],
+        tripType: "beach", budget: ["midrange"], scene: "couples", priority: "quiet"
     },
     {
-        name: "Pantano do Sul",
-        nickname: { en: "Aldeia dos Pescadores", pt: "Aldeia dos Pescadores" },
-        emoji: "🦐",
-        type: { en: "Authentic Fishing Culture", pt: "Cultura de Pesca Autentica" },
-        region: "South",
+        id: "pantano-do-sul",
+        name: "Pântano do Sul",
+        nickname: { en: "Fried Fish, Feet in the Sand", pt: "Peixe Frito e Pé na Areia" },
+        type: { en: "Working Fishing Village", pt: "Vila de Pescador na Ativa" },
+        region: { en: "South", pt: "Sul" },
         description: {
-            en: "The southernmost tip preserves manezinho culture-local accent intact, artisan fishermen, legendary seafood. Bar do Arante has walls covered in visitor messages, fresh fish never frozen. Electricity only arrived 1968.",
-            pt: "A ponta mais ao sul preserva a cultura manezinha - sotaque local intacto, pescadores artesanais, frutos do mar lendarios. O Bar do Arante tem paredes cobertas de recados de visitantes, peixe fresco nunca congelado. Luz eletrica so chegou em 1968."
+            en: "Boats on the sand, fish on the table and a strong local accent. Bar do Arante opened in 1958, and its walls are covered in notes from visitors, a habit campers started in the 1970s.",
+            pt: "Barco na areia, peixe na mesa e sotaque manezinho. O Bar do Arante abriu em 1958 e tem as paredes cobertas de bilhetinhos, mania que começou com os campistas nos anos 70."
         },
         bestFor: {
-            en: "Authentic experience seekers, seafood lovers, hikers, cultural enthusiasts, families (calm beach section)",
-            pt: "Quem busca experiencia autentica, amantes de frutos do mar, trilheiros, entusiastas culturais, familias (trecho calmo da praia)"
+            en: "Seafood lovers, hikers, couples and families who want peace and quiet",
+            pt: "Quem ama frutos do mar, trilheiros, casais e famílias que querem sossego"
         },
         notIdealFor: {
-            en: "Those needing infrastructure, nightlife, frequent transport",
-            pt: "Quem precisa de infraestrutura, vida noturna, transporte frequente"
+            en: "Nightlife, people without a car, anyone in a hurry (it's far from everything)",
+            pt: "Vida noturna, quem tá sem carro, quem tem pressa (é longe de tudo)"
         },
-        shortTermLow: "R$200-400/night",
-        shortTermHigh: "R$400-700/night",
-        longTerm: { en: "Very limited-contact locals", pt: "Muito limitado - fale com os locais" },
-        nearbyBeaches: ["Pantano do Sul", "Acores", "Lagoinha do Leste (2.2km trail)"],
+        shortTermLow: { en: "R$200 to 400 a night", pt: "R$ 200 a 400 por noite" },
+        shortTermHigh: { en: "R$400 to 700 a night", pt: "R$ 400 a 700 por noite" },
+        longTerm: { en: "R$3,000 to 5,500 a month", pt: "R$ 3.000 a 5.500 por mês" },
+        nearbyBeaches: ["Pântano do Sul", "Açores", "Lagoinha do Leste"],
         proTip: {
-            en: "Must try: sequencia de camarao, tainha grelhada at Bar do Arante. Shorter Lagoinha do Leste trail (50-60 min) starts here.",
-            pt: "Tem que provar: sequencia de camarao, tainha grelhada no Bar do Arante. A trilha mais curta pra Lagoinha do Leste (50-60 min) comeca aqui."
+            en: "The shortest trail to Lagoinha do Leste starts here: just over 2 km, steep, 1 to 1.5 hours each way. Then have fish with pirão at Arante.",
+            pt: "A trilha mais curta pra Lagoinha do Leste sai daqui: pouco mais de 2 km, íngreme, 1h a 1h30 só de ida. Na volta, peixe com pirão no Arante."
         },
-        tags: ["authentic", "seafood", "fishing village", "cultural", "trails"],
+        tags: ["seafood", "fishing village", "cultural", "trails", "family"],
         personality: "Culture & Cuisine Seeker",
-        tripType: "beach", budget: "budget", scene: "couples", priority: "quiet"
+        trips: ["beach", "family"],
+        nights: ["quiet", "beach"],
+        tripType: "beach", budget: ["midrange"], scene: "couples", priority: "quiet"
     },
     {
-        name: "Ribeirao da Ilha",
-        nickname: { en: "Oyster Capital", pt: "Capital da Ostra" },
-        emoji: "🦪",
-        type: { en: "Gastronomic Heritage", pt: "Patrimonio Gastronomico" },
-        region: "South",
+        id: "ribeirao-da-ilha",
+        name: "Ribeirão da Ilha",
+        nickname: { en: "Oyster Village", pt: "Terra da Ostra" },
+        type: { en: "Azorean Village for a Long Lunch", pt: "Vila Açoriana pra Almoçar sem Pressa" },
+        region: { en: "South Bay", pt: "Baía Sul" },
         description: {
-            en: "Brazil's largest oyster producer (98% of national production) with 18th-century Azorean architecture perfectly preserved. Not a beach destination-a gastronomic pilgrimage with famous sunset views.",
-            pt: "Maior produtor de ostras do Brasil (98% da producao nacional) com arquitetura acoriana do seculo XVIII perfeitamente preservada. Nao e destino de praia - e uma peregrinacao gastronomica com por do sol famoso."
+            en: "Colorful Azorean houses, a little square with a church and restaurants over the water. Floripa grows about 90% of Brazil's oysters, and most of the city's come from here. Come for lunch, stay for the sunset.",
+            pt: "Casinhas açorianas coloridas, pracinha com igreja e restaurante em cima da água. Floripa cria cerca de 90% das ostras do Brasil, e a maior parte sai daqui. Venha almoçar e fique pro pôr do sol."
         },
         bestFor: {
-            en: "Food lovers (especially oyster enthusiasts), history buffs, sunset photographers",
-            pt: "Amantes da gastronomia (especialmente de ostras), apaixonados por historia, fotografos de por do sol"
+            en: "Oyster lovers, couples, people who like old towns and slow afternoons",
+            pt: "Quem ama ostra, casais, quem gosta de cidade antiga e tarde sem pressa"
         },
         notIdealFor: {
-            en: "Beach vacations, long-term stays, swimmers",
-            pt: "Ferias de praia, estadias longas, banhistas"
+            en: "Beach holidays (the bay isn't great for swimming), nightlife, people without a car",
+            pt: "Férias de praia (a baía não é boa pra banho), vida noturna, quem tá sem carro"
         },
-        shortTermLow: { en: "Day trip recommended", pt: "Recomendado como passeio de um dia" },
-        shortTermHigh: { en: "Limited pousadas R$300-600/night", pt: "Poucas pousadas R$300-600/noite" },
-        longTerm: { en: "Not recommended", pt: "Nao recomendado" },
-        nearbyBeaches: ["Bay beaches (narrow, not for swimming)", "Naufragados (combine trip)"],
+        shortTermLow: { en: "Few guesthouses, R$250 to 500 a night", pt: "Poucas pousadas, R$ 250 a 500 por noite" },
+        shortTermHigh: { en: "Few guesthouses, R$350 to 700 a night", pt: "Poucas pousadas, R$ 350 a 700 por noite" },
+        longTerm: { en: "Few options, around R$2,500 to 4,500 a month", pt: "Poucas opções, uns R$ 2.500 a 4.500 por mês" },
+        nearbyBeaches: ["Praia do Ribeirão", "Naufragados"],
         proTip: {
-            en: "Ostradamus is among Brazil's 100 best restaurants. October Oyster Festival is spectacular. Visit oyster farms!",
-            pt: "O Ostradamus esta entre os 100 melhores restaurantes do Brasil. A Festa da Ostra em outubro e espetacular. Visite as fazendas de ostras!"
+            en: "2026 was rough: some farms lost up to 90% of their oysters. Call Ostradamus, open since 1998, before you go. October's Fenaostra is in Centro, not here.",
+            pt: "2026 foi difícil: teve fazenda que perdeu até 90% das ostras. Ligue pro Ostradamus, aberto desde 1998, antes de ir. A Fenaostra, em outubro, é no Centro."
         },
         tags: ["gastronomy", "oysters", "historic", "sunset", "Azorean"],
         personality: "Gastronomy Pilgrim",
-        tripType: "beach", budget: "midrange", scene: "couples", priority: "nightlife"
+        trips: [],
+        nights: ["quiet"],
+        tripType: null, budget: ["midrange"], scene: "couples", priority: "quiet"
     },
 
-    // CENTRAL URBAN
+    // CENTER
     {
+        id: "centro",
         name: "Centro",
-        nickname: { en: "Transportation Hub", pt: "Centro de Transporte" },
-        emoji: "🚌",
-        type: { en: "Urban Commercial Center", pt: "Centro Comercial Urbano" },
-        region: "Central",
+        nickname: { en: "Where the Buses Meet", pt: "Onde os Ônibus se Encontram" },
+        type: { en: "City Center", pt: "Centro da Cidade" },
+        region: { en: "Center", pt: "Centro" },
         description: {
-            en: "The island's best public transit (TICEN terminal connects everywhere), hospitals, government offices, and historic Mercado Publico. Not a vacation base-but for business or budget stays, it works.",
-            pt: "O melhor transporte publico da ilha (terminal TICEN conecta tudo), hospitais, reparticoes publicas e o historico Mercado Publico. Nao e base de ferias - mas pra negocios ou estadia economica, funciona."
+            en: "Old Floripa: the Mercado Público, the square, bars on the east side and buses to the whole island from TICEN. There's no beach for swimming, but it's the easiest base without a car.",
+            pt: "A Floripa antiga: Mercado Público, a praça, os bares do lado leste e ônibus pra ilha toda saindo do TICEN. Não tem praia pra banho, mas é a base mais fácil pra quem tá sem carro."
         },
         bestFor: {
-            en: "Business travelers, students, budget-conscious residents needing transit",
-            pt: "Viajantes a negocios, estudantes, moradores economicos que precisam de transporte"
+            en: "Work trips, short stays, travelers without a car, people who like city life",
+            pt: "Viagem de trabalho, estadia curta, quem tá sem carro, quem gosta de cidade"
         },
         notIdealFor: {
-            en: "Beach vacationers, families, those seeking quiet",
-            pt: "Turistas de praia, familias, quem busca sossego"
+            en: "Beach holidays, families who want space to run around",
+            pt: "Férias de praia, famílias que querem espaço pra correr"
         },
-        shortTermLow: "R$25-200/night",
-        shortTermHigh: "R$400-600/night",
-        longTerm: "R$1,500-3,500/month",
-        nearbyBeaches: ["Beira Mar (not for swimming)", "Day trips to all beaches"],
+        shortTermLow: { en: "R$100 to 350 a night", pt: "R$ 100 a 350 por noite" },
+        shortTermHigh: { en: "R$200 to 700 a night", pt: "R$ 200 a 700 por noite" },
+        longTerm: { en: "R$2,500 to 5,000 a month", pt: "R$ 2.500 a 5.000 por mês" },
+        nearbyBeaches: ["Beira-Mar Norte"],
         proTip: {
-            en: "TICEN terminal connects to all island regions. Exercise caution near bus terminal after dark. 20-40% cheaper than beaches.",
-            pt: "O terminal TICEN conecta todas as regioes da ilha. Tenha cuidado perto da rodoviaria a noite. 20-40% mais barato que as praias."
+            en: "It's the neighborhood with the most police reports in the city, and the streets empty out when the shops close. At night, watch your phone and take a car.",
+            pt: "É o bairro com mais ocorrências policiais da cidade, e a rua esvazia quando o comércio fecha. De noite, cuide do celular e volte de carro de app."
         },
+        coworking: { en: "Impact Hub, on Rua Hermann Blumenau", pt: "Impact Hub, na Rua Hermann Blumenau" },
+        internet: { en: "Ask your host for a speed test before you book", pt: "Peça um teste de velocidade pro anfitrião antes de fechar" },
         tags: ["urban", "transit hub", "budget", "business", "central"],
         personality: "Urban Practical",
-        tripType: "remote", budget: "budget", scene: "solo", priority: "central"
+        trips: ["remote"],
+        nights: ["central", "lively"],
+        tripType: "remote", budget: ["budget", "midrange"], scene: "solo", priority: "central"
     },
     {
+        id: "trindade",
         name: "Trindade",
-        nickname: { en: "University District", pt: "Bairro Universitario" },
-        emoji: "🎓",
-        type: { en: "Student Quarter", pt: "Bairro Estudantil" },
-        region: "Central",
+        nickname: { en: "The Student Neighborhood", pt: "O Bairro da UFSC" },
+        type: { en: "University Neighborhood", pt: "Bairro Universitário" },
+        region: { en: "Center", pt: "Centro" },
         description: {
-            en: "Home to UFSC (Federal University of Santa Catarina), buzzing with young energy, affordable eateries, and the best budget long-term rentals on the island. Vibrant bar scene along Rua Lauro Linhares.",
-            pt: "Lar da UFSC (Universidade Federal de Santa Catarina), vibrando com energia jovem, restaurantes acessiveis e os melhores alugueis de longo prazo da ilha. Cena de bares animada na Rua Lauro Linhares."
+            en: "The federal university, UFSC, sets the pace here. Rua Lauro Linhares has cheap lunches, bars and noise until late. It's lively during term and calmer in the summer break.",
+            pt: "Quem dá o ritmo aqui é a UFSC. A Rua Lauro Linhares tem almoço barato, bar e barulho até tarde. No semestre ferve, nas férias de verão acalma."
         },
         bestFor: {
-            en: "Students, young professionals, budget-conscious digital nomads",
-            pt: "Estudantes, jovens profissionais, nomades digitais economicos"
+            en: "Students, young professionals, remote workers who want city life",
+            pt: "Estudantes, quem tá começando a carreira, quem trabalha remoto e quer cidade"
         },
         notIdealFor: {
-            en: "Families, beach seekers, those wanting quiet",
-            pt: "Familias, quem busca praia, quem quer sossego"
+            en: "Beach holidays, light sleepers, families looking for quiet",
+            pt: "Férias de praia, quem tem sono leve, famílias que querem sossego"
         },
-        shortTermLow: "R$50-150/night",
-        shortTermHigh: "R$150-300/night",
-        longTerm: "R$1,200-3,000/month (best value on island)",
-        nearbyBeaches: ["Day trips-20-30 min to east beaches"],
+        shortTermLow: { en: "R$100 to 250 a night", pt: "R$ 100 a 250 por noite" },
+        shortTermHigh: { en: "R$150 to 350 a night", pt: "R$ 150 a 350 por noite" },
+        longTerm: { en: "R$2,000 to 4,000 a month", pt: "R$ 2.000 a 4.000 por mês" },
+        nearbyBeaches: ["Praia Mole", "Joaquina"],
         proTip: {
-            en: "Best value on island for long-term rentals. Hospital Universitario, Shopping Villa Romana nearby. Great nightlife.",
-            pt: "Melhor custo-beneficio da ilha pra alugueis de longo prazo. Hospital Universitario, Shopping Villa Romana pertinho. Otima vida noturna."
+            en: "Rent isn't as cheap as people say: per square meter it's the third highest in the city. To save money, look for a room in a shared place near UFSC.",
+            pt: "O aluguel não é barato como dizem: por metro quadrado, é o terceiro mais caro da cidade. Pra economizar, procure quarto em república perto da UFSC."
         },
-        coworking: { en: "Vilaj Coworking (SC's first, 5,000+ members)", pt: "Vilaj Coworking (primeiro de SC, mais de 5.000 membros)" },
-        internet: { en: "Excellent fiber coverage", pt: "Excelente cobertura de fibra" },
-        tags: ["student", "budget", "nightlife", "young", "value"],
+        coworking: { en: "Vilaj Coworking, on Rua Lauro Linhares", pt: "Vilaj Coworking, na Rua Lauro Linhares" },
+        internet: { en: "Ask your host for a speed test before you book", pt: "Peça um teste de velocidade pro anfitrião antes de fechar" },
+        tags: ["student", "budget", "nightlife", "young", "central"],
         personality: "Budget Pioneer",
-        tripType: "remote", budget: "budget", scene: "social", priority: "central"
+        trips: ["remote"],
+        nights: ["lively", "central"],
+        tripType: "remote", budget: ["budget", "midrange"], scene: "social", priority: "central"
     },
     {
-        name: "Santa Monica",
-        nickname: { en: "Upscale Residential", pt: "Residencial de Alto Padrao" },
-        emoji: "🏡",
-        type: { en: "Family Professional District", pt: "Bairro de Familias e Profissionais" },
-        region: "Central",
+        id: "santa-monica",
+        name: "Santa Mônica",
+        nickname: { en: "Eat Out on Madre Benvenuta", pt: "Comer Bem na Madre Benvenuta" },
+        type: { en: "Flat, Walkable Residential Area", pt: "Bairro Residencial Plano" },
+        region: { en: "Center", pt: "Centro" },
         description: {
-            en: "Flat terrain, tree-lined streets, high-end gastronomy along Avenida Madre Benvenuta, and some of Floripa's best schools. Among the safest neighborhoods with active community watch.",
-            pt: "Terreno plano, ruas arborizadas, gastronomia de alto nivel na Avenida Madre Benvenuta e algumas das melhores escolas de Floripa. Um dos bairros mais seguros com vigilancia comunitaria ativa."
+            en: "Flat, residential and good for walking. Avenida Madre Benvenuta has the restaurants, the bars and the Villa Romana mall; one street back, it's houses and quiet. Close to UFSC and UDESC.",
+            pt: "Plano, residencial e bom de andar a pé. Na Avenida Madre Benvenuta ficam os restaurantes, os bares e o Villa Romana; uma rua pra trás, é casa e sossego. Perto da UFSC e da UDESC."
         },
         bestFor: {
-            en: "Families, professionals, remote workers wanting comfort and safety",
-            pt: "Familias, profissionais, trabalhadores remotos que querem conforto e seguranca"
+            en: "Families moving to the city, remote workers, people who like eating out",
+            pt: "Famílias de mudança pra cidade, quem trabalha remoto, quem gosta de comer fora"
         },
         notIdealFor: {
-            en: "Beach seekers, nightlife, budget travelers",
-            pt: "Quem busca praia, vida noturna, viajantes economicos"
+            en: "Beach holidays, tight budgets, anyone who hates rush-hour traffic",
+            pt: "Férias de praia, orçamento apertado, quem odeia trânsito na hora do rush"
         },
-        shortTermLow: "R$250-400/night",
-        shortTermHigh: "R$400-700/night",
-        longTerm: "R$4,000-9,000/month",
-        nearbyBeaches: ["Easy access via SC-404 to east beaches"],
+        shortTermLow: { en: "R$250 to 400 a night", pt: "R$ 250 a 400 por noite" },
+        shortTermHigh: { en: "R$400 to 700 a night", pt: "R$ 400 a 700 por noite" },
+        longTerm: { en: "R$3,000 to 6,500 a month", pt: "R$ 3.000 a 6.500 por mês" },
+        nearbyBeaches: ["Praia Mole", "Joaquina"],
         proTip: {
-            en: "Among the safest neighborhoods-excellent lighting, community watch. Great schools for families relocating.",
-            pt: "Um dos bairros mais seguros - excelente iluminacao, vigilancia comunitaria. Otimas escolas pra familias se mudando."
+            en: "Some streets have flooded in heavy rain, like in February 2024. Before you sign a lease, ask the neighbors what happens when it pours.",
+            pt: "Tem rua que já alagou em chuva forte, como em fevereiro de 2024. Antes de assinar contrato, pergunte pros vizinhos como fica quando chove muito."
         },
-        tags: ["family", "safe", "upscale", "residential", "schools"],
+        coworking: { en: "Cafés to work from: Pão à Mão and Café Madê", pt: "Cafés pra trabalhar: Pão à Mão e Café Madê" },
+        internet: { en: "Ask your host for a speed test before you book", pt: "Peça um teste de velocidade pro anfitrião antes de fechar" },
+        tags: ["family", "residential", "restaurants", "walkable", "central"],
         personality: "Family Settler",
-        tripType: "family", budget: "luxury", scene: "families", priority: "quiet"
+        trips: ["family", "remote"],
+        nights: ["quiet", "central"],
+        tripType: "family", budget: ["midrange"], scene: "families", priority: "quiet"
     },
 
-    // NORTHWEST BAY
+    // NORTH BAY
     {
-        name: "Santo Antonio de Lisboa",
-        nickname: { en: "Gastronomy Capital", pt: "Capital da Gastronomia" },
-        emoji: "🌅",
-        type: { en: "Historic Sunset Village", pt: "Vila Historica do Por do Sol" },
-        region: "Northwest Bay",
+        id: "santo-antonio-de-lisboa",
+        name: "Santo Antônio de Lisboa",
+        nickname: { en: "The Sunset Village", pt: "A Vila do Pôr do Sol" },
+        type: { en: "Colonial Village by the Bay", pt: "Vila Colonial na Beira da Baía" },
+        region: { en: "North Bay", pt: "Baía Norte" },
         description: {
-            en: "Founded 1698, this historic village is Floripa's premier dining destination. Cobblestone streets (first paved in Santa Catarina) wind past colorful colonial houses to waterfront restaurants. Famous sunsets with DJs at golden hour.",
-            pt: "Fundada em 1698, esta vila historica e o principal destino gastronomico de Floripa. Ruas de pedra (as primeiras calcadas de Santa Catarina) serpenteiam por casas coloniais coloridas ate restaurantes a beira-mar. Por do sol famoso com DJs na hora dourada."
+            en: "Colonial houses, an old church and tables by the water facing the city's most famous sunset. On weekends there are craft stalls on Rua das Pedras. Order oysters and don't rush.",
+            pt: "Casario colonial, igreja antiga e mesa na beira da água, de frente pro pôr do sol mais famoso da cidade. No fim de semana tem feirinha na Rua das Pedras. Peça ostra e não tenha pressa."
         },
         bestFor: {
-            en: "Gastronomy lovers, history enthusiasts, couples seeking romance, photographers",
-            pt: "Amantes da gastronomia, entusiastas de historia, casais buscando romance, fotografos"
+            en: "Couples, people who travel to eat, families who like a calm place, photographers",
+            pt: "Casais, quem viaja pra comer, famílias que gostam de lugar calmo, quem fotografa"
         },
         notIdealFor: {
-            en: "Beach seekers, surfers, nightlife beyond restaurants",
-            pt: "Quem busca praia, surfistas, vida noturna alem de restaurantes"
+            en: "Beach holidays (it's a bay, better to look at than to swim in), surfers, parties",
+            pt: "Férias de praia (é baía, melhor pra olhar que pra nadar), surfistas, festa"
         },
-        shortTermLow: "R$300-500/night",
-        shortTermHigh: "R$500-800/night",
-        longTerm: { en: "Limited options", pt: "Poucas opcoes" },
-        nearbyBeaches: ["Bay beaches (calm, for sunset not swimming)", "Cacupe"],
+        shortTermLow: { en: "R$250 to 500 a night", pt: "R$ 250 a 500 por noite" },
+        shortTermHigh: { en: "R$450 to 900 a night", pt: "R$ 450 a 900 por noite" },
+        longTerm: { en: "Few options, from about R$2,500 a month", pt: "Poucas opções, a partir de uns R$ 2.500 por mês" },
+        nearbyBeaches: ["Sambaqui", "Cacupé"],
         proTip: {
-            en: "Rota Gastronomica do Sol Poente (Setting Sun Route) has exceptional restaurants. Visit the 1860 functioning flour mill.",
-            pt: "A Rota Gastronomica do Sol Poente tem restaurantes excepcionais. Visite o moinho de farinha de 1860 ainda em funcionamento."
+            en: "Get a table by the water an hour before sunset. The Engenho dos Andrade, an old cassava flour mill, takes visitors, but arrange it ahead.",
+            pt: "Garanta mesa na beira da água uma hora antes do pôr do sol. O Engenho dos Andrade, antigo engenho de farinha, recebe visita, mas combine antes."
         },
         tags: ["gastronomy", "sunset", "historic", "romantic", "Azorean"],
         personality: "Sunset Gastronome",
-        tripType: "beach", budget: "midrange", scene: "couples", priority: "nightlife"
+        trips: ["family"],
+        nights: ["quiet"],
+        tripType: "family", budget: ["midrange"], scene: "couples", priority: "quiet"
     },
     {
+        id: "sambaqui",
         name: "Sambaqui",
-        nickname: { en: "Preserved Village", pt: "Vila Preservada" },
-        emoji: "🎸",
-        type: { en: "Authentic Fishing Community", pt: "Comunidade de Pesca Autentica" },
-        region: "Northwest Bay",
+        nickname: { en: "End-of-the-Road Village", pt: "A Vila do Fim da Estrada" },
+        type: { en: "Quiet Fishing Village", pt: "Vila de Pescador Sossegada" },
+        region: { en: "North Bay", pt: "Baía Norte" },
         description: {
-            en: "Named after prehistoric shell mounds, Sambaqui has resisted development more than anywhere on the island. Population ~1,500. Sunday nights: locals gather for live Brazilian roots music at a fisherman's house.",
-            pt: "Batizado em homenagem aos montes de conchas pre-historicos, Sambaqui resistiu ao desenvolvimento mais que qualquer lugar da ilha. Populacao de cerca de 1.500. Domingos a noite: os locais se reunem pra musica brasileira de raiz ao vivo na casa de um pescador."
+            en: "Two kilometers past Santo Antônio, and much quieter. A small bay beach, shallow water, fishing boats and seafood bars. The name comes from the shell mounds left by the island's first peoples.",
+            pt: "Dois quilômetros depois de Santo Antônio, e bem mais quieto. Prainha de baía, água rasa, barco de pesca e bar de frutos do mar. O nome vem dos montes de conchas dos primeiros povos da ilha."
         },
         bestFor: {
-            en: "Authentic fishing village experience, quiet contemplation, sunset photography",
-            pt: "Experiencia autentica de vila de pescadores, contemplacao tranquila, fotografia de por do sol"
+            en: "People who want silence, couples, families with small kids, sunset lovers",
+            pt: "Quem quer silêncio, casais, famílias com criança pequena, quem ama pôr do sol"
         },
         notIdealFor: {
-            en: "Beach swimmers, infrastructure seekers, nightlife beyond local music",
-            pt: "Banhistas, quem busca infraestrutura, vida noturna alem da musica local"
+            en: "Surfers, nightlife, anyone who wants clear water (some spots are muddy)",
+            pt: "Surfistas, vida noturna, quem quer água cristalina (tem trecho com lodo)"
         },
-        shortTermLow: "R$115-250/night",
-        shortTermHigh: "R$250-350/night",
-        longTerm: { en: "Very limited Airbnb options", pt: "Poucas opcoes no Airbnb" },
-        nearbyBeaches: ["Sambaqui bay beach", "Santo Antonio de Lisboa"],
+        shortTermLow: { en: "R$150 to 300 a night", pt: "R$ 150 a 300 por noite" },
+        shortTermHigh: { en: "R$250 to 500 a night", pt: "R$ 250 a 500 por noite" },
+        longTerm: { en: "Few options, ask around in the village", pt: "Poucas opções, pergunte pela vila" },
+        nearbyBeaches: ["Sambaqui", "Santo Antônio de Lisboa"],
         proTip: {
-            en: "Sunday nights: find the fisherman's house with live Brazilian roots music-tourists rarely find this. Magical experience.",
-            pt: "Domingos a noite: encontre a casa do pescador com musica brasileira de raiz ao vivo - turistas raramente descobrem isso. Experiencia magica."
+            en: "Walk out to the Ponta do Sambaqui park in the late afternoon. You can see the Hercílio Luz bridge from there. Then have oysters by the water.",
+            pt: "Vá até o parque da Ponta do Sambaqui no fim da tarde. De lá dá pra ver a ponte Hercílio Luz. Depois, ostra na beira da água."
         },
-        tags: ["authentic", "sunset", "music", "preserved", "quiet"],
+        tags: ["sunset", "seafood", "fishing village", "quiet"],
         personality: "Authenticity Seeker",
-        tripType: "beach", budget: "budget", scene: "solo", priority: "quiet"
+        trips: ["family"],
+        nights: ["quiet"],
+        tripType: "family", budget: ["budget", "midrange"], scene: "solo", priority: "quiet"
     },
     {
-        name: "Cacupe",
-        nickname: { en: "Luxury Retreat", pt: "Refugio de Luxo" },
-        emoji: "🏢",
-        type: { en: "Exclusive Residential", pt: "Residencial Exclusivo" },
-        region: "Northwest Bay",
+        id: "cacupe",
+        name: "Cacupé",
+        nickname: { en: "Quiet with a Bay View", pt: "Sossego com Vista pra Baía" },
+        type: { en: "Quiet Upscale Residential Area", pt: "Residencial Calmo e Mais Caro" },
+        region: { en: "North Bay", pt: "Baía Norte" },
         description: {
-            en: "High-end condominiums balanced with traditional fishermen's homes. Spectacular Centro/bridge views across bay. Hotel SESC Cacupe offers 132,000 m2 property with family programming.",
-            pt: "Condominios de alto padrao equilibrados com casas tradicionais de pescadores. Vista espetacular do Centro e da ponte atraves da baia. O Hotel SESC Cacupe oferece propriedade de 132.000 m2 com programacao familiar."
+            en: "Upscale condos next to fishermen's houses, all facing the bay. The sand is narrow and the sea has no waves. About 16 km from Centro, on the way to the northern beaches. Nothing much happens, and that's the point.",
+            pt: "Condomínio caro do lado de casa de pescador, tudo de frente pra baía. A areia é estreita e o mar não tem onda. Fica a uns 16 km do Centro, no caminho das praias do norte. Não acontece quase nada, e é essa a graça."
         },
         bestFor: {
-            en: "Upscale residential living, tech professionals (near SC-401 corridor), SESC hotel guests",
-            pt: "Moradia residencial de alto padrao, profissionais de tecnologia (perto do corredor da SC-401), hospedes do hotel SESC"
+            en: "Families staying at the Sesc hotel, couples, people with a car who want quiet",
+            pt: "Famílias que ficam no hotel do Sesc, casais, quem tem carro e quer sossego"
         },
         notIdealFor: {
-            en: "Beach seekers, nightlife, budget travelers",
-            pt: "Quem busca praia, vida noturna, viajantes economicos"
+            en: "Beach holidays, nightlife, anyone without a car",
+            pt: "Férias de praia, vida noturna, quem tá sem carro"
         },
-        shortTermLow: "R$200-400/night",
-        shortTermHigh: "R$400-700/night",
-        longTerm: "R$3,000-5,000/month",
-        nearbyBeaches: ["Bay beaches", "Santo Antonio de Lisboa"],
+        shortTermLow: { en: "R$300 to 500 a night", pt: "R$ 300 a 500 por noite" },
+        shortTermHigh: { en: "R$450 to 800 a night", pt: "R$ 450 a 800 por noite" },
+        longTerm: { en: "R$3,300 to 6,000 a month, houses cost much more", pt: "R$ 3.300 a 6.000 por mês, casa sai bem mais" },
+        nearbyBeaches: ["Cacupé", "Santo Antônio de Lisboa"],
         proTip: {
-            en: "Strategic position between city and north beaches. 100% of reviews rate it safe-no flooding risk.",
-            pt: "Posicao estrategica entre a cidade e as praias do norte. 100% das avaliacoes classificam como seguro - sem risco de alagamento."
+            en: "The Sesc hotel is great with kids: pool from November to April and organized games. For seafood, Zé do Cacupé has been open since 1987.",
+            pt: "O hotel do Sesc é ótimo com criança: piscina de novembro a abril e recreação. Pra frutos do mar, o Zé do Cacupé tá aberto desde 1987."
         },
-        tags: ["exclusive", "safe", "bay views", "residential", "tech corridor"],
+        tags: ["family", "bay views", "residential", "quiet", "upscale"],
         personality: "Executive Retreater",
-        tripType: "remote", budget: "luxury", scene: "couples", priority: "quiet"
+        trips: ["family"],
+        nights: ["quiet"],
+        tripType: "family", budget: ["midrange"], scene: "couples", priority: "quiet"
     }
 ];
-
-// Quiz questions for neighborhood finder
-const neighborhoodQuestions = [
-    {
-        label: { en: "The Purpose", pt: "O Proposito" },
-        text: { en: "What brings you to Floripa?", pt: "O que te traz a Floripa?" },
-        options: [
-            { value: "beach", icon: "🏖️", title: { en: "Beach Vacation", pt: "Ferias de Praia" }, desc: { en: "Sun, sand, relaxation", pt: "Sol, areia, relaxamento" } },
-            { value: "party", icon: "🎉", title: { en: "Nightlife & Parties", pt: "Vida Noturna & Festas" }, desc: { en: "Beach clubs, bars, scene", pt: "Beach clubs, bares, badalacao" } },
-            { value: "remote", icon: "💻", title: { en: "Remote Work", pt: "Trabalho Remoto" }, desc: { en: "Digital nomad life", pt: "Vida de nomade digital" } },
-            { value: "family", icon: "👨‍👩‍👧‍👦", title: { en: "Family Trip", pt: "Viagem em Familia" }, desc: { en: "Kid-friendly adventure", pt: "Aventura pras criancas" } },
-            { value: "surf", icon: "🏄", title: { en: "Surf Focused", pt: "Foco no Surf" }, desc: { en: "Chasing waves", pt: "Atras das ondas" } }
-        ]
-    },
-    {
-        label: { en: "The Budget", pt: "O Orcamento" },
-        text: { en: "What's your accommodation style?", pt: "Qual seu estilo de hospedagem?" },
-        options: [
-            { value: "budget", icon: "🎒", title: { en: "Backpacker", pt: "Mochileiro" }, desc: { en: "Hostels, basic stays, under R$150/night", pt: "Hostels, estadias basicas, menos de R$150/noite" } },
-            { value: "midrange", icon: "🏨", title: { en: "Mid-Range", pt: "Intermediario" }, desc: { en: "Comfortable hotels, R$200-500/night", pt: "Hoteis confortaveis, R$200-500/noite" } },
-            { value: "luxury", icon: "✨", title: { en: "Luxury", pt: "Luxo" }, desc: { en: "Resorts, premium stays, R$700+/night", pt: "Resorts, estadias premium, R$700+/noite" } }
-        ]
-    },
-    {
-        label: { en: "The Vibe", pt: "A Vibe" },
-        text: { en: "Who are you traveling with?", pt: "Com quem voce ta viajando?" },
-        options: [
-            { value: "social", icon: "🥳", title: { en: "Young & Social", pt: "Jovem & Social" }, desc: { en: "Meeting people, nightlife", pt: "Conhecer gente, vida noturna" } },
-            { value: "couples", icon: "💑", title: { en: "Couples", pt: "Casal" }, desc: { en: "Romance, quality time", pt: "Romance, tempo de qualidade" } },
-            { value: "families", icon: "👨‍👩‍👧", title: { en: "Families", pt: "Familias" }, desc: { en: "Kid-friendly everything", pt: "Tudo pra criancas" } },
-            { value: "solo", icon: "🧭", title: { en: "Solo Explorer", pt: "Explorador Solo" }, desc: { en: "Independence, flexibility", pt: "Independencia, flexibilidade" } }
-        ]
-    },
-    {
-        label: { en: "The Priority", pt: "A Prioridade" },
-        text: { en: "What matters most in your base?", pt: "O que mais importa na sua base?" },
-        options: [
-            { value: "beach", icon: "🏝️", title: { en: "Walking to Beach", pt: "Ir a Pe pra Praia" }, desc: { en: "Steps from the sand", pt: "Pertinho da areia" } },
-            { value: "nightlife", icon: "🍽️", title: { en: "Restaurants & Scene", pt: "Restaurantes & Badalacao" }, desc: { en: "Food, bars, action", pt: "Comida, bares, agito" } },
-            { value: "quiet", icon: "🧘", title: { en: "Quiet & Peaceful", pt: "Tranquilo & Sossegado" }, desc: { en: "Escape the crowds", pt: "Fugir da multidao" } },
-            { value: "central", icon: "📍", title: { en: "Central Location", pt: "Localizacao Central" }, desc: { en: "Access to everything", pt: "Acesso a tudo" } }
-        ]
-    }
-];
-
-// Helper function to calculate best neighborhood match
-function calculateNeighborhoodMatch(answers) {
-    let scores = neighborhoods.map(n => {
-        let score = 0;
-
-        // Trip type match (highest weight)
-        if (n.tripType === answers.tripType) score += 5;
-
-        // Budget match
-        if (n.budget === answers.budget) score += 4;
-
-        // Scene match
-        if (n.scene === answers.scene) score += 3;
-
-        // Priority match
-        if (n.priority === answers.priority) score += 4;
-
-        // Tag bonuses
-        if (answers.tripType === 'remote' && n.coworking) score += 2;
-        if (answers.tripType === 'surf' && n.tags.includes('surf')) score += 2;
-        if (answers.scene === 'families' && n.tags.includes('family')) score += 2;
-        if (answers.budget === 'budget' && n.tags.includes('budget')) score += 2;
-        if (answers.priority === 'nightlife' && n.tags.includes('nightlife')) score += 2;
-
-        return { neighborhood: n, score };
-    });
-
-    // Sort by score
-    scores.sort((a, b) => b.score - a.score);
-
-    // Return best match + 2 alternatives
-    return {
-        best: scores[0].neighborhood,
-        alternatives: [scores[1].neighborhood, scores[2].neighborhood]
-    };
-}

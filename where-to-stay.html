@@ -1,699 +1,96 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-modo="ficar" data-pagina="ficar">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YWZ0Z7G7F4"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-YWZ0Z7G7F4');
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n-en="Where to Stay in Floripa · 17 Neighborhood Guide" data-i18n-pt="Onde Ficar em Floripa · Guia de 17 Bairros">Onde Ficar em Floripa · Guia de 17 Bairros</title>
-    <meta name="description" content="Onde ficar em Floripa? Quiz rápido pra encontrar o bairro ideal pro seu estilo e orçamento. De Jurerê a Campeche, 17 regiões comparadas." data-i18n-en="Where to stay in Floripa? Quick quiz to find your ideal neighborhood for your style and budget. From Jurerê to Campeche, 17 areas compared." data-i18n-pt="Onde ficar em Floripa? Quiz rápido pra encontrar o bairro ideal pro seu estilo e orçamento. De Jurerê a Campeche, 17 regiões comparadas.">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Onde Ficar em Floripa · 17 Bairros" data-i18n-en="Where to Stay in Floripa · 17 Neighborhoods" data-i18n-pt="Onde Ficar em Floripa · 17 Bairros">
-    <meta property="og:description" content="17 bairros. Um quiz. Encontre sua base perfeita em Floripa." data-i18n-en="17 neighborhoods. One quiz. Find your perfect Floripa base." data-i18n-pt="17 bairros. Um quiz. Encontre sua base perfeita em Floripa.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://vamosfloripa.com/where-to-stay.html">
-    <meta property="og:image" content="https://vamosfloripa.com/images/og-stay.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Onde Ficar em Floripa · 17 Bairros" data-i18n-en="Where to Stay in Floripa · 17 Neighborhoods" data-i18n-pt="Onde Ficar em Floripa · 17 Bairros">
-    <meta name="twitter:description" content="17 bairros. Um quiz. Encontre sua base perfeita em Floripa." data-i18n-en="17 neighborhoods. One quiz. Find your perfect Floripa base." data-i18n-pt="17 bairros. Um quiz. Encontre sua base perfeita em Floripa.">
-
-    <!-- SEO: Canonical & Language -->
-    <link rel="canonical" href="https://vamosfloripa.com/where-to-stay.html">
-    <link rel="alternate" hreflang="pt-BR" href="https://vamosfloripa.com/where-to-stay.html">
-    <link rel="alternate" hreflang="en" href="https://vamosfloripa.com/where-to-stay.html">
-    <link rel="alternate" hreflang="x-default" href="https://vamosfloripa.com/where-to-stay.html">
-
-    <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "Guia de Bairros de Floripa",
-      "description": "Onde ficar em Floripa? Quiz rápido pra encontrar o bairro ideal pro seu estilo e orçamento. De Jurerê a Campeche, 17 regiões comparadas.",
-      "url": "https://vamosfloripa.com/where-to-stay.html",
-      "inLanguage": ["pt-BR", "en"],
-      "isPartOf": {
-        "@type": "WebSite",
-        "name": "Vamos Floripa",
-        "url": "https://vamosfloripa.com"
-      }
-    }
-    </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital@0;1&family=Bebas+Neue&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onde ficar em Florianópolis: 18 bairros no mapa | Vamos Floripa</title>
+<meta name="description" content="Onde ficar em Floripa: 18 bairros num mapa 3D da ilha, com faixa de preço, como é a noite e pra quem serve.">
+<link rel="canonical" href="https://vamosfloripa.com/where-to-stay.html">
+<link rel="alternate" hreflang="pt-BR" href="https://vamosfloripa.com/where-to-stay.html">
+<link rel="alternate" hreflang="en" href="https://vamosfloripa.com/en/where-to-stay.html">
+<link rel="alternate" hreflang="x-default" href="https://vamosfloripa.com/where-to-stay.html">
+<meta property="og:site_name" content="Vamos Floripa">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Onde ficar em Florianópolis: 18 bairros no mapa">
+<meta property="og:description" content="Onde ficar em Floripa: 18 bairros num mapa 3D da ilha, com faixa de preço, como é a noite e pra quem serve.">
+<meta property="og:url" content="https://vamosfloripa.com/where-to-stay.html">
+<meta property="og:image" content="https://vamosfloripa.com/images/og-stay.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF7A59">
+<link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bagel-fat-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?tqkzu0">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Onde ficar em Florianópolis: 18 bairros no mapa","itemListElement":[{"@type":"ListItem","position":1,"name":"Jurerê Internacional","url":"https://vamosfloripa.com/where-to-stay.html?bairro=jurere-internacional"},{"@type":"ListItem","position":2,"name":"Jurerê Tradicional","url":"https://vamosfloripa.com/where-to-stay.html?bairro=jurere-tradicional"},{"@type":"ListItem","position":3,"name":"Canasvieiras","url":"https://vamosfloripa.com/where-to-stay.html?bairro=canasvieiras"},{"@type":"ListItem","position":4,"name":"Ingleses","url":"https://vamosfloripa.com/where-to-stay.html?bairro=ingleses"},{"@type":"ListItem","position":5,"name":"Santinho","url":"https://vamosfloripa.com/where-to-stay.html?bairro=santinho"},{"@type":"ListItem","position":6,"name":"Praia Brava","url":"https://vamosfloripa.com/where-to-stay.html?bairro=praia-brava"},{"@type":"ListItem","position":7,"name":"Lagoa da Conceição","url":"https://vamosfloripa.com/where-to-stay.html?bairro=lagoa-da-conceicao"},{"@type":"ListItem","position":8,"name":"Barra da Lagoa","url":"https://vamosfloripa.com/where-to-stay.html?bairro=barra-da-lagoa"},{"@type":"ListItem","position":9,"name":"Campeche","url":"https://vamosfloripa.com/where-to-stay.html?bairro=campeche"},{"@type":"ListItem","position":10,"name":"Armação","url":"https://vamosfloripa.com/where-to-stay.html?bairro=armacao"},{"@type":"ListItem","position":11,"name":"Pântano do Sul","url":"https://vamosfloripa.com/where-to-stay.html?bairro=pantano-do-sul"},{"@type":"ListItem","position":12,"name":"Ribeirão da Ilha","url":"https://vamosfloripa.com/where-to-stay.html?bairro=ribeirao-da-ilha"},{"@type":"ListItem","position":13,"name":"Centro","url":"https://vamosfloripa.com/where-to-stay.html?bairro=centro"},{"@type":"ListItem","position":14,"name":"Trindade","url":"https://vamosfloripa.com/where-to-stay.html?bairro=trindade"},{"@type":"ListItem","position":15,"name":"Santa Mônica","url":"https://vamosfloripa.com/where-to-stay.html?bairro=santa-monica"},{"@type":"ListItem","position":16,"name":"Santo Antônio de Lisboa","url":"https://vamosfloripa.com/where-to-stay.html?bairro=santo-antonio-de-lisboa"},{"@type":"ListItem","position":17,"name":"Sambaqui","url":"https://vamosfloripa.com/where-to-stay.html?bairro=sambaqui"},{"@type":"ListItem","position":18,"name":"Cacupé","url":"https://vamosfloripa.com/where-to-stay.html?bairro=cacupe"}]}</script>
+<!-- Page written by tools/gerar.js. Edit js/textos.js or the data files, then run it again. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YWZ0Z7G7F4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-YWZ0Z7G7F4');</script>
 </head>
 <body>
-    <div class="ocean-bg"></div>
-    <div class="waves">
-        <div class="wave"></div>
-        <div class="wave"></div>
-    </div>
-    <canvas id="confetti"></canvas>
-
-    <div class="container">
-        <div class="map-scroll">
-            <a href="index.html" class="home-link" data-i18n="home-link" data-i18n-en="Vamos Floripa" data-i18n-pt="Vamos Floripa">Vamos Floripa</a>
-            <div class="lang-switch">
-                <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
-                <button class="lang-btn active" data-lang="pt" onclick="setLanguage('pt')">PT</button>
-            </div>
-            <div class="compass"></div>
-
-            <!-- Intro Screen -->
-            <div id="intro-screen" class="screen intro-screen">
-                <div class="intro-icon"><img src="images/fancy_icon_2.png" alt="Guia de bairros de Florianópolis" class="page-icon"></div>
-                <h1 data-i18n="intro-title" data-i18n-en="Where to Stay" data-i18n-pt="Onde Ficar">Onde Ficar</h1>
-                <p class="subtitle" data-i18n="intro-subtitle" data-i18n-en="Find Your Floripa Base" data-i18n-pt="Encontre Sua Base em Floripa">Encontre Sua Base em Floripa</p>
-                <p class="intro-text" data-i18n="intro-text" data-i18n-en="From luxury beach clubs to bohemian surf villages, each neighborhood offers a different Floripa experience. Answer four questions and we'll match you with your perfect base." data-i18n-pt="De beach clubs de luxo a vilas de surf boêmias, cada bairro oferece uma experiência diferente de Floripa. Responda quatro perguntas e vamos encontrar sua base perfeita.">
-                    De beach clubs de luxo a vilas de surf boêmias, cada bairro oferece uma experiência diferente de Floripa.
-                    Responda quatro perguntas e vamos encontrar sua base perfeita.
-                </p>
-                <button class="start-btn" onclick="startQuiz()" data-i18n="start-btn" data-i18n-en="FIND YOUR NEIGHBORHOOD" data-i18n-pt="ENCONTRE SEU BAIRRO">
-                    ENCONTRE SEU BAIRRO
-                </button>
-            </div>
-
-            <!-- Quiz Screen -->
-            <div id="quiz-screen" class="screen hidden">
-                <h1 data-i18n="quiz-title" data-i18n-en="Where to Stay" data-i18n-pt="Onde Ficar">Onde Ficar</h1>
-                <p class="subtitle" data-i18n="quiz-subtitle" data-i18n-en="Chart your base" data-i18n-pt="Escolha sua base">Escolha sua base</p>
-
-                <div class="journey-progress">
-                    <div class="journey-step" data-step="1"><span>1</span></div>
-                    <div class="journey-connector"></div>
-                    <div class="journey-step" data-step="2"><span>2</span></div>
-                    <div class="journey-connector"></div>
-                    <div class="journey-step" data-step="3"><span>3</span></div>
-                    <div class="journey-connector"></div>
-                    <div class="journey-step" data-step="4"><span>4</span></div>
-                </div>
-
-                <div id="question-area" class="question-container">
-                    <!-- Questions loaded dynamically -->
-                </div>
-            </div>
-
-            <!-- Result Screen -->
-            <div id="result-screen" class="screen result-screen">
-                <div class="discovery-label" data-i18n="result-label" data-i18n-en="YOUR PERFECT BASE" data-i18n-pt="SUA BASE PERFEITA">SUA BASE PERFEITA</div>
-                <h2 id="result-name" class="result-name stamp-effect"></h2>
-                <p id="result-nickname" class="result-nickname"></p>
-                <p id="result-type" class="result-type"></p>
-
-                <div id="result-card" class="result-card">
-                    <!-- Result details loaded dynamically -->
-                </div>
-
-                <div id="personality-badge" class="personality-badge"></div>
-
-                <div class="result-actions">
-                    <a href="where-to-stay.html" class="restart-btn" data-i18n="restart-btn" data-i18n-en="Explore Other Neighborhoods →" data-i18n-pt="Explorar Outros Bairros →">
-                        Explorar Outros Bairros →
-                    </a>
-                    <a href="find-your-beach.html" class="restart-btn" data-i18n="beach-link" data-i18n-en="Find Your Beach →" data-i18n-pt="Encontre Sua Praia →">
-                        Encontre Sua Praia →
-                    </a>
-                    <a href="hidden-gems.html" class="restart-btn" data-i18n="gems-link" data-i18n-en="Discover Hidden Gems →" data-i18n-pt="Descubra Tesouros Escondidos →">
-                        Descubra Tesouros Escondidos →
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <style>
-        /* ═══════════════════════════════════════════════════════════════
-           SINGLE-SCREEN INTRO — Viewport-constrained with animations
-           ═══════════════════════════════════════════════════════════════ */
-
-        .lang-switch {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            display: flex;
-            gap: 4px;
-            z-index: 100;
-        }
-
-        .compass { display: none; }
-
-        .lang-btn {
-            background: rgba(45, 90, 107, 0.25);
-            border: 1px solid rgba(45, 90, 107, 0.4);
-            color: var(--ocean-deep);
-            padding: 5px 10px;
-            border-radius: 3px;
-            cursor: pointer;
-            font-family: 'Bebas Neue', sans-serif;
-            font-size: 0.75rem;
-            letter-spacing: 0.1em;
-            transition: all 0.3s ease;
-        }
-
-        .lang-btn:hover { background: rgba(45, 90, 107, 0.4); }
-        .lang-btn.active { background: var(--coral); border-color: var(--coral); color: var(--foam); }
-
-        /* Intro screen - viewport constrained */
-        #intro-screen.intro-screen {
-            min-height: calc(100vh - 140px);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 20px 0;
-        }
-
-        /* Icon with animation */
-        .intro-icon {
-            margin-bottom: 12px;
-            line-height: 0;
-            animation: fadeSlideDown 0.7s ease-out forwards;
-        }
-
-        .page-icon {
-            width: clamp(80px, 15vh, 130px);
-            height: auto;
-            display: block;
-            margin: 0 auto;
-            filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.12));
-        }
-
-        @keyframes fadeSlideDown {
-            from { opacity: 0; transform: translateY(-20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Title animations */
-        #intro-screen h1 {
-            font-size: clamp(1.8rem, 5vh, 2.8rem);
-            margin-bottom: 5px;
-            animation: fadeSlideUp 0.6s ease-out 0.15s both;
-        }
-
-        #intro-screen h1::after {
-            width: 60px;
-            height: 2px;
-            margin: 10px auto;
-        }
-
-        @keyframes fadeSlideUp {
-            from { opacity: 0; transform: translateY(15px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        #intro-screen .subtitle {
-            font-size: clamp(0.9rem, 2vh, 1.05rem);
-            margin-bottom: clamp(15px, 3vh, 25px);
-            animation: fadeSlideUp 0.6s ease-out 0.25s both;
-        }
-
-        #intro-screen .intro-text {
-            font-size: clamp(0.9rem, 1.8vh, 1rem);
-            line-height: 1.7;
-            margin-bottom: clamp(20px, 4vh, 35px);
-            max-width: 450px;
-            animation: fadeSlideUp 0.6s ease-out 0.35s both;
-        }
-
-        /* Start button with animation */
-        #intro-screen .start-btn {
-            font-size: clamp(1rem, 2vh, 1.2rem);
-            padding: clamp(14px, 2.5vh, 18px) clamp(35px, 6vw, 50px);
-            animation: fadeSlideUp 0.6s ease-out 0.45s both;
-            position: relative;
-            overflow: hidden;
-        }
-
-        #intro-screen .start-btn::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
-            transform: translateX(-100%);
-            transition: transform 0.6s ease;
-        }
-
-        #intro-screen .start-btn:hover::after {
-            transform: translateX(100%);
-        }
-
-        /* Quiz screen styling */
-        #quiz-screen h1 {
-            font-size: clamp(1.6rem, 4vh, 2.2rem);
-        }
-
-        #quiz-screen .subtitle {
-            margin-bottom: 20px;
-        }
-
-        /* Mobile responsive */
-        @media (max-width: 600px) {
-            #intro-screen.intro-screen {
-                min-height: calc(100vh - 100px);
-                padding: 15px 0;
-            }
-
-            .page-icon {
-                width: clamp(70px, 12vh, 100px);
-            }
-
-            #intro-screen .intro-text {
-                font-size: 0.85rem;
-                margin-bottom: 20px;
-            }
-        }
-
-        /* Short screens */
-        @media (max-height: 650px) {
-            .page-icon {
-                width: clamp(60px, 10vh, 90px);
-            }
-
-            #intro-screen .intro-text {
-                font-size: 0.85rem;
-                line-height: 1.5;
-                margin-bottom: 15px;
-            }
-
-            #intro-screen .start-btn {
-                padding: 12px 30px;
-            }
-        }
-    </style>
-
-    <script src="js/neighborhoods.js"></script>
-    <script>
-        // i18n labels for dynamic content
-        const i18n = {
-            bestFor: { en: 'BEST FOR', pt: 'IDEAL PARA' },
-            notIdealFor: { en: 'NOT IDEAL FOR', pt: 'NAO RECOMENDADO PARA' },
-            accommodationPrices: { en: 'ACCOMMODATION PRICES', pt: 'PRECOS DE HOSPEDAGEM' },
-            shortTermLow: { en: 'Short-term (Low)', pt: 'Curta temporada (Baixa)' },
-            shortTermHigh: { en: 'Short-term (High)', pt: 'Curta temporada (Alta)' },
-            longTermMonthly: { en: 'Long-term Monthly', pt: 'Aluguel Mensal' },
-            coworking: { en: 'Coworking', pt: 'Coworking' },
-            nearbyBeaches: { en: 'NEARBY BEACHES', pt: 'PRAIAS PROXIMAS' },
-            proTip: { en: 'PRO TIP', pt: 'DICA DE OURO' },
-            alsoConsider: { en: 'ALSO CONSIDER', pt: 'CONSIDERE TAMBEM' },
-            youreA: { en: "You're a", pt: 'Voce e um(a)' }
-        };
-
-        // Current language (default: Portuguese)
-        let currentLang = 'pt';
-
-        // Helper to get translated label
-        function t(key) {
-            return i18n[key] ? i18n[key][currentLang] : key;
-        }
-
-        // Helper to get localized value from bilingual data
-        function getLocalizedValue(value) {
-            if (typeof value === 'object' && value !== null && (value.en || value.pt)) {
-                return value[currentLang] || value.en;
-            }
-            return value;
-        }
-
-        // Language switching
-        function setLanguage(lang) {
-            currentLang = lang;
-            document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
-
-            // Update buttons
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.toggle('active', btn.dataset.lang === lang);
-            });
-
-            // Update static i18n elements
-            document.querySelectorAll('[data-i18n-en]').forEach(el => {
-                const text = lang === 'pt' ? el.dataset.i18nPt : el.dataset.i18nEn;
-                if (text) el.textContent = text;
-            });
-
-            // Re-render current question if quiz active
-            if (!document.getElementById('quiz-screen').classList.contains('hidden') && currentQuestion < neighborhoodQuestions.length) {
-                showQuestion(currentQuestion);
-            }
-
-            // Re-render result if visible
-            if (!document.getElementById('result-screen').classList.contains('hidden')) {
-                const match = calculateNeighborhoodMatch(answers);
-                renderResult(match.best, match.alternatives);
-            }
-
-            localStorage.setItem('floripa-lang', lang);
-        }
-
-        let currentQuestion = 0;
-        let answers = {};
-
-        function startQuiz() {
-            const intro = document.getElementById('intro-screen');
-            const quiz = document.getElementById('quiz-screen');
-
-            intro.classList.add('exit');
-            setTimeout(() => {
-                intro.classList.add('hidden');
-                quiz.classList.remove('hidden');
-                showQuestion(0);
-            }, 500);
-        }
-
-        function showQuestion(index) {
-            const questionArea = document.getElementById('question-area');
-            const q = neighborhoodQuestions[index];
-
-            document.querySelectorAll('.journey-step').forEach((step, i) => {
-                step.classList.remove('active', 'completed');
-                if (i < index) step.classList.add('completed');
-                if (i === index) step.classList.add('active');
-            });
-
-            questionArea.classList.remove('visible');
-
-            setTimeout(() => {
-                const label = getLocalizedValue(q.label);
-                const text = getLocalizedValue(q.text);
-                questionArea.innerHTML = `
-                    <div class="question-label">${label}</div>
-                    <div class="question-text">${text}</div>
-                    <div class="options-grid">
-                        ${q.options.map(opt => `
-                            <div class="option-card" onclick="selectOption('${opt.value}', this)">
-                                <div class="option-icon">${opt.icon}</div>
-                                <div class="option-content">
-                                    <div class="option-title">${getLocalizedValue(opt.title)}</div>
-                                    <div class="option-desc">${getLocalizedValue(opt.desc)}</div>
-                                </div>
-                            </div>
-                        `).join('')}
-                    </div>
-                `;
-
-                requestAnimationFrame(() => {
-                    questionArea.classList.add('visible');
-                });
-            }, 300);
-        }
-
-        function selectOption(value, element) {
-            const ripple = document.createElement('span');
-            ripple.classList.add('ripple');
-            ripple.style.width = ripple.style.height = '50px';
-            ripple.style.left = '25px';
-            ripple.style.top = '50%';
-            ripple.style.marginTop = '-25px';
-            element.appendChild(ripple);
-
-            document.querySelectorAll('.option-card').forEach(card => card.classList.remove('selected'));
-            element.classList.add('selected');
-
-            const questionKeys = ['tripType', 'budget', 'scene', 'priority'];
-            answers[questionKeys[currentQuestion]] = value;
-
-            setTimeout(() => {
-                currentQuestion++;
-                if (currentQuestion < neighborhoodQuestions.length) {
-                    showQuestion(currentQuestion);
-                } else {
-                    showResult();
-                }
-            }, 600);
-        }
-
-        function showResult() {
-            const quiz = document.getElementById('quiz-screen');
-            const result = document.getElementById('result-screen');
-            const match = calculateNeighborhoodMatch(answers);
-            const n = match.best;
-
-            quiz.classList.add('exit');
-
-            setTimeout(() => {
-                quiz.classList.add('hidden');
-
-                document.getElementById('result-name').textContent = n.name;
-                document.getElementById('result-nickname').textContent = n.nickname ? `"${getLocalizedValue(n.nickname)}"` : '';
-                document.getElementById('result-type').textContent = getLocalizedValue(n.type);
-
-                const resultCard = document.getElementById('result-card');
-                resultCard.innerHTML = `
-                    <div class="result-header">
-                        <span class="result-emoji">${n.emoji}</span>
-                        <div>
-                            <span class="result-region">${n.region}</span>
-                        </div>
-                    </div>
-
-                    <p class="result-description">${getLocalizedValue(n.description)}</p>
-
-                    <div class="fit-section-grid">
-                        <div class="fit-section best">
-                            <div class="fit-title" data-i18n="best-for">✓ ${t('bestFor')}</div>
-                            <div class="fit-list">${getLocalizedValue(n.bestFor)}</div>
-                        </div>
-                        <div class="fit-section not-ideal">
-                            <div class="fit-title" data-i18n="not-ideal-for">✗ ${t('notIdealFor')}</div>
-                            <div class="fit-list">${getLocalizedValue(n.notIdealFor)}</div>
-                        </div>
-                    </div>
-
-                    <div class="price-section">
-                        <div class="price-title" data-i18n="accommodation-prices">💰 ${t('accommodationPrices')}</div>
-                        <div class="price-grid">
-                            <div class="price-item">
-                                <div class="price-item-label" data-i18n="short-term-low">${t('shortTermLow')}</div>
-                                <div class="price-item-value">${getLocalizedValue(n.shortTermLow)}</div>
-                            </div>
-                            <div class="price-item">
-                                <div class="price-item-label" data-i18n="short-term-high">${t('shortTermHigh')}</div>
-                                <div class="price-item-value">${getLocalizedValue(n.shortTermHigh)}</div>
-                            </div>
-                            <div class="price-item">
-                                <div class="price-item-label" data-i18n="long-term-monthly">${t('longTermMonthly')}</div>
-                                <div class="price-item-value">${getLocalizedValue(n.longTerm)}</div>
-                            </div>
-                            ${n.coworking ? `
-                            <div class="price-item">
-                                <div class="price-item-label" data-i18n="coworking">${t('coworking')}</div>
-                                <div class="price-item-value" style="font-size: 0.8rem;">${getLocalizedValue(n.coworking)}</div>
-                            </div>
-                            ` : ''}
-                        </div>
-                    </div>
-
-                    <div class="beaches-section">
-                        <div class="beaches-title" data-i18n="nearby-beaches">🏖️ ${t('nearbyBeaches')}</div>
-                        <div class="beaches-list">
-                            ${n.nearbyBeaches.map(b => `<span class="beach-pill">${b}</span>`).join('')}
-                        </div>
-                    </div>
-
-                    ${n.proTip ? `
-                    <div class="pro-tip">
-                        <div class="pro-tip-label" data-i18n="pro-tip">💡 ${t('proTip')}</div>
-                        <div class="pro-tip-text">${getLocalizedValue(n.proTip)}</div>
-                    </div>
-                    ` : ''}
-
-                    <div class="alternatives-section">
-                        <div class="alternatives-title" data-i18n="also-consider">${t('alsoConsider')}</div>
-                        <div class="alternatives-grid">
-                            ${match.alternatives.map(alt => `
-                                <div class="alternative-card" onclick="showAlternative('${alt.name}')">
-                                    <div class="alternative-name">${alt.emoji} ${alt.name}</div>
-                                    <div class="alternative-type">${getLocalizedValue(alt.type)}</div>
-                                </div>
-                            `).join('')}
-                        </div>
-                    </div>
-
-                    <div class="result-tags">
-                        ${n.tags.map(tag => `<span class="result-tag">#${tag}</span>`).join('')}
-                    </div>
-                `;
-
-                document.getElementById('personality-badge').textContent = `${t('youreA')} ${n.personality}`;
-
-                result.classList.remove('hidden');
-                result.classList.add('visible');
-
-                launchConfetti();
-            }, 500);
-        }
-
-        function showAlternative(name) {
-            const n = neighborhoods.find(nb => nb.name === name);
-            if (!n) return;
-
-            document.getElementById('result-name').textContent = n.name;
-            document.getElementById('result-nickname').textContent = n.nickname ? `"${getLocalizedValue(n.nickname)}"` : '';
-            document.getElementById('result-type').textContent = getLocalizedValue(n.type);
-
-            const resultCard = document.getElementById('result-card');
-            resultCard.innerHTML = `
-                <div class="result-header">
-                    <span class="result-emoji">${n.emoji}</span>
-                    <div>
-                        <span class="result-region">${n.region}</span>
-                    </div>
-                </div>
-
-                <p class="result-description">${getLocalizedValue(n.description)}</p>
-
-                <div class="fit-section-grid">
-                    <div class="fit-section best">
-                        <div class="fit-title" data-i18n="best-for">✓ ${t('bestFor')}</div>
-                        <div class="fit-list">${getLocalizedValue(n.bestFor)}</div>
-                    </div>
-                    <div class="fit-section not-ideal">
-                        <div class="fit-title" data-i18n="not-ideal-for">✗ ${t('notIdealFor')}</div>
-                        <div class="fit-list">${getLocalizedValue(n.notIdealFor)}</div>
-                    </div>
-                </div>
-
-                <div class="price-section">
-                    <div class="price-title" data-i18n="accommodation-prices">💰 ${t('accommodationPrices')}</div>
-                    <div class="price-grid">
-                        <div class="price-item">
-                            <div class="price-item-label" data-i18n="short-term-low">${t('shortTermLow')}</div>
-                            <div class="price-item-value">${getLocalizedValue(n.shortTermLow)}</div>
-                        </div>
-                        <div class="price-item">
-                            <div class="price-item-label" data-i18n="short-term-high">${t('shortTermHigh')}</div>
-                            <div class="price-item-value">${getLocalizedValue(n.shortTermHigh)}</div>
-                        </div>
-                        <div class="price-item">
-                            <div class="price-item-label" data-i18n="long-term-monthly">${t('longTermMonthly')}</div>
-                            <div class="price-item-value">${getLocalizedValue(n.longTerm)}</div>
-                        </div>
-                        ${n.coworking ? `
-                        <div class="price-item">
-                            <div class="price-item-label" data-i18n="coworking">${t('coworking')}</div>
-                            <div class="price-item-value" style="font-size: 0.8rem;">${getLocalizedValue(n.coworking)}</div>
-                        </div>
-                        ` : ''}
-                    </div>
-                </div>
-
-                <div class="beaches-section">
-                    <div class="beaches-title" data-i18n="nearby-beaches">🏖️ ${t('nearbyBeaches')}</div>
-                    <div class="beaches-list">
-                        ${n.nearbyBeaches.map(b => `<span class="beach-pill">${b}</span>`).join('')}
-                    </div>
-                </div>
-
-                ${n.proTip ? `
-                <div class="pro-tip">
-                    <div class="pro-tip-label" data-i18n="pro-tip">💡 ${t('proTip')}</div>
-                    <div class="pro-tip-text">${getLocalizedValue(n.proTip)}</div>
-                </div>
-                ` : ''}
-
-                <div class="result-tags">
-                    ${n.tags.map(tag => `<span class="result-tag">#${tag}</span>`).join('')}
-                </div>
-            `;
-
-            document.getElementById('personality-badge').textContent = `${t('youreA')} ${n.personality}`;
-        }
-
-        function restartQuiz() {
-            currentQuestion = 0;
-            answers = {};
-
-            const result = document.getElementById('result-screen');
-            const intro = document.getElementById('intro-screen');
-
-            result.classList.remove('visible');
-            result.classList.add('exit');
-
-            setTimeout(() => {
-                result.classList.add('hidden');
-                result.classList.remove('exit');
-                intro.classList.remove('hidden', 'exit');
-            }, 500);
-        }
-
-        function launchConfetti() {
-            const canvas = document.getElementById('confetti');
-            const ctx = canvas.getContext('2d');
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-
-            const pieces = [];
-            const colors = ['#E85D4C', '#C9A227', '#7FB5A8', '#2D5A6B', '#F5F1E8'];
-
-            for (let i = 0; i < 100; i++) {
-                pieces.push({
-                    x: canvas.width / 2,
-                    y: canvas.height / 2,
-                    size: Math.random() * 8 + 4,
-                    color: colors[Math.floor(Math.random() * colors.length)],
-                    vx: (Math.random() - 0.5) * 15,
-                    vy: (Math.random() - 0.5) * 15 - 5,
-                    rotation: Math.random() * 360,
-                    rotationSpeed: (Math.random() - 0.5) * 10
-                });
-            }
-
-            let frame = 0;
-            function animate() {
-                ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-                pieces.forEach(p => {
-                    p.x += p.vx;
-                    p.y += p.vy;
-                    p.vy += 0.3;
-                    p.rotation += p.rotationSpeed;
-
-                    ctx.save();
-                    ctx.translate(p.x, p.y);
-                    ctx.rotate(p.rotation * Math.PI / 180);
-                    ctx.fillStyle = p.color;
-                    ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size);
-                    ctx.restore();
-                });
-
-                frame++;
-                if (frame < 120) {
-                    requestAnimationFrame(animate);
-                } else {
-                    ctx.clearRect(0, 0, canvas.width, canvas.height);
-                }
-            }
-
-            animate();
-        }
-
-        window.addEventListener('resize', () => {
-            const canvas = document.getElementById('confetti');
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-        });
-
-        // Load saved language preference (default to PT)
-        document.addEventListener('DOMContentLoaded', () => {
-            const saved = localStorage.getItem('floripa-lang');
-            if (saved === 'en') {
-                setLanguage('en');
-            }
-        });
-    </script>
+<a class="pular" href="#lista">Pular pra lista</a>
+<main>
+<section class="palco" id="palco">
+<header class="topo">
+<a class="marca" href="index.html">Vamos Floripa</a>
+<nav aria-label="Partes do site"><a href="index.html" data-ir="praia">Praias</a><a href="where-to-stay.html" data-ir="ficar" aria-current="page">Onde ficar</a><a href="hidden-gems.html" data-ir="segredo">Segredos</a></nav>
+<div class="lingua" role="group" aria-label="Idioma"><a href="where-to-stay.html" lang="pt-BR" hreflang="pt-BR" aria-label="PT, português" aria-current="true">PT</a><a href="en/where-to-stay.html" lang="en" hreflang="en" aria-label="EN, English">EN</a></div>
+</header>
+<h1 id="titulo">Onde você vai dormir?</h1>
+<canvas id="ilha" role="img" aria-label="Mapa em 3D da ilha de Santa Catarina. Tudo o que está nele também está na lista abaixo."></canvas>
+<div class="nomes" id="nomes" aria-hidden="true"></div>
+<noscript><style>.palco{background:var(--ceu) var(--foto) 50% 60%/cover no-repeat}.palco canvas{display:none}</style><p class="aviso">O mapa 3D precisa de JavaScript, mas a lista completa está logo abaixo.</p></noscript>
+<div class="pe" id="pe"></div>
+<aside class="painel" id="painel" hidden></aside>
+</section>
+<div class="divisa"></div>
+<section class="lista" id="lista">
+<h2 id="lista-h">Todos os bairros</h2>
+<p id="lista-p">Os preços são uma ideia, juntada de anúncios e reportagens. Confira antes de reservar.</p>
+<div id="lista-c">
+<ul class="linhas">
+<li data-id="jurere-internacional"><a href="where-to-stay.html?bairro=jurere-internacional"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#FF4A2B"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Jurerê Internacional</strong> <span class="reg">Norte</span></span><span class="ld">Ruas largas, casarões sem muro e mar calminho. No verão quem manda são os beach clubs: casas como o P12 trazem DJ grande e a festa começa de tarde. Fora de temporada, é quase silêncio.</span></a></li>
+<li data-id="jurere-tradicional"><a href="where-to-stay.html?bairro=jurere-tradicional"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#1457D9"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Jurerê Tradicional</strong> <span class="reg">Norte</span></span><span class="ld">É a mesma faixa de praia do Internacional, sem a ostentação. Mar calmo e raso, pousada simples e casa de praia. O Niemeyer desenhou o plano original em 1958, com alamedas só pra pedestre.</span></a></li>
+<li data-id="canasvieiras"><a href="where-to-stay.html?bairro=canasvieiras"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#FFC21A"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Canasvieiras</strong> <span class="reg">Norte</span></span><span class="ld">Mar quentinho e calmo, e tudo a pé: mercado, farmácia, restaurante. Os argentinos vêm desde os anos 60, então no verão a rua fala portunhol. Em janeiro lota.</span></a></li>
+<li data-id="ingleses"><a href="where-to-stay.html?bairro=ingleses"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#FF4FA0"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Ingleses</strong> <span class="reg">Norte</span></span><span class="ld">Quase 5 km de praia e mais de 46 mil moradores, então funciona o ano todo. O canto sul é mais calmo e dá nas dunas, boas pra sandboard. O norte pega onda mais forte.</span></a></li>
+<li data-id="santinho"><a href="where-to-stay.html?bairro=santinho"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#0E9F6E"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Santinho</strong> <span class="reg">Norte</span></span><span class="ld">Mar aberto, duna e mata nativa. O resort Costão do Santinho ocupa o canto sul, com 11 piscinas e comida incluída. Ali nas pedras tem inscrições rupestres de mais de 5 mil anos.</span></a></li>
+<li data-id="praia-brava"><a href="where-to-stay.html?bairro=praia-brava"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#8B3FE0"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Praia Brava</strong> <span class="reg">Norte</span></span><span class="ld">Onda forte, morro verde e prédio perto da areia. Você chega por cima do morro, e o mirante lá no alto mostra a praia inteira. No verão enche de surfista e gente nova.</span></a></li>
+<li data-id="lagoa-da-conceicao"><a href="where-to-stay.html?bairro=lagoa-da-conceicao"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#FF4A2B"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Lagoa da Conceição</strong> <span class="reg">Leste</span></span><span class="ld">Bar, sushi, música ao vivo e gente de notebook, tudo em volta de uma lagoa cheia de vela. A noite acontece no Centrinho. Joaquina e Praia Mole ficam a uns 3 km.</span></a></li>
+<li data-id="barra-da-lagoa"><a href="where-to-stay.html?bairro=barra-da-lagoa"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#1457D9"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Barra da Lagoa</strong> <span class="reg">Leste</span></span><span class="ld">Aqui a lagoa encontra o mar por um canal cheio de barco de pesca. A onda é mansa, por isso tem tanta escolinha de surf. Tem hostel, coliving e o Projeto Tamar, com as tartarugas.</span></a></li>
+<li data-id="campeche"><a href="where-to-stay.html?bairro=campeche"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#FFC21A"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Campeche</strong> <span class="reg">Sul</span></span><span class="ld">Bairro de verdade, com 31 mil moradores, ciclovia e comércio na Avenida Pequeno Príncipe inteira. A praia é comprida e a onda é boa. O aeroporto fica a uns 10 km.</span></a></li>
+<li data-id="armacao"><a href="where-to-stay.html?bairro=armacao"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#FF4FA0"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Armação</strong> <span class="reg">Sul</span></span><span class="ld">Vila de pescador com igreja de 1772, do tempo da caça à baleia. O canto sul tem mar calmo e raso; o norte pega onda. Daqui sai o barco pra Ilha do Campeche, e o Matadeiro é logo ali a pé.</span></a></li>
+<li data-id="pantano-do-sul"><a href="where-to-stay.html?bairro=pantano-do-sul"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#0E9F6E"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Pântano do Sul</strong> <span class="reg">Sul</span></span><span class="ld">Barco na areia, peixe na mesa e sotaque manezinho. O Bar do Arante abriu em 1958 e tem as paredes cobertas de bilhetinhos, mania que começou com os campistas nos anos 70.</span></a></li>
+<li data-id="ribeirao-da-ilha"><a href="where-to-stay.html?bairro=ribeirao-da-ilha"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#8B3FE0"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Ribeirão da Ilha</strong> <span class="reg">Baía Sul</span></span><span class="ld">Casinhas açorianas coloridas, pracinha com igreja e restaurante em cima da água. Floripa cria cerca de 90% das ostras do Brasil, e a maior parte sai daqui. Venha almoçar e fique pro pôr do sol.</span></a></li>
+<li data-id="centro"><a href="where-to-stay.html?bairro=centro"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#FF4A2B"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Centro</strong> <span class="reg">Centro</span></span><span class="ld">A Floripa antiga: Mercado Público, a praça, os bares do lado leste e ônibus pra ilha toda saindo do TICEN. Não tem praia pra banho, mas é a base mais fácil pra quem tá sem carro.</span></a></li>
+<li data-id="trindade"><a href="where-to-stay.html?bairro=trindade"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#1457D9"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Trindade</strong> <span class="reg">Centro</span></span><span class="ld">Quem dá o ritmo aqui é a UFSC. A Rua Lauro Linhares tem almoço barato, bar e barulho até tarde. No semestre ferve, nas férias de verão acalma.</span></a></li>
+<li data-id="santa-monica"><a href="where-to-stay.html?bairro=santa-monica"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#FFC21A"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Santa Mônica</strong> <span class="reg">Centro</span></span><span class="ld">Plano, residencial e bom de andar a pé. Na Avenida Madre Benvenuta ficam os restaurantes, os bares e o Villa Romana; uma rua pra trás, é casa e sossego. Perto da UFSC e da UDESC.</span></a></li>
+<li data-id="santo-antonio-de-lisboa"><a href="where-to-stay.html?bairro=santo-antonio-de-lisboa"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#FF4FA0"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Santo Antônio de Lisboa</strong> <span class="reg">Baía Norte</span></span><span class="ld">Casario colonial, igreja antiga e mesa na beira da água, de frente pro pôr do sol mais famoso da cidade. No fim de semana tem feirinha na Rua das Pedras. Peça ostra e não tenha pressa.</span></a></li>
+<li data-id="sambaqui"><a href="where-to-stay.html?bairro=sambaqui"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#0E9F6E"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Sambaqui</strong> <span class="reg">Baía Norte</span></span><span class="ld">Dois quilômetros depois de Santo Antônio, e bem mais quieto. Prainha de baía, água rasa, barco de pesca e bar de frutos do mar. O nome vem dos montes de conchas dos primeiros povos da ilha.</span></a></li>
+<li data-id="cacupe"><a href="where-to-stay.html?bairro=cacupe"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15h24v13H4z" fill="#8B3FE0"/><path d="M1.500 16 7 6h18l5.500 10z" fill="#E1532F"/><path d="M7 19h4.500v5H7zM20.500 19H25v5h-4.500zM13.800 19h4.400v9h-4.400z" fill="#FFE07A"/></svg><span class="ln"><strong>Cacupé</strong> <span class="reg">Baía Norte</span></span><span class="ld">Condomínio caro do lado de casa de pescador, tudo de frente pra baía. A areia é estreita e o mar não tem onda. Fica a uns 16 km do Centro, no caminho das praias do norte. Não acontece quase nada, e é essa a graça.</span></a></li>
+</ul>
+</div>
+</section>
+<section class="notas">
+<div><h2>Como o site sabe</h2><p>A gente pega o vento de agora no <a href="https://open-meteo.com/">Open-Meteo</a> e o relevo real da ilha. Pra cada praia, o site anda 4 km contra o vento e procura um morro no caminho. Se tem morro, o guarda-sol abre. É uma conta, não um morador na areia: rajada, chuva e corrente ficam de fora.</p></div>
+<div><h2>Antes de entrar no mar</h2><p>Olhe a bandeira do guarda-vidas e fique perto do posto. Praia abrigada do vento também tem corrente. Depois de chuva forte, confira se a água está própria pra banho no site do <a href="https://balneabilidade.ima.sc.gov.br/">IMA</a>, que testa os pontos da ilha.</p></div>
+<div><h2>Por que o vento importa tanto</h2><p>A ilha tem uns 54 km de norte a sul e praia virada pra todo lado. No nordeste, comum no verão, o sul da ilha costuma ficar mais protegido. Quando entra o vento sul, o norte agradece.</p></div>
+<div><h2>E o cachorro?</h2><p>Em quase toda praia da cidade não pode. Só os trechos marcados do Campeche e dos Ingleses aceitam, até as 9h e a partir das 17h, com coleira de identificação, carteira de vacinação e um adulto junto. A regra é o <a href="https://www.legisweb.com.br/legislacao/?id=491558">Decreto 29014</a>, de 2026.</p></div>
+</section>
+</main>
+<footer class="rodape">
+<p>Vento e mar: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Mapa: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL). Relevo: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>.</p>
+<p>Vamos Floripa, 2026</p>
+</footer>
+<script defer src="js/mapa.js?tqkzq4"></script>
+<script defer src="js/lugares.js?tqkzq4"></script>
+<script defer src="js/textos.js?tqkzq4"></script>
+<script defer src="js/partes.js?tqkzum"></script>
+<script defer src="js/beaches.js?tqkzq4"></script>
+<script defer src="js/neighborhoods.js?tqkzq4"></script>
+<script defer src="js/gems.js?tqkzq4"></script>
+<script defer src="js/vento.js?tqkzq4"></script>
+<script defer src="js/ilha.js?tqkzq4"></script>
+<script defer src="js/app.js?tqkzum"></script>
 </body>
 </html>

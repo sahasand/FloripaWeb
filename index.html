@@ -1,522 +1,110 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-modo="praia" data-pagina="praia">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YWZ0Z7G7F4"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-YWZ0Z7G7F4');
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n-en="Vamos Floripa · 27 Beaches, 17 Neighborhoods, 27 Secrets" data-i18n-pt="Vamos Floripa · 27 Praias, 17 Bairros, 27 Segredos">Vamos Floripa · 27 Praias, 17 Bairros, 27 Segredos</title>
-    <meta name="description" content="Descubra sua Floripa perfeita! Quiz interativo pra 27 praias, 17 bairros + 27 segredos locais. Planeje sua aventura na ilha." data-i18n-en="Discover your perfect Floripa experience! Interactive quizzes for 27 beaches, 17 neighborhoods + 27 local secrets. Plan your island adventure." data-i18n-pt="Descubra sua Floripa perfeita! Quiz interativo pra 27 praias, 17 bairros + 27 segredos locais. Planeje sua aventura na ilha.">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Vamos Floripa" data-i18n-en="Vamos Floripa" data-i18n-pt="Vamos Floripa">
-    <meta property="og:description" content="27 praias. 17 bairros. 27 segredos locais. Descubra sua Floripa perfeita." data-i18n-en="27 beaches. 17 neighborhoods. 27 local secrets. Discover your perfect Floripa." data-i18n-pt="27 praias. 17 bairros. 27 segredos locais. Descubra sua Floripa perfeita.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://vamosfloripa.com/">
-    <meta property="og:image" content="https://vamosfloripa.com/images/og-home.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Vamos Floripa" data-i18n-en="Vamos Floripa" data-i18n-pt="Vamos Floripa">
-    <meta name="twitter:description" content="27 praias. 17 bairros. 27 segredos locais. Descubra sua Floripa perfeita." data-i18n-en="27 beaches. 17 neighborhoods. 27 local secrets. Discover your perfect Floripa." data-i18n-pt="27 praias. 17 bairros. 27 segredos locais. Descubra sua Floripa perfeita.">
-
-    <!-- SEO: Canonical & Language -->
-    <link rel="canonical" href="https://vamosfloripa.com/">
-    <link rel="alternate" hreflang="pt-BR" href="https://vamosfloripa.com/">
-    <link rel="alternate" hreflang="en" href="https://vamosfloripa.com/">
-    <link rel="alternate" hreflang="x-default" href="https://vamosfloripa.com/">
-
-    <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Vamos Floripa",
-      "url": "https://vamosfloripa.com",
-      "description": "Guia interativo para descobrir praias, bairros e segredos de Florianópolis",
-      "areaServed": {
-        "@type": "City",
-        "name": "Florianópolis",
-        "addressRegion": "SC",
-        "addressCountry": "BR"
-      }
-    }
-    </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital@0;1&family=Bebas+Neue&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Que praia dá hoje? O vento escolhe | Vamos Floripa</title>
+<meta name="description" content="Veja em 3D quais praias de Florianópolis estão abrigadas do vento agora, e quais ficam boas amanhã. 32 praias, com o relevo real da ilha.">
+<link rel="canonical" href="https://vamosfloripa.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://vamosfloripa.com/">
+<link rel="alternate" hreflang="en" href="https://vamosfloripa.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://vamosfloripa.com/">
+<meta property="og:site_name" content="Vamos Floripa">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Que praia dá hoje? O vento escolhe">
+<meta property="og:description" content="Veja em 3D quais praias de Florianópolis estão abrigadas do vento agora, e quais ficam boas amanhã. 32 praias, com o relevo real da ilha.">
+<meta property="og:url" content="https://vamosfloripa.com/">
+<meta property="og:image" content="https://vamosfloripa.com/images/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFD23F">
+<link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bagel-fat-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?tqkzu0">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Que praia dá hoje? O vento escolhe","itemListElement":[{"@type":"ListItem","position":1,"name":"Lagoinha do Leste","url":"https://vamosfloripa.com/?praia=lagoinha-do-leste"},{"@type":"ListItem","position":2,"name":"Praia do Saquinho","url":"https://vamosfloripa.com/?praia=praia-do-saquinho"},{"@type":"ListItem","position":3,"name":"Praia dos Naufragados","url":"https://vamosfloripa.com/?praia=praia-dos-naufragados"},{"@type":"ListItem","position":4,"name":"Praia do Gravatá","url":"https://vamosfloripa.com/?praia=praia-do-gravata"},{"@type":"ListItem","position":5,"name":"Costa da Lagoa","url":"https://vamosfloripa.com/?praia=costa-da-lagoa"},{"@type":"ListItem","position":6,"name":"Ilha do Campeche","url":"https://vamosfloripa.com/?praia=ilha-do-campeche"},{"@type":"ListItem","position":7,"name":"Praia da Joaquina","url":"https://vamosfloripa.com/?praia=praia-da-joaquina"},{"@type":"ListItem","position":8,"name":"Praia Mole","url":"https://vamosfloripa.com/?praia=praia-mole"},{"@type":"ListItem","position":9,"name":"Praia da Galheta","url":"https://vamosfloripa.com/?praia=praia-da-galheta"},{"@type":"ListItem","position":10,"name":"Barra da Lagoa","url":"https://vamosfloripa.com/?praia=barra-da-lagoa"},{"@type":"ListItem","position":11,"name":"Praia do Moçambique","url":"https://vamosfloripa.com/?praia=praia-do-mocambique"},{"@type":"ListItem","position":12,"name":"Praia do Campeche","url":"https://vamosfloripa.com/?praia=praia-do-campeche"},{"@type":"ListItem","position":13,"name":"Praia do Novo Campeche","url":"https://vamosfloripa.com/?praia=novo-campeche"},{"@type":"ListItem","position":14,"name":"Praia da Armação","url":"https://vamosfloripa.com/?praia=praia-da-armacao"},{"@type":"ListItem","position":15,"name":"Praia do Matadeiro","url":"https://vamosfloripa.com/?praia=praia-do-matadeiro"},{"@type":"ListItem","position":16,"name":"Pântano do Sul","url":"https://vamosfloripa.com/?praia=pantano-do-sul"},{"@type":"ListItem","position":17,"name":"Praia dos Açores","url":"https://vamosfloripa.com/?praia=praia-dos-acores"},{"@type":"ListItem","position":18,"name":"Praia da Solidão","url":"https://vamosfloripa.com/?praia=praia-da-solidao"},{"@type":"ListItem","position":19,"name":"Lagoa do Peri","url":"https://vamosfloripa.com/?praia=lagoa-do-peri"},{"@type":"ListItem","position":20,"name":"Ribeirão da Ilha","url":"https://vamosfloripa.com/?praia=ribeirao-da-ilha"},{"@type":"ListItem","position":21,"name":"Jurerê Internacional","url":"https://vamosfloripa.com/?praia=jurere-internacional"},{"@type":"ListItem","position":22,"name":"Jurerê Tradicional","url":"https://vamosfloripa.com/?praia=jurere-tradicional"},{"@type":"ListItem","position":23,"name":"Praia da Daniela","url":"https://vamosfloripa.com/?praia=praia-da-daniela"},{"@type":"ListItem","position":24,"name":"Praia do Forte","url":"https://vamosfloripa.com/?praia=praia-do-forte"},{"@type":"ListItem","position":25,"name":"Canasvieiras","url":"https://vamosfloripa.com/?praia=canasvieiras"},{"@type":"ListItem","position":26,"name":"Lagoinha do Norte","url":"https://vamosfloripa.com/?praia=lagoinha-do-norte"},{"@type":"ListItem","position":27,"name":"Praia Brava","url":"https://vamosfloripa.com/?praia=praia-brava"},{"@type":"ListItem","position":28,"name":"Praia dos Ingleses","url":"https://vamosfloripa.com/?praia=praia-dos-ingleses"},{"@type":"ListItem","position":29,"name":"Praia do Santinho","url":"https://vamosfloripa.com/?praia=praia-do-santinho"},{"@type":"ListItem","position":30,"name":"Lagoa da Conceição","url":"https://vamosfloripa.com/?praia=lagoa-da-conceicao"},{"@type":"ListItem","position":31,"name":"Santo Antônio de Lisboa","url":"https://vamosfloripa.com/?praia=santo-antonio-de-lisboa"},{"@type":"ListItem","position":32,"name":"Sambaqui","url":"https://vamosfloripa.com/?praia=sambaqui"}]}</script>
+<!-- Page written by tools/gerar.js. Edit js/textos.js or the data files, then run it again. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YWZ0Z7G7F4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-YWZ0Z7G7F4');</script>
 </head>
 <body>
-    <div class="ocean-bg"></div>
-    <div class="waves">
-        <div class="wave"></div>
-        <div class="wave"></div>
-    </div>
-
-    <div class="container">
-        <div class="map-scroll">
-            <div class="lang-switch">
-                <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
-                <button class="lang-btn active" data-lang="pt" onclick="setLanguage('pt')">PT</button>
-            </div>
-
-            <div class="intro-screen">
-                <div class="intro-icon">
-                    <img src="images/title1.png" alt="Mapa ilustrado da ilha de Florianópolis" class="hero-island">
-                </div>
-                <h1 data-i18n-en="Vamos Floripa" data-i18n-pt="Vamos Floripa">Vamos Floripa</h1>
-                <p class="subtitle" data-i18n-en="Your Island Guide Awaits" data-i18n-pt="Seu Guia da Ilha Te Espera">Seu Guia da Ilha Te Espera</p>
-                <p class="intro-text" data-i18n-en="25+ beaches. 15+ neighborhoods. One magical island. Let us help you find your perfect Florianópolis experience." data-i18n-pt="25+ praias. 15+ bairros. Uma ilha mágica. Deixa a gente te ajudar a encontrar sua experiência perfeita em Floripa.">
-                    25+ praias. 15+ bairros. Uma ilha mágica.
-                    Deixa a gente te ajudar a encontrar sua experiência perfeita em Floripa.
-                </p>
-
-                <div class="landing-cards">
-                    <a href="find-your-beach.html" class="landing-card">
-                        <div class="landing-card-icon"><img src="images/fancy_icon_1.png" alt="Quiz de praias de Floripa" class="card-icon"></div>
-                        <div class="landing-card-title" data-i18n-en="Find Your Beach" data-i18n-pt="Encontre Sua Praia">Encontre Sua Praia</div>
-                        <div class="landing-card-desc" data-i18n-en="From legendary surf breaks to hidden coves, discover which of Floripa's 25+ beaches matches your soul." data-i18n-pt="De ondas lendárias a enseadas escondidas, descubra qual das 25+ praias de Floripa combina com você.">
-                            De ondas lendárias a enseadas escondidas, descubra qual das 25+ praias de Floripa combina com você.
-                        </div>
-                    </a>
-
-                    <a href="where-to-stay.html" class="landing-card">
-                        <div class="landing-card-icon"><img src="images/fancy_icon_2.png" alt="Guia de bairros de Florianópolis" class="card-icon"></div>
-                        <div class="landing-card-title" data-i18n-en="Where to Stay" data-i18n-pt="Onde Ficar">Onde Ficar</div>
-                        <div class="landing-card-desc" data-i18n-en="Luxury beach clubs or bohemian surf villages? Find the neighborhood that fits your vibe and budget." data-i18n-pt="Beach clubs de luxo ou vilas de surf descontraídas? Encontre o bairro que combina com seu estilo e orçamento.">
-                            Beach clubs de luxo ou vilas de surf descontraídas? Encontre o bairro que combina com seu estilo e orçamento.
-                        </div>
-                    </a>
-
-                    <a href="hidden-gems.html" class="landing-card">
-                        <div class="landing-card-icon"><img src="images/fancy_icon_3.png" alt="Segredos escondidos de Floripa" class="card-icon"></div>
-                        <div class="landing-card-title" data-i18n-en="Hidden Gems" data-i18n-pt="Segredos da Ilha">Segredos da Ilha</div>
-                        <div class="landing-card-desc" data-i18n-en="Unlock 27 secrets only locals know—hidden beaches, magic passwords, and experiences beyond the guidebooks." data-i18n-pt="Desvende 27 segredos que só os locais conhecem—praias escondidas, senhas mágicas e experiências fora dos guias turísticos.">
-                            Desvende 27 segredos que só os locais conhecem—praias escondidas, senhas mágicas e experiências fora dos guias turísticos.
-                        </div>
-                    </a>
-                </div>
-
-                <div class="landing-footer">
-                    <p data-i18n-en="Brazil's safest major city · #1 digital nomad destination" data-i18n-pt="A cidade grande mais segura do Brasil · Destino #1 pra nômades digitais">A cidade grande mais segura do Brasil · Destino #1 pra nômades digitais</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <style>
-        /* ═══════════════════════════════════════════════════════════════
-           HOME PAGE — Single-Screen Nautical Portal
-           Viewport-constrained, no-scroll landing experience
-           ═══════════════════════════════════════════════════════════════ */
-
-        /* Override container for full viewport */
-        body {
-            overflow: hidden;
-            height: 100vh;
-        }
-
-        .container {
-            min-height: 100vh;
-            max-height: 100vh;
-            padding: 15px;
-        }
-
-        .map-scroll {
-            max-height: calc(100vh - 30px);
-            height: calc(100vh - 30px);
-            padding: 25px 30px 20px;
-            display: flex;
-            flex-direction: column;
-            overflow: hidden;
-        }
-
-        /* Remove the default border */
-        .map-scroll::before {
-            top: 10px;
-            left: 10px;
-            right: 10px;
-            bottom: 10px;
-            border-width: 1px;
-            opacity: 0.25;
-        }
-
-        /* Language switch */
-        .lang-switch {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            display: flex;
-            gap: 4px;
-            z-index: 100;
-        }
-
-        .lang-btn {
-            background: rgba(45, 90, 107, 0.25);
-            border: 1px solid rgba(45, 90, 107, 0.4);
-            color: var(--ocean-deep);
-            padding: 5px 10px;
-            border-radius: 3px;
-            cursor: pointer;
-            font-family: 'Bebas Neue', sans-serif;
-            font-size: 0.75rem;
-            letter-spacing: 0.1em;
-            transition: all 0.3s ease;
-        }
-
-        .lang-btn:hover {
-            background: rgba(45, 90, 107, 0.4);
-        }
-
-        .lang-btn.active {
-            background: var(--coral);
-            border-color: var(--coral);
-            color: var(--foam);
-        }
-
-        /* Intro screen - flex container */
-        .intro-screen {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            gap: 0;
-        }
-
-        /* Hero island - compact */
-        .intro-icon {
-            margin-bottom: 8px;
-            animation: fadeSlideDown 0.8s ease-out forwards;
-        }
-
-        .intro-icon::before {
-            width: 200px;
-            height: 120px;
-        }
-
-        .hero-island {
-            width: clamp(120px, 18vh, 180px);
-            filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.12));
-        }
-
-        @keyframes fadeSlideDown {
-            from {
-                opacity: 0;
-                transform: translateY(-20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Title - tighter */
-        .intro-screen h1 {
-            font-size: clamp(2rem, 5vh, 3rem);
-            margin-bottom: 2px;
-            animation: fadeSlideUp 0.6s ease-out 0.2s both;
-        }
-
-        .intro-screen h1::after {
-            width: 60px;
-            height: 2px;
-            margin: 8px auto;
-        }
-
-        @keyframes fadeSlideUp {
-            from {
-                opacity: 0;
-                transform: translateY(15px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Subtitle */
-        .intro-screen .subtitle {
-            font-size: clamp(0.85rem, 1.8vh, 1rem);
-            margin-bottom: clamp(8px, 2vh, 16px);
-            animation: fadeSlideUp 0.6s ease-out 0.3s both;
-        }
-
-        /* Intro text - condensed */
-        .intro-screen .intro-text {
-            font-size: clamp(0.85rem, 1.6vh, 0.95rem);
-            line-height: 1.6;
-            margin-bottom: clamp(12px, 2.5vh, 20px);
-            max-width: 480px;
-            animation: fadeSlideUp 0.6s ease-out 0.4s both;
-        }
-
-        /* Landing cards - horizontal layout */
-        .landing-cards {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: clamp(10px, 1.5vw, 18px);
-            margin-top: 0;
-            width: 100%;
-            max-width: 800px;
-            animation: fadeSlideUp 0.6s ease-out 0.5s both;
-        }
-
-        .landing-card {
-            padding: clamp(12px, 2vh, 18px) clamp(10px, 1.5vw, 16px);
-            border-radius: 10px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-        }
-
-        .landing-card::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(circle at 50% 0%, rgba(201, 162, 39, 0.15) 0%, transparent 60%);
-            opacity: 0;
-            transition: opacity 0.3s ease;
-        }
-
-        .landing-card:hover::before {
-            opacity: 1;
-        }
-
-        .landing-card:hover {
-            transform: translateY(-6px) scale(1.02);
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
-            border-color: var(--gold);
-        }
-
-        /* Staggered card animations */
-        .landing-card:nth-child(1) { animation: cardReveal 0.5s ease-out 0.6s both; }
-        .landing-card:nth-child(2) { animation: cardReveal 0.5s ease-out 0.7s both; }
-        .landing-card:nth-child(3) { animation: cardReveal 0.5s ease-out 0.8s both; }
-
-        @keyframes cardReveal {
-            from {
-                opacity: 0;
-                transform: translateY(20px) scale(0.95);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0) scale(1);
-            }
-        }
-
-        /* Card icons - smaller */
-        .landing-card-icon {
-            margin-bottom: 6px;
-            line-height: 0;
-        }
-
-        .card-icon {
-            width: clamp(50px, 8vh, 80px);
-            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-        }
-
-        .landing-card:hover .card-icon {
-            transform: scale(1.12) rotate(5deg);
-        }
-
-        /* Card title */
-        .landing-card-title {
-            font-size: clamp(0.9rem, 1.8vh, 1.2rem);
-            margin-top: 0;
-            margin-bottom: 4px;
-            letter-spacing: 0.1em;
-        }
-
-        /* Card description - condensed */
-        .landing-card-desc {
-            font-size: clamp(0.7rem, 1.3vh, 0.85rem);
-            line-height: 1.45;
-            opacity: 0.85;
-        }
-
-        /* Footer - compact */
-        .landing-footer {
-            margin-top: clamp(10px, 2vh, 20px);
-            animation: fadeSlideUp 0.6s ease-out 0.9s both;
-        }
-
-        .landing-footer p {
-            font-size: clamp(0.7rem, 1.2vh, 0.8rem);
-            opacity: 0.7;
-            letter-spacing: 0.02em;
-        }
-
-        /* ═══════════════════════════════════════════════════════════════
-           MOBILE RESPONSIVE — Stack cards vertically on small screens
-           ═══════════════════════════════════════════════════════════════ */
-
-        @media (max-width: 700px) {
-            .container {
-                padding: 10px;
-            }
-
-            .map-scroll {
-                max-height: calc(100vh - 20px);
-                height: calc(100vh - 20px);
-                padding: 20px 15px 15px;
-            }
-
-            .landing-cards {
-                grid-template-columns: 1fr;
-                gap: 8px;
-                max-width: 100%;
-            }
-
-            .landing-card {
-                flex-direction: row;
-                text-align: left;
-                padding: 10px 14px;
-                gap: 12px;
-            }
-
-            .landing-card-icon {
-                margin-bottom: 0;
-                flex-shrink: 0;
-            }
-
-            .card-icon {
-                width: 45px;
-            }
-
-            .landing-card-content {
-                flex: 1;
-                min-width: 0;
-            }
-
-            .landing-card-title {
-                font-size: 1rem;
-                margin-bottom: 2px;
-            }
-
-            .landing-card-desc {
-                font-size: 0.75rem;
-                display: -webkit-box;
-                -webkit-line-clamp: 2;
-                -webkit-box-orient: vertical;
-                overflow: hidden;
-            }
-
-            .hero-island {
-                width: clamp(100px, 15vh, 140px);
-            }
-
-            .intro-screen h1 {
-                font-size: clamp(1.8rem, 5vh, 2.5rem);
-            }
-
-            .intro-screen .intro-text {
-                font-size: 0.8rem;
-                margin-bottom: 10px;
-            }
-
-            .landing-footer {
-                margin-top: 8px;
-            }
-        }
-
-        /* Very short screens (landscape mobile) */
-        @media (max-height: 600px) {
-            .hero-island {
-                width: clamp(80px, 12vh, 120px);
-            }
-
-            .intro-screen h1::after {
-                margin: 5px auto;
-            }
-
-            .intro-screen .intro-text {
-                display: none;
-            }
-
-            .landing-card-desc {
-                display: none;
-            }
-
-            .landing-card {
-                padding: 10px 12px;
-            }
-
-            .landing-footer {
-                display: none;
-            }
-        }
-
-        /* Tall screens - more generous spacing */
-        @media (min-height: 800px) {
-            .intro-icon {
-                margin-bottom: 15px;
-            }
-
-            .intro-screen .subtitle {
-                margin-bottom: 20px;
-            }
-
-            .intro-screen .intro-text {
-                margin-bottom: 25px;
-            }
-
-            .landing-cards {
-                gap: 20px;
-            }
-
-            .landing-card {
-                padding: 20px;
-            }
-        }
-    </style>
-
-    <script>
-        function setLanguage(lang) {
-            document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
-
-            // Update buttons
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.toggle('active', btn.dataset.lang === lang);
-            });
-
-            // Update all i18n elements
-            document.querySelectorAll('[data-i18n-en]').forEach(el => {
-                const text = lang === 'pt' ? el.dataset.i18nPt : el.dataset.i18nEn;
-                if (el.tagName === 'META') {
-                    el.setAttribute('content', text);
-                } else if (el.tagName === 'TITLE') {
-                    document.title = text;
-                } else {
-                    el.textContent = text;
-                }
-            });
-
-            localStorage.setItem('floripa-lang', lang);
-        }
-
-        // Load saved preference or default to PT
-        document.addEventListener('DOMContentLoaded', () => {
-            const saved = localStorage.getItem('floripa-lang');
-            if (saved === 'en') {
-                setLanguage('en');
-            }
-        });
-    </script>
+<a class="pular" href="#lista">Pular pra lista</a>
+<main>
+<section class="palco" id="palco">
+<header class="topo">
+<a class="marca" href="index.html">Vamos Floripa</a>
+<nav aria-label="Partes do site"><a href="index.html" data-ir="praia" aria-current="page">Praias</a><a href="where-to-stay.html" data-ir="ficar">Onde ficar</a><a href="hidden-gems.html" data-ir="segredo">Segredos</a></nav>
+<div class="lingua" role="group" aria-label="Idioma"><a href="index.html" lang="pt-BR" hreflang="pt-BR" aria-label="PT, português" aria-current="true">PT</a><a href="en/index.html" lang="en" hreflang="en" aria-label="EN, English">EN</a></div>
+</header>
+<h1 id="titulo">Que praia dá hoje?</h1>
+<canvas id="ilha" role="img" aria-label="Mapa em 3D da ilha de Santa Catarina. Tudo o que está nele também está na lista abaixo."></canvas>
+<div class="nomes" id="nomes" aria-hidden="true"></div>
+<noscript><style>.palco{background:var(--ceu) var(--foto) 50% 60%/cover no-repeat}.palco canvas{display:none}</style><p class="aviso">O mapa 3D precisa de JavaScript, mas a lista completa está logo abaixo.</p></noscript>
+<div class="pe" id="pe"></div>
+<aside class="painel" id="painel" hidden></aside>
+</section>
+<div class="divisa"></div>
+<section class="lista" id="lista">
+<h2 id="lista-h">Todas as praias, pelo vento</h2>
+<p id="lista-p">A lista muda junto com o vento lá em cima.</p>
+<div id="lista-c">
+<ul class="linhas">
+<li data-id="lagoinha-do-leste"><a href="index.html?praia=lagoinha-do-leste"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4A2B"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Lagoinha do Leste</strong> <span class="reg">Sul</span></span><span class="ld">Aqui não chega estrada. Você sobe o morro pelo Pântano do Sul em mais ou menos uma hora ou vai pela trilha mais longa do Matadeiro. No fim, mar aberto com uma lagoa de água doce logo atrás da areia.</span></a></li>
+<li data-id="praia-do-saquinho"><a href="index.html?praia=praia-do-saquinho"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#1457D9"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia do Saquinho</strong> <span class="reg">Sul</span></span><span class="ld">A estrada acaba na Solidão e dali segue um caminho de concreto. Uns 20 minutos depois você chega numa praia pequena, com meia dúzia de casas e quase nenhum barulho.</span></a></li>
+<li data-id="praia-dos-naufragados"><a href="index.html?praia=praia-dos-naufragados"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FFC21A"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia dos Naufragados</strong> <span class="reg">Sul</span></span><span class="ld">É a ponta sul da ilha, e o nome vem de um naufrágio de 1753: de umas 250 pessoas, só 77 sobreviveram. Você chega pela mata e encontra uma praia larga, um farol de 1861 e um forte antigo no morro.</span></a></li>
+<li data-id="praia-do-gravata"><a href="index.html?praia=praia-do-gravata"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4FA0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia do Gravatá</strong> <span class="reg">Leste</span></span><span class="ld">Uma enseada de uns 75 metros entre a Praia Mole e a Joaquina, com pedra dos dois lados, gramado e dois ranchos de pesca. No caminho você passa pela rampa de parapente, com vista aberta pra Mole.</span></a></li>
+<li data-id="costa-da-lagoa"><a href="index.html?praia=costa-da-lagoa"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#0E9F6E"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Costa da Lagoa</strong> <span class="reg">Lagoa</span></span><span class="ld">Uma vila na beira da lagoa onde carro não entra. Você pega o barco de linha com os moradores, desce num ponto numerado e come peixe na beira d'água. Perto do ponto 16 tem uma cachoeira pequena.</span></a></li>
+<li data-id="ilha-do-campeche"><a href="index.html?praia=ilha-do-campeche"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#8B3FE0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Ilha do Campeche</strong> <span class="reg">Sul</span></span><span class="ld">Uma ilha pequena e protegida, com água bem clara e gravuras antigas nas pedras. Na alta temporada entram no máximo 800 pessoas por dia, então planeje: primeiro a autorização da prefeitura, depois o barco.</span></a></li>
+<li data-id="praia-da-joaquina"><a href="index.html?praia=praia-da-joaquina"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4A2B"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia da Joaquina</strong> <span class="reg">Leste</span></span><span class="ld">Foi aqui que o Hang Loose Pro de 1986 trouxe o Circuito Mundial de surf de volta ao Brasil. Não surfa? Alugue uma prancha de sandboard nas dunas da entrada e suba pra ver a lagoa lá de cima.</span></a></li>
+<li data-id="praia-mole"><a href="index.html?praia=praia-mole"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#1457D9"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia Mole</strong> <span class="reg">Leste</span></span><span class="ld">Areia fofa, onda forte e uma galera jovem que fica até o fim da tarde. É uma praia com longa tradição de receber bem o público LGBT+. Em 2009, Gabriel Medina venceu um campeonato aqui, aos 15 anos.</span></a></li>
+<li data-id="praia-da-galheta"><a href="index.html?praia=praia-da-galheta"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FFC21A"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia da Galheta</strong> <span class="reg">Leste</span></span><span class="ld">Um monumento natural municipal, com acesso por trilha curta desde a Praia Mole. Uma lei de 1997 permitia o naturismo. A prefeitura diz que a lei de 2016 acabou com isso, naturistas contestam e ainda há quem pratique.</span></a></li>
+<li data-id="barra-da-lagoa"><a href="index.html?praia=barra-da-lagoa"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4FA0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Barra da Lagoa</strong> <span class="reg">Leste</span></span><span class="ld">Vila de pescadores na saída do canal da lagoa, com as ondas mais mansas do leste e escolinhas de surf na areia. Atravesse a ponte pra chegar na Prainha e nas piscinas naturais, ou veja as tartarugas do Projeto Tamar.</span></a></li>
+<li data-id="praia-do-mocambique"><a href="index.html?praia=praia-do-mocambique"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#0E9F6E"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia do Moçambique</strong> <span class="reg">Leste</span></span><span class="ld">A maior praia da ilha, com um parque estadual atrás e quase nenhuma construção à vista. Virou Reserva Nacional de Surf em 2025 e tem a Bandeira Azul no verão 2026/27.</span></a></li>
+<li data-id="praia-do-campeche"><a href="index.html?praia=praia-do-campeche"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#8B3FE0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia do Campeche</strong> <span class="reg">Sul</span></span><span class="ld">Uma praia comprida e aberta, de frente pra Ilha do Campeche. Surfista espera a ondulação de sul e as direitas longas, em dia de vento o céu enche de kite e no inverno às vezes passa baleia-franca perto da areia.</span></a></li>
+<li data-id="novo-campeche"><a href="index.html?praia=novo-campeche"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4A2B"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia do Novo Campeche</strong> <span class="reg">Sul</span></span><span class="ld">A ponta mais nova do Campeche: ruas largas, café bom e restinga entre as casas e a areia. O mar é o mesmo do vizinho, aberto e gelado, só que com mais espaço pra canga.</span></a></li>
+<li data-id="praia-da-armacao"><a href="index.html?praia=praia-da-armacao"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#1457D9"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia da Armação</strong> <span class="reg">Sul</span></span><span class="ld">Vila de pescadores que nasceu como armação de baleias, com uma igreja de 1772 na beira da praia. O canto sul é calmo e raso, o lado norte é mar aberto. Daqui saem barcos pra Ilha do Campeche.</span></a></li>
+<li data-id="praia-do-matadeiro"><a href="index.html?praia=praia-do-matadeiro"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FFC21A"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia do Matadeiro</strong> <span class="reg">Sul</span></span><span class="ld">Carro não entra: é uma passarela e um caminho curto desde a Armação. O nome vem do tempo em que se matavam baleias nesta enseada. Hoje tem surfista, uns barzinhos simples e morro verde dos dois lados.</span></a></li>
+<li data-id="pantano-do-sul"><a href="index.html?praia=pantano-do-sul"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4FA0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Pântano do Sul</strong> <span class="reg">Sul</span></span><span class="ld">Barco na areia, rede secando e almoço quase com o pé na água. Aqui se pesca há uns 5 mil anos. No Bar do Arante, as paredes são cobertas de bilhetes escritos à mão por quem passou por lá.</span></a></li>
+<li data-id="praia-dos-acores"><a href="index.html?praia=praia-dos-acores"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#0E9F6E"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia dos Açores</strong> <span class="reg">Sul</span></span><span class="ld">É a mesma faixa de areia do Pântano do Sul, só que com menos gente, pouco comércio e mar mais forte. Tem a Bandeira Azul no verão 2026/27 e espaço de sobra pra caminhar.</span></a></li>
+<li data-id="praia-da-solidao"><a href="index.html?praia=praia-da-solidao"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#8B3FE0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia da Solidão</strong> <span class="reg">Sul</span></span><span class="ld">Uma enseada pequena onde acaba a estrada do sul. O Rio das Pacas deságua na praia, e uma trilha fácil de uns 15 minutos leva a uma cachoeira com poço de água fria e clara.</span></a></li>
+<li data-id="lagoa-do-peri"><a href="index.html?praia=lagoa-do-peri"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4A2B"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Lagoa do Peri</strong> <span class="reg">Sul</span></span><span class="ld">Sem sal e sem onda: a maior lagoa de água doce do litoral catarinense, dentro de um parque protegido e com árvore até perto da areia. Tem a Bandeira Azul no verão 2026/27.</span></a></li>
+<li data-id="ribeirao-da-ilha"><a href="index.html?praia=ribeirao-da-ilha"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#1457D9"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Ribeirão da Ilha</strong> <span class="reg">Baía Sul</span></span><span class="ld">Venha com fome. A maior parte das ostras cultivadas em Florianópolis sai desta vila, e os restaurantes servem em decks sobre a baía. Depois caminhe entre as casinhas açorianas e a antiga igreja da Lapa.</span></a></li>
+<li data-id="jurere-internacional"><a href="index.html?praia=jurere-internacional"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FFC21A"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Jurerê Internacional</strong> <span class="reg">Norte</span></span><span class="ld">Mansões sem muro, beach clubs e um mar morno que parece piscina. Ficou em primeiro entre as praias urbanas num ranking ibero-americano de 2025. No Réveillon e no Carnaval ferve, em maio é outro lugar.</span></a></li>
+<li data-id="jurere-tradicional"><a href="index.html?praia=jurere-tradicional"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4FA0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Jurerê Tradicional</strong> <span class="reg">Norte</span></span><span class="ld">O mesmo mar calmo do Internacional, sem o DJ. O bairro nasceu de um projeto de Oscar Niemeyer dos anos 1950, com alamedas só pra pedestres ligando as casas à praia.</span></a></li>
+<li data-id="praia-da-daniela"><a href="index.html?praia=praia-da-daniela"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#0E9F6E"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia da Daniela</strong> <span class="reg">Norte</span></span><span class="ld">Uns 2,5 km de areia virada pra baía, quase sem onda e com casas de veraneio atrás. Termina no Pontal, um banco de areia ao lado do mangue. Ganhou a primeira Bandeira Azul no verão 2026/27.</span></a></li>
+<li data-id="praia-do-forte"><a href="index.html?praia=praia-do-forte"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#8B3FE0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia do Forte</strong> <span class="reg">Norte</span></span><span class="ld">Uma praia pequena e calma do outro lado do morro de Jurerê, bem embaixo da Fortaleza de São José da Ponta Grossa, de 1740. Dá pra nadar, comer ostra com o pé na areia e subir pra ver a vista.</span></a></li>
+<li data-id="canasvieiras"><a href="index.html?praia=canasvieiras"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4A2B"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Canasvieiras</strong> <span class="reg">Norte</span></span><span class="ld">Mar calmo e morno, com hotel, sorveteria e mercado a poucos passos da areia. Em janeiro se ouve muito espanhol. Do trapiche saem barcos de pirata pra Ilha de Anhatomirim e sua fortaleza.</span></a></li>
+<li data-id="lagoinha-do-norte"><a href="index.html?praia=lagoinha-do-norte"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#1457D9"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Lagoinha do Norte</strong> <span class="reg">Norte</span></span><span class="ld">Uma praia curtinha na ponta norte, com mar calmo, trechos rasos e restaurante na areia. Uma trilha de uns 3 km pelo Morro do Rapa liga até a Praia Brava, com mirantes no caminho.</span></a></li>
+<li data-id="praia-brava"><a href="index.html?praia=praia-brava"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FFC21A"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia Brava</strong> <span class="reg">Norte</span></span><span class="ld">A exceção do norte calmo: uma praia entre morros verdes, com onda forte e buraco no fundo. Antes de descer, pare no mirante gratuito no alto da estrada.</span></a></li>
+<li data-id="praia-dos-ingleses"><a href="index.html?praia=praia-dos-ingleses"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4FA0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia dos Ingleses</strong> <span class="reg">Norte</span></span><span class="ld">Um bairro inteiro de praia, com buffet, fila de sorvete e dunas no fim. Escolha seu canto: o direito quase não tem onda, o esquerdo tem surf. Dizem que o nome vem de um navio inglês que afundou aqui.</span></a></li>
+<li data-id="praia-do-santinho"><a href="index.html?praia=praia-do-santinho"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#0E9F6E"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Praia do Santinho</strong> <span class="reg">Norte</span></span><span class="ld">Mar aberto, bom de surf, e no costão direito gravuras feitas há milhares de anos pelos primeiros povos da ilha. A visita é gratuita e tem placas pra ajudar a achar cada desenho.</span></a></li>
+<li data-id="lagoa-da-conceicao"><a href="index.html?praia=lagoa-da-conceicao"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#8B3FE0"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Lagoa da Conceição</strong> <span class="reg">Lagoa</span></span><span class="ld">Com vento, kite e windsurf. Sem vento, SUP. E dezenas de restaurantes pra depois. As escolas e os aluguéis ficam na Avenida das Rendeiras, com aula pra iniciante.</span></a></li>
+<li data-id="santo-antonio-de-lisboa"><a href="index.html?praia=santo-antonio-de-lisboa"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#FF4A2B"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Santo Antônio de Lisboa</strong> <span class="reg">Baía Norte</span></span><span class="ld">Aqui o programa é ver o sol se pôr na baía com um prato de ostras na mesa. Antes disso, passeie pelas ruas antigas em volta da igreja, construída entre 1750 e 1756.</span></a></li>
+<li data-id="sambaqui"><a href="index.html?praia=sambaqui"><svg class="ic" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.500V30" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/><path d="M16 4C8 4 2.200 9.500 1.500 16.500c2.700-1.500 5.800-1.500 8.500 0 3.800-1.700 8.200-1.700 12 0 2.700-1.500 5.800-1.500 8.500 0C29.800 9.500 24 4 16 4z" fill="#1457D9"/><path d="M16 4c-3.500 2.500-5.600 7.300-6 12.500 3.800-1.700 8.200-1.700 12 0C21.600 11.300 19.500 6.500 16 4z" fill="#fff"/></svg><span class="ln"><strong>Sambaqui</strong> <span class="reg">Baía Norte</span></span><span class="ld">Logo depois de Santo Antônio, e mais devagar ainda. Água rasa de baía, bares de frutos do mar e um parque na ponta pra ver o pôr do sol. O nome quer dizer monte de conchas, marca dos primeiros moradores.</span></a></li>
+</ul>
+</div>
+</section>
+<section class="notas">
+<div><h2>Como o site sabe</h2><p>A gente pega o vento de agora no <a href="https://open-meteo.com/">Open-Meteo</a> e o relevo real da ilha. Pra cada praia, o site anda 4 km contra o vento e procura um morro no caminho. Se tem morro, o guarda-sol abre. É uma conta, não um morador na areia: rajada, chuva e corrente ficam de fora.</p></div>
+<div><h2>Antes de entrar no mar</h2><p>Olhe a bandeira do guarda-vidas e fique perto do posto. Praia abrigada do vento também tem corrente. Depois de chuva forte, confira se a água está própria pra banho no site do <a href="https://balneabilidade.ima.sc.gov.br/">IMA</a>, que testa os pontos da ilha.</p></div>
+<div><h2>Por que o vento importa tanto</h2><p>A ilha tem uns 54 km de norte a sul e praia virada pra todo lado. No nordeste, comum no verão, o sul da ilha costuma ficar mais protegido. Quando entra o vento sul, o norte agradece.</p></div>
+<div><h2>E o cachorro?</h2><p>Em quase toda praia da cidade não pode. Só os trechos marcados do Campeche e dos Ingleses aceitam, até as 9h e a partir das 17h, com coleira de identificação, carteira de vacinação e um adulto junto. A regra é o <a href="https://www.legisweb.com.br/legislacao/?id=491558">Decreto 29014</a>, de 2026.</p></div>
+</section>
+</main>
+<footer class="rodape">
+<p>Vento e mar: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Mapa: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL). Relevo: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>.</p>
+<p>Vamos Floripa, 2026</p>
+</footer>
+<script defer src="js/mapa.js?tqkzq4"></script>
+<script defer src="js/lugares.js?tqkzq4"></script>
+<script defer src="js/textos.js?tqkzq4"></script>
+<script defer src="js/partes.js?tqkzum"></script>
+<script defer src="js/beaches.js?tqkzq4"></script>
+<script defer src="js/neighborhoods.js?tqkzq4"></script>
+<script defer src="js/gems.js?tqkzq4"></script>
+<script defer src="js/vento.js?tqkzq4"></script>
+<script defer src="js/ilha.js?tqkzq4"></script>
+<script defer src="js/app.js?tqkzum"></script>
 </body>
 </html>
